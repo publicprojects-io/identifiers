@@ -1,0 +1,31 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PublicProjects.PakistanComputerizedNationalIdentityCard", "src\PublicProjects.PakistanComputerizedNationalIdentityCard\PublicProjects.PakistanComputerizedNationalIdentityCard.csproj", "{080178FE-62B8-55B0-8609-5C25F19B75E6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PublicProjects.PakistanComputerizedNationalIdentityCard.Tests", "tests\PublicProjects.PakistanComputerizedNationalIdentityCard.Tests\PublicProjects.PakistanComputerizedNationalIdentityCard.Tests.csproj", "{A8AE7DB5-C86B-51A6-937F-A4061BAEDCCD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{080178FE-62B8-55B0-8609-5C25F19B75E6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{080178FE-62B8-55B0-8609-5C25F19B75E6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{080178FE-62B8-55B0-8609-5C25F19B75E6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{080178FE-62B8-55B0-8609-5C25F19B75E6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A8AE7DB5-C86B-51A6-937F-A4061BAEDCCD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A8AE7DB5-C86B-51A6-937F-A4061BAEDCCD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A8AE7DB5-C86B-51A6-937F-A4061BAEDCCD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A8AE7DB5-C86B-51A6-937F-A4061BAEDCCD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A91561D8-6A06-5BA8-8521-9C7CD9A79A7B}
+	EndGlobalSection
+EndGlobal

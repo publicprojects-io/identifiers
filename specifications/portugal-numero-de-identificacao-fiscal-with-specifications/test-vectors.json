@@ -1,0 +1,69 @@
+{
+  "identifier": "portugal-numero-de-identificacao-fiscal",
+  "crate": "portugal-numero-de-identificacao-fiscal",
+  "version": "0.1.0",
+  "kinds": {
+    "Characters": "characters that cannot appear in this identifier",
+    "Length": "the wrong number of characters",
+    "Checksum": "the check digit or check letter does not match",
+    "Date": "an embedded date that is not a real calendar date",
+    "Structure": "a structural rule of the scheme is broken"
+  },
+  "vectors": [
+    {
+      "id": "TV-1",
+      "input": "123456789",
+      "expected": "Ok",
+      "compact": "123456789"
+    },
+    {
+      "id": "TV-2",
+      "input": "123456788",
+      "expected": "Checksum",
+      "compact": "123456788"
+    },
+    {
+      "id": "TV-3",
+      "input": "12345678",
+      "expected": "Length",
+      "compact": "12345678"
+    },
+    {
+      "id": "TV-4",
+      "input": "12345678x",
+      "expected": "Characters",
+      "compact": "12345678x"
+    },
+    {
+      "id": "TV-5",
+      "input": "200000080",
+      "expected": "Ok",
+      "compact": "200000080"
+    },
+    {
+      "id": "TV-6",
+      "input": "200000020",
+      "expected": "Ok",
+      "compact": "200000020"
+    },
+    {
+      "id": "TV-7",
+      "input": "123456780",
+      "expected": "Checksum",
+      "compact": "123456780"
+    },
+    {
+      "id": "TV-8",
+      "input": "§23456789",
+      "expected": "Characters",
+      "compact": "§23456789"
+    }
+  ],
+  "compact_vectors": [
+    {
+      "id": "CV-1",
+      "input": "123456789",
+      "compact": "123456789"
+    }
+  ]
+}

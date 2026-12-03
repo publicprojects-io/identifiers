@@ -1,0 +1,31 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PublicProjects.PolskaNumerIdentyfikacjiPodatkowej", "src\PublicProjects.PolskaNumerIdentyfikacjiPodatkowej\PublicProjects.PolskaNumerIdentyfikacjiPodatkowej.csproj", "{98FA1090-97F7-532C-ACFF-422D42D39E07}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PublicProjects.PolskaNumerIdentyfikacjiPodatkowej.Tests", "tests\PublicProjects.PolskaNumerIdentyfikacjiPodatkowej.Tests\PublicProjects.PolskaNumerIdentyfikacjiPodatkowej.Tests.csproj", "{4AA44C46-8505-5A0B-81A2-A38DEC19F8C3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{98FA1090-97F7-532C-ACFF-422D42D39E07}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{98FA1090-97F7-532C-ACFF-422D42D39E07}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{98FA1090-97F7-532C-ACFF-422D42D39E07}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{98FA1090-97F7-532C-ACFF-422D42D39E07}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4AA44C46-8505-5A0B-81A2-A38DEC19F8C3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4AA44C46-8505-5A0B-81A2-A38DEC19F8C3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4AA44C46-8505-5A0B-81A2-A38DEC19F8C3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4AA44C46-8505-5A0B-81A2-A38DEC19F8C3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0463B149-619B-5CE0-B9C6-3D91BBE52EA5}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,87 @@
+{
+  "identifier": "espana-codigo-de-identificacion-fiscal",
+  "crate": "espana-codigo-de-identificacion-fiscal",
+  "version": "0.1.0",
+  "kinds": {
+    "Characters": "characters that cannot appear in this identifier",
+    "Length": "the wrong number of characters",
+    "Checksum": "the check digit or check letter does not match",
+    "Date": "an embedded date that is not a real calendar date",
+    "Structure": "a structural rule of the scheme is broken"
+  },
+  "vectors": [
+    {
+      "id": "TV-1",
+      "input": "12345678Z",
+      "expected": "Ok",
+      "compact": "12345678Z"
+    },
+    {
+      "id": "TV-2",
+      "input": "00000000T",
+      "expected": "Ok",
+      "compact": "00000000T"
+    },
+    {
+      "id": "TV-3",
+      "input": "00000022E",
+      "expected": "Ok",
+      "compact": "00000022E"
+    },
+    {
+      "id": "TV-4",
+      "input": "12345678A",
+      "expected": "Checksum",
+      "compact": "12345678A"
+    },
+    {
+      "id": "TV-5",
+      "input": "12345678U",
+      "expected": "Checksum",
+      "compact": "12345678U"
+    },
+    {
+      "id": "TV-6",
+      "input": "1234567Z",
+      "expected": "Length",
+      "compact": "1234567Z"
+    },
+    {
+      "id": "TV-7",
+      "input": "12345678z",
+      "expected": "Characters",
+      "compact": "12345678z"
+    },
+    {
+      "id": "TV-8",
+      "input": "X2345678Z",
+      "expected": "Structure",
+      "compact": "X2345678Z"
+    },
+    {
+      "id": "TV-9",
+      "input": "99111222J",
+      "expected": "Ok",
+      "compact": "99111222J"
+    },
+    {
+      "id": "TV-10",
+      "input": "99111222M",
+      "expected": "Checksum",
+      "compact": "99111222M"
+    },
+    {
+      "id": "TV-11",
+      "input": "§2345678Z",
+      "expected": "Characters",
+      "compact": "§2345678Z"
+    }
+  ],
+  "compact_vectors": [
+    {
+      "id": "CV-1",
+      "input": "12345678Z",
+      "compact": "12345678Z"
+    }
+  ]
+}

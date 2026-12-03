@@ -1,0 +1,39 @@
+{
+  "identifier": "viet-nam-can-cuoc-cong-dan",
+  "crate": "viet-nam-can-cuoc-cong-dan",
+  "version": "0.1.0",
+  "kinds": {
+    "Characters": "characters that cannot appear in this identifier",
+    "Length": "the wrong number of characters",
+    "Checksum": "the check digit or check letter does not match",
+    "Date": "an embedded date that is not a real calendar date",
+    "Structure": "a structural rule of the scheme is broken"
+  },
+  "vectors": [
+    {
+      "id": "TV-1",
+      "input": "001 0 80 123456",
+      "expected": "Ok",
+      "compact": "001080123456"
+    },
+    {
+      "id": "TV-2",
+      "input": "00108012345",
+      "expected": "Length",
+      "compact": "00108012345"
+    },
+    {
+      "id": "TV-3",
+      "input": "§01 0 80 123456",
+      "expected": "Characters",
+      "compact": "§01080123456"
+    }
+  ],
+  "compact_vectors": [
+    {
+      "id": "CV-1",
+      "input": "001 0 80 123456",
+      "compact": "001080123456"
+    }
+  ]
+}

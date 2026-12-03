@@ -1,0 +1,57 @@
+{
+  "identifier": "guatemala-codigo-unico-de-identificacion",
+  "crate": "guatemala-codigo-unico-de-identificacion",
+  "version": "0.1.0",
+  "kinds": {
+    "Characters": "characters that cannot appear in this identifier",
+    "Length": "the wrong number of characters",
+    "Checksum": "the check digit or check letter does not match",
+    "Date": "an embedded date that is not a real calendar date",
+    "Structure": "a structural rule of the scheme is broken"
+  },
+  "vectors": [
+    {
+      "id": "TV-1",
+      "input": "2643 13860 0101",
+      "expected": "Ok",
+      "compact": "2643138600101"
+    },
+    {
+      "id": "TV-2",
+      "input": "2643138602301",
+      "expected": "Structure",
+      "compact": "2643138602301"
+    },
+    {
+      "id": "TV-3",
+      "input": "2643138600118",
+      "expected": "Structure",
+      "compact": "2643138600118"
+    },
+    {
+      "id": "TV-4",
+      "input": "2643138600117",
+      "expected": "Ok",
+      "compact": "2643138600117"
+    },
+    {
+      "id": "TV-5",
+      "input": "264313860010",
+      "expected": "Length",
+      "compact": "264313860010"
+    },
+    {
+      "id": "TV-6",
+      "input": "§643 13860 0101",
+      "expected": "Characters",
+      "compact": "§643138600101"
+    }
+  ],
+  "compact_vectors": [
+    {
+      "id": "CV-1",
+      "input": "2643 13860 0101",
+      "compact": "2643138600101"
+    }
+  ]
+}

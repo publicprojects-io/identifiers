@@ -1,0 +1,16 @@
+.{
+    .name = .slovensko_rodne_cislo,
+    .version = "0.1.0",
+    .fingerprint = 0x9096ee3c35fc1116, // Changing this has security and trust implications.
+    .minimum_zig_version = "0.17.1",
+    .dependencies = .{},
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        "spec",
+        "README.md",
+        "LICENSE.md",
+        "LICENSES",
+    },
+}

@@ -1,0 +1,16 @@
+.{
+    .name = .mexico_clave_unica_de_registro,
+    .version = "0.1.0",
+    .fingerprint = 0x2d0f95487a8c0865, // Changing this has security and trust implications.
+    .minimum_zig_version = "0.17.1",
+    .dependencies = .{},
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        "spec",
+        "README.md",
+        "LICENSE.md",
+        "LICENSES",
+    },
+}

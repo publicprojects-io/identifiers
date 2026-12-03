@@ -1,0 +1,16 @@
+.{
+    .name = .colombia_cedula_de_ciudadania,
+    .version = "0.1.0",
+    .fingerprint = 0xfc08708a172078fe, // Changing this has security and trust implications.
+    .minimum_zig_version = "0.17.1",
+    .dependencies = .{},
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        "spec",
+        "README.md",
+        "LICENSE.md",
+        "LICENSES",
+    },
+}

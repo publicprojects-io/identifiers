@@ -1,0 +1,31 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PublicProjects.TuaisceartEireannHealthAndCareNumber", "src\PublicProjects.TuaisceartEireannHealthAndCareNumber\PublicProjects.TuaisceartEireannHealthAndCareNumber.csproj", "{237B9BD8-143F-54CB-B5F0-1C4CD07CD023}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PublicProjects.TuaisceartEireannHealthAndCareNumber.Tests", "tests\PublicProjects.TuaisceartEireannHealthAndCareNumber.Tests\PublicProjects.TuaisceartEireannHealthAndCareNumber.Tests.csproj", "{66DDCEC0-9EBF-5228-8E76-5C459AD4955B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{237B9BD8-143F-54CB-B5F0-1C4CD07CD023}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{237B9BD8-143F-54CB-B5F0-1C4CD07CD023}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{237B9BD8-143F-54CB-B5F0-1C4CD07CD023}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{237B9BD8-143F-54CB-B5F0-1C4CD07CD023}.Release|Any CPU.Build.0 = Release|Any CPU
+		{66DDCEC0-9EBF-5228-8E76-5C459AD4955B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{66DDCEC0-9EBF-5228-8E76-5C459AD4955B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{66DDCEC0-9EBF-5228-8E76-5C459AD4955B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{66DDCEC0-9EBF-5228-8E76-5C459AD4955B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2011473C-3D35-54D8-A46B-EA3F36018ABA}
+	EndGlobalSection
+EndGlobal

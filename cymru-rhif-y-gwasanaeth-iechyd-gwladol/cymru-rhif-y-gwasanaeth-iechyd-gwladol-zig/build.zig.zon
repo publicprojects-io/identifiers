@@ -1,0 +1,16 @@
+.{
+    .name = .cymru_rhif_y_gwasanaeth_iechyd,
+    .version = "0.1.0",
+    .fingerprint = 0xac4e7d7cfbcde051, // Changing this has security and trust implications.
+    .minimum_zig_version = "0.17.1",
+    .dependencies = .{},
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        "spec",
+        "README.md",
+        "LICENSE.md",
+        "LICENSES",
+    },
+}

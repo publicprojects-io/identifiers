@@ -1,0 +1,81 @@
+{
+  "identifier": "united-kingdom-national-insurance-number",
+  "crate": "united-kingdom-national-insurance-number",
+  "version": "0.1.0",
+  "kinds": {
+    "Characters": "characters that cannot appear in this identifier",
+    "Length": "the wrong number of characters",
+    "Checksum": "the check digit or check letter does not match",
+    "Date": "an embedded date that is not a real calendar date",
+    "Structure": "a structural rule of the scheme is broken"
+  },
+  "vectors": [
+    {
+      "id": "TV-1",
+      "input": "AB 12 34 56 C",
+      "expected": "Ok",
+      "compact": "AB123456C"
+    },
+    {
+      "id": "TV-2",
+      "input": "JG103759A",
+      "expected": "Ok",
+      "compact": "JG103759A"
+    },
+    {
+      "id": "TV-3",
+      "input": "DA123456C",
+      "expected": "Structure",
+      "compact": "DA123456C"
+    },
+    {
+      "id": "TV-4",
+      "input": "AO123456C",
+      "expected": "Structure",
+      "compact": "AO123456C"
+    },
+    {
+      "id": "TV-5",
+      "input": "BG123456C",
+      "expected": "Structure",
+      "compact": "BG123456C"
+    },
+    {
+      "id": "TV-6",
+      "input": "ZZ123456C",
+      "expected": "Structure",
+      "compact": "ZZ123456C"
+    },
+    {
+      "id": "TV-7",
+      "input": "AB123456E",
+      "expected": "Structure",
+      "compact": "AB123456E"
+    },
+    {
+      "id": "TV-8",
+      "input": "AB12345C",
+      "expected": "Length",
+      "compact": "AB12345C"
+    },
+    {
+      "id": "TV-9",
+      "input": "AB123456A",
+      "expected": "Ok",
+      "compact": "AB123456A"
+    },
+    {
+      "id": "TV-10",
+      "input": "§B 12 34 56 C",
+      "expected": "Characters",
+      "compact": "§B123456C"
+    }
+  ],
+  "compact_vectors": [
+    {
+      "id": "CV-1",
+      "input": "AB 12 34 56 C",
+      "compact": "AB123456C"
+    }
+  ]
+}

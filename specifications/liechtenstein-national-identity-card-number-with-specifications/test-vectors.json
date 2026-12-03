@@ -1,0 +1,45 @@
+{
+  "identifier": "liechtenstein-national-identity-card-number",
+  "crate": "liechtenstein-national-identity-card-number",
+  "version": "0.1.0",
+  "kinds": {
+    "Characters": "characters that cannot appear in this identifier",
+    "Length": "the wrong number of characters",
+    "Checksum": "the check digit or check letter does not match",
+    "Date": "an embedded date that is not a real calendar date",
+    "Structure": "a structural rule of the scheme is broken"
+  },
+  "vectors": [
+    {
+      "id": "TV-1",
+      "input": "ID022143586",
+      "expected": "Ok",
+      "compact": "ID022143586"
+    },
+    {
+      "id": "TV-2",
+      "input": "ID0221435860",
+      "expected": "Length",
+      "compact": "ID0221435860"
+    },
+    {
+      "id": "TV-3",
+      "input": "0D022143586",
+      "expected": "Structure",
+      "compact": "0D022143586"
+    },
+    {
+      "id": "TV-4",
+      "input": "§D022143586",
+      "expected": "Characters",
+      "compact": "§D022143586"
+    }
+  ],
+  "compact_vectors": [
+    {
+      "id": "CV-1",
+      "input": "ID022143586",
+      "compact": "ID022143586"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Generator self-tests
+        run: PYTHONDONTWRITEBYTECODE=1 python3 -I -B generator/test_generators.py
+      - name: Specification checks
+        run: generator/specifications/check.sh specifications/*-with-specifications
+      - name: Differential tests (Rust vs TypeScript)
+        run: PYTHONDONTWRITEBYTECODE=1 python3 -I -B generator/difftest.py

@@ -1,0 +1,53 @@
+defmodule PublicProjects.HongKongIdentityCard.MixProject do
+  use Mix.Project
+
+  @version "0.1.0"
+  @source_url "https://github.com/publicprojects-io/hong-kong-identity-card-with-elixir"
+
+  def project do
+    [
+      app: :hong_kong_identity_card,
+      version: @version,
+      elixir: "~> 1.15",
+      start_permanent: Mix.env() == :prod,
+      deps: [],
+      name: "hong-kong-identity-card-with-elixir",
+      description:
+        "Validate the Hong Kong Identity Card Number of Hong Kong: format, embedded date and check digit where published.",
+      source_url: @source_url,
+      homepage_url: @source_url,
+      package: package(),
+      docs: docs()
+    ]
+  end
+
+  def application do
+    [extra_applications: []]
+  end
+
+  defp package do
+    [
+      licenses: [
+        "MIT",
+        "Apache-2.0",
+        "BSD-3-Clause",
+        "GPL-2.0-only",
+        "GPL-3.0-only",
+        "OGL-UK-3.0",
+        "CC-BY-SA-4.0"
+      ],
+      maintainers: ["Joel Parker Henderson"],
+      links: %{"GitHub" => @source_url},
+      files: ~w(lib spec mix.exs .formatter.exs README.md LICENSE.md LICENSES)
+    ]
+  end
+
+  defp docs do
+    [
+      main: "readme",
+      extras: ["README.md", "spec/index.md", "LICENSE.md"],
+      source_ref: "v#{@version}",
+      source_url: @source_url
+    ]
+  end
+end

@@ -1,0 +1,39 @@
+{
+  "identifier": "espana-tarjeta-sanitaria-individual",
+  "crate": "espana-tarjeta-sanitaria-individual",
+  "version": "0.1.0",
+  "kinds": {
+    "Characters": "characters that cannot appear in this identifier",
+    "Length": "the wrong number of characters",
+    "Checksum": "the check digit or check letter does not match",
+    "Date": "an embedded date that is not a real calendar date",
+    "Structure": "a structural rule of the scheme is broken"
+  },
+  "vectors": [
+    {
+      "id": "TV-1",
+      "input": "BBBB12345678",
+      "expected": "Ok",
+      "compact": "BBBB12345678"
+    },
+    {
+      "id": "TV-2",
+      "input": "00000000000000000000",
+      "expected": "Length",
+      "compact": "00000000000000000000"
+    },
+    {
+      "id": "TV-3",
+      "input": "§BBB12345678",
+      "expected": "Characters",
+      "compact": "§BBB12345678"
+    }
+  ],
+  "compact_vectors": [
+    {
+      "id": "CV-1",
+      "input": "BBBB12345678",
+      "compact": "BBBB12345678"
+    }
+  ]
+}

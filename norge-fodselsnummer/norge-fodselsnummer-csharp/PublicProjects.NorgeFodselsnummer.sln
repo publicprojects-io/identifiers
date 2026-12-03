@@ -1,0 +1,31 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PublicProjects.NorgeFodselsnummer", "src\PublicProjects.NorgeFodselsnummer\PublicProjects.NorgeFodselsnummer.csproj", "{D76E0CF6-69B1-57DF-AAAA-1D57FB818205}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PublicProjects.NorgeFodselsnummer.Tests", "tests\PublicProjects.NorgeFodselsnummer.Tests\PublicProjects.NorgeFodselsnummer.Tests.csproj", "{2D28B486-0123-58FE-AA71-CD8C60E6FB66}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D76E0CF6-69B1-57DF-AAAA-1D57FB818205}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D76E0CF6-69B1-57DF-AAAA-1D57FB818205}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D76E0CF6-69B1-57DF-AAAA-1D57FB818205}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D76E0CF6-69B1-57DF-AAAA-1D57FB818205}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2D28B486-0123-58FE-AA71-CD8C60E6FB66}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2D28B486-0123-58FE-AA71-CD8C60E6FB66}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2D28B486-0123-58FE-AA71-CD8C60E6FB66}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2D28B486-0123-58FE-AA71-CD8C60E6FB66}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {50742421-BB3C-5FE5-A5D8-8E53155ACBE1}
+	EndGlobalSection
+EndGlobal

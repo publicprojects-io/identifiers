@@ -1,0 +1,226 @@
+# portugal-numero-de-identificacao-fiscal-with-ruby
+
+Validate the **Tax Identification Number (NIF)** of **Portugal** — Número de Identificação Fiscal (NIF) (Portugal) — in Ruby.
+
+- No runtime dependencies.
+- One function to check a value, one type to carry a checked value.
+- Every error names the rule that failed.
+- Rules and worked examples are written down in a [specification](spec/index.md).
+- The Ruby twin of the Rust crate [`portugal-numero-de-identificacao-fiscal`](https://github.com/publicprojects-io/portugal-numero-de-identificacao-fiscal-with-rust): same rules, same results.
+
+## Introduction
+
+Nine digits, the first eight sequential and the ninth a check digit. The leading digit encodes the entity type: 1–3 individuals; 45 non-residents earning Portuguese income subject to withholding; 5 resident legal entities; 6 public administration; 70/74/75 indivisible estates; 71 non-resident entities subject to definitive withholding; 72 investment funds; 77 NIFs allocated by the tax authority; 78 non-residents in the VAT refund scheme; 79 special cases; 8 sole traders (legacy); 90/91 condominiums, irregular societies, undivided inheritances; 98 non-residents without permanent establishment; 99 civil societies without legal personality.
+
+**Where to find it:** Portuguese Cartão de Cidadão (which carries the NIF alongside the civil identification number), tax invoices, employer/contract documents, and the Portal das Finanças.
+
+| | |
+|---|---|
+| Country | Portugal, ISO 3166 code `PT` |
+| Identifier | Tax Identification Number (NIF) |
+| Native name | Número de Identificação Fiscal (NIF) |
+| Check digit | yes, verified by this package |
+
+People mistype identifiers. A check digit, where the scheme has one, catches most single-digit
+mistakes and swapped neighbours; format and date rules catch much of the rest. Validating at
+the point of entry turns a silent data-quality problem into an immediate, specific message.
+
+Validation is not verification. A valid value is well formed; only the issuing authority can say
+whether it was issued, and to whom.
+
+## Installation
+
+```sh
+gem install publicprojects-portugal-numero-de-identificacao-fiscal
+```
+
+Or in a Gemfile:
+
+```ruby
+gem "publicprojects-portugal-numero-de-identificacao-fiscal"
+```
+
+The gem needs Ruby 3.0 or later and has no dependencies. Load it with `require "publicprojects/portugal_numero_de_identificacao_fiscal"`; everything lives in the module `PublicProjects::PortugalNumeroDeIdentificacaoFiscal`, so gems of this family can be loaded together.
+
+## Quick start
+
+```ruby
+require "publicprojects/portugal_numero_de_identificacao_fiscal"
+
+# A well-formed value passes.
+PublicProjects::PortugalNumeroDeIdentificacaoFiscal.validate("123456789") # => nil
+PublicProjects::PortugalNumeroDeIdentificacaoFiscal.valid?("123456789") # => true
+
+# A malformed value fails with the rule it broke.
+PublicProjects::PortugalNumeroDeIdentificacaoFiscal.validate("§23456789") # => :characters
+```
+
+## Tutorial
+
+### 1. Validate what the user typed
+
+```ruby
+require "publicprojects/portugal_numero_de_identificacao_fiscal"
+
+typed = "123456789"
+PublicProjects::PortugalNumeroDeIdentificacaoFiscal.validate(typed) # => nil
+PublicProjects::PortugalNumeroDeIdentificacaoFiscal.valid?(typed) # => true
+```
+
+### 2. Tell the user what is wrong
+
+```ruby
+require "publicprojects/portugal_numero_de_identificacao_fiscal"
+
+messages = {
+  characters: "This number contains characters that are not allowed.",
+  length: "This number has the wrong number of characters.",
+  checksum: "This number looks mistyped: its check digit does not match.",
+  date: "The date of birth in this number is not a real date.",
+  structure: "This number does not follow the issuing rules."
+}
+
+error = PublicProjects::PortugalNumeroDeIdentificacaoFiscal.validate("§23456789")
+error # => :characters
+messages.fetch(error) # => "This number contains characters that are not allowed."
+```
+
+### 3. Keep the validated value
+
+```ruby
+require "publicprojects/portugal_numero_de_identificacao_fiscal"
+
+number = PublicProjects::PortugalNumeroDeIdentificacaoFiscal::Identifier.parse("123456789")
+number.value # => "123456789"
+number.to_s # => "123456789"
+"stored #{number.value.length} characters" # => "stored 9 characters"
+```
+
+### 4. Normalize before storing
+
+```ruby
+require "publicprojects/portugal_numero_de_identificacao_fiscal"
+
+PublicProjects::PortugalNumeroDeIdentificacaoFiscal.compact("123456789") # => "123456789"
+```
+
+### 5. Check many values at once
+
+```ruby
+require "publicprojects/portugal_numero_de_identificacao_fiscal"
+
+inputs = ["123456789", "§23456789", ""]
+inputs.select { |value| PublicProjects::PortugalNumeroDeIdentificacaoFiscal.valid?(value) } # => ["123456789"]
+inputs.count { |value| PublicProjects::PortugalNumeroDeIdentificacaoFiscal.validate(value) } # => 2
+```
+
+### 6. Catch an invalid value
+
+```ruby
+require "publicprojects/portugal_numero_de_identificacao_fiscal"
+
+error =
+  begin
+    PublicProjects::PortugalNumeroDeIdentificacaoFiscal::Identifier.parse("§23456789")
+  rescue PublicProjects::PortugalNumeroDeIdentificacaoFiscal::Error => e
+    e
+  end
+error.kind # => :characters
+error.message # => "characters that cannot appear in this identifier"
+PublicProjects::PortugalNumeroDeIdentificacaoFiscal.describe(:characters) # => "characters that cannot appear in this identifier"
+
+PublicProjects::PortugalNumeroDeIdentificacaoFiscal::Identifier.try_parse("§23456789") # => nil
+```
+
+## Examples
+
+Every row below is a test in this package.
+
+| Input | Result |
+|---|---|
+| `123456789` | `nil` |
+| `123456788` | `:checksum` |
+| `12345678` | `:length` |
+| `12345678x` | `:characters` |
+| `200000080` | `nil` |
+| `200000020` | `nil` |
+| `123456780` | `:checksum` |
+| `§23456789` | `:characters` |
+
+## Format
+
+9 digits; the leading digit(s) encode the kind of taxpayer (1-3 personal, 45 non-resident citizen, 5 legal person, etc.).
+
+## Validation rules
+
+Nine digits, the ninth 11 minus the first eight (weights 9 to 2) modulo 11, or 0 when that is 10 or 11.
+
+The rules run in order, and the first one broken is reported:
+
+| Kind | Meaning for this identifier | Example input |
+|---|---|---|
+| `:characters` | a character outside the identifier's alphabet, such as a letter where only digits belong, a lower-case letter, or a symbol | `12345678x` |
+| `:length` | too few or too many characters once separators are removed | `12345678` |
+| `:checksum` | the check digit or check letter does not match the rest of the number, which usually means a typing mistake | `123456788` |
+
+Nothing is repaired: a value is never trimmed, padded, re-cased or guessed. A value that breaks a
+rule is reported, so the person who typed it can correct it.
+
+## API
+
+| Item | Purpose |
+|---|---|
+| `PublicProjects::PortugalNumeroDeIdentificacaoFiscal.validate(value) -> Symbol or nil` | Check a value; on failure, name the rule it broke. |
+| `PublicProjects::PortugalNumeroDeIdentificacaoFiscal.valid?(value) -> true or false` | Check a value when only yes or no matters. |
+| `PublicProjects::PortugalNumeroDeIdentificacaoFiscal.compact(value) -> String` | The normalized form that is validated and stored. |
+| `PublicProjects::PortugalNumeroDeIdentificacaoFiscal.describe(kind) -> String` | A fixed description of an error kind. |
+| `PublicProjects::PortugalNumeroDeIdentificacaoFiscal::Identifier` | A validated, frozen value: `.parse(value)` or `.new(value)` (raise `Error`), `.try_parse(value)` (returns `nil`), `#value`, `#to_s`; `==`, `eql?`, `hash` and `<=>` use the compact form. |
+| `PublicProjects::PortugalNumeroDeIdentificacaoFiscal::Error` | Raised by `parse`; `#kind` names the rule (`:characters`, `:length`, `:checksum`, `:date`, `:structure`). Subclass of `ArgumentError`. |
+| `PublicProjects::PortugalNumeroDeIdentificacaoFiscal::KINDS` | The five error kinds, in order. |
+
+A value that is not a `String` is a programming error, not invalid data: every function raises `TypeError` for it. Input is read as UTF-8: a string in another encoding is converted, and invalid bytes never raise (they are reported as `:characters` like any other character outside the scheme). Full documentation is in the YARD comments (`yard doc`).
+
+## Design
+
+- **Specification first.** [spec/index.md](spec/index.md) is the contract. A change to a rule
+  changes the spec, the code, the YARD documentation comments and the tests together.
+- **Report, never repair.** Invalid input is reported, not corrected.
+- **Total.** Validation returns for every string, including empty strings and any Unicode. A
+  test feeds it multi-byte characters at every position.
+- **Standalone.** No runtime dependencies, and no code shared with the other identifier
+  packages in its family: it carries its own copy of every helper it uses.
+- **Strict.** Warning-free under `ruby -w`; frozen string literals; ASCII-only character tests (explicit ranges such as `[0-9]`, never `[[:digit:]]`, which accepts other scripts), as the Rust crate's byte tests.
+- **Same as Rust.** Results match the Rust crate `portugal-numero-de-identificacao-fiscal` for every input.
+
+## Privacy and security
+
+A national identifier is personal data, and in many countries a sensitive one. Validate it where
+it is entered; store it only where it is needed; keep it out of logs, URLs, analytics and error
+messages. This package never logs, stores or transmits anything, and its errors carry no part
+of the input.
+
+## Limitations
+
+- A valid value is well formed, not necessarily issued, current or belonging to the person who
+  presents it. Only the issuing authority can confirm that.
+- Only published rules are applied. The check digit is verified.
+- Rules follow the scheme as documented in the references below; issuing practice can change.
+
+## Development
+
+```sh
+rake test               # unit tests, worked examples and the README examples
+ruby -wc lib/**/*.rb     # syntax and warnings
+gem build *.gemspec
+```
+
+## References
+
+- [Personal identification number (Portugal)](https://en.wikipedia.org/wiki/Personal_identification_number_(Portugal))
+- [Specification](spec/index.md)
+- Lily Design System `portugal-numero-de-identificacao-fiscal-input` and `portugal-numero-de-identificacao-fiscal-view` components, whose documented format
+  and validator this package follows.
+
+## License
+
+MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](LICENSE.md).
