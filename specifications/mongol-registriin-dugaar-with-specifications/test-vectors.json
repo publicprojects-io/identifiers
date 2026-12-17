@@ -1,0 +1,69 @@
+{
+  "identifier": "mongol-registriin-dugaar",
+  "crate": "mongol-registriin-dugaar",
+  "version": "0.1.0",
+  "kinds": {
+    "Characters": "characters that cannot appear in this identifier",
+    "Length": "the wrong number of characters",
+    "Checksum": "the check digit or check letter does not match",
+    "Date": "an embedded date that is not a real calendar date",
+    "Structure": "a structural rule of the scheme is broken"
+  },
+  "vectors": [
+    {
+      "id": "TV-1",
+      "input": "УБ90010112",
+      "expected": "Ok",
+      "compact": "УБ90010112"
+    },
+    {
+      "id": "TV-2",
+      "input": "УБ9001011",
+      "expected": "Length",
+      "compact": "УБ9001011"
+    },
+    {
+      "id": "TV-3",
+      "input": "У190010112",
+      "expected": "Structure",
+      "compact": "У190010112"
+    },
+    {
+      "id": "TV-4",
+      "input": "УБ90130112",
+      "expected": "Date",
+      "compact": "УБ90130112"
+    },
+    {
+      "id": "TV-5",
+      "input": "ӨҮ02270934",
+      "expected": "Ok",
+      "compact": "ӨҮ02270934"
+    },
+    {
+      "id": "TV-6",
+      "input": "уб90010112",
+      "expected": "Characters",
+      "compact": "уб90010112"
+    },
+    {
+      "id": "TV-7",
+      "input": "UB90010112",
+      "expected": "Characters",
+      "compact": "UB90010112"
+    },
+    {
+      "id": "TV-8",
+      "input": "§Б90010112",
+      "expected": "Characters",
+      "compact": "§Б90010112"
+    }
+  ],
+  "compact_vectors": [
+    {
+      "id": "CV-1",
+      "input": "УБ90010112",
+      "compact": "УБ90010112"
+    }
+  ]
+}

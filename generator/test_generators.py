@@ -88,8 +88,8 @@ class GeneratorTests(unittest.TestCase):
         self.assertNotIn("\\u000a", out)
         self.assertNotIn("\\u000d", out)
 
-    def test_all_94_identifiers_cover_ok_and_every_reachable_error_kind(self):
-        self.assertEqual(len(self.contexts), 94)
+    def test_all_115_identifiers_cover_ok_and_every_reachable_error_kind(self):
+        self.assertEqual(len(self.contexts), 115)
         for slug, c in self.contexts.items():
             self.assertIsNotNone(c.example, slug)
             self.assertEqual(dict(c.examples).get(c.example), "Ok", slug)
@@ -187,12 +187,12 @@ class GeneratorTests(unittest.TestCase):
 
     def test_scheme_tests_ported_across_defs(self):
         rust_with_tests = set()
-        for stem in ("1-europe", "2-world", "3-format"):
+        for stem in ("1-europe", "2-world", "3-format", "4-world"):
             txt = (HERE / "defs" / f"{stem}.rs").read_text(encoding="utf-8")
             for sec in re.split(r"(?=^// ==== )", txt, flags=re.M):
                 if sec.startswith("// ==== ") and "\n// TESTS\n" in sec:
                     rust_with_tests.add(sec.splitlines()[0].split()[2])
-        self.assertEqual(len(rust_with_tests), 90)
+        self.assertEqual(len(rust_with_tests), 111)
         targets = [
             ("c", "c", "//"),
             ("cpp", "cpp", "//"),
@@ -211,7 +211,7 @@ class GeneratorTests(unittest.TestCase):
         ]
         for lang, ext, comment in targets:
             found = set()
-            for stem in ("1-europe", "2-world", "3-format"):
+            for stem in ("1-europe", "2-world", "3-format", "4-world"):
                 txt = (HERE / lang / "defs" / f"{stem}.{ext}").read_text(encoding="utf-8")
                 for sec in re.split(rf"(?=^{re.escape(comment)} ==== )", txt, flags=re.M):
                     if sec.startswith(f"{comment} ==== ") and f"\n{comment} TESTS\n" in sec:
@@ -231,10 +231,10 @@ class GeneratorTests(unittest.TestCase):
         ctxs = gr.load_contexts()
         md = gr.monorepo_readme(ctxs)
         self.assertIn("# Public Projects", md)
-        self.assertIn("94 national personal identifiers", md)
+        self.assertIn("115 national personal identifiers", md)
         self.assertIn("15 programming languages", md)
-        self.assertIn("1,410", md)
-        self.assertIn("1,504", md)
+        self.assertIn("1,725", md)
+        self.assertIn("1,840", md)
         self.assertNotIn("[`luhn_check_passes`]", md)
         for suffix, _, _, _, _ in gr.LANG_META:
             self.assertIn(f"-with-{suffix}/", md)

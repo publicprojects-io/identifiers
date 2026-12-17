@@ -2,7 +2,7 @@
 
 This directory contains the single-source-of-truth definitions, code generators, specification
 generators, verification scripts, differential test harnesses, and monorepo sync scripts for all
-94 national personal identifiers across 15 programming languages.
+115 national personal identifiers across 15 programming languages.
 
 ## Architecture
 
@@ -38,7 +38,7 @@ packages). Sharing happens only here, at generation time:
      - `difftest_runner.py` — plugin runner used by `difftest_langs.py` (C#, Java, and Go runners
        are built into `difftest_langs.py`; TypeScript uses `difftest.py`).
 4. **Language-neutral specifications (`specifications/`):**
-   - `algorithms/*.md` — step-by-step pseudocode fragments for all 90 validator defs.
+   - `algorithms/*.md` — step-by-step pseudocode fragments for all 111 validator defs.
    - `spec_defs.py` — parser and linter for algorithm fragments.
    - `generate_specifications.py` — generates `specifications/<crate>-with-specifications/`.
    - `check_specifications.py` / `check.sh` — validates Markdown structure, links, anchors, tables,

@@ -5,8 +5,8 @@ Instructions for AI coding agents working in `publicprojects-io/identifiers`.
 ## Architecture and golden rule
 
 This repository holds standalone validation packages and language-neutral specifications for
-**94 national personal identifiers** across **15 programming languages** (1,410 code packages
-plus 94 specification packages, 1,504 standalone packages in all).
+**115 national personal identifiers** across **15 programming languages** (1,725 code packages
+plus 115 specification packages, 1,840 standalone packages in all).
 
 **Never hand-edit generated files** inside `<identifier>/`, `specifications/`, or root
 `README.md`. All validator code, specs, worked vectors, workflows, and documentation are generated
@@ -35,7 +35,7 @@ generator/regenerate_all.sh
 # Generator self-tests, specification checks, and 15-language differential tests
 generator/check_all.sh --fast
 
-# Full check suite across all 1,410 packages and 94 specifications
+# Full check suite across all 1,725 packages and 115 specifications
 generator/check_all.sh
 
 # Sync standalone <identifier>-with-* packages to ../publicprojects

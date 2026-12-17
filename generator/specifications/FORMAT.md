@@ -68,7 +68,7 @@ verifies every vector against the Rust crate.
 
 ## Algorithm files: `algorithms/<def-name>.md`
 
-One file per `// ==== <def-name>` section of `generator/defs/*.rs` (90 files). The file is a
+One file per `// ==== <def-name>` section of `generator/defs/*.rs` (111 files). The file is a
 Markdown fragment (no front matter, no H1) that the generator pastes into `spec/algorithm.md`
 of every package that uses the def. Before it the generator writes the front matter, the title,
 the conventions below, and the normalization rule; after it, the definitions of every shared
@@ -171,7 +171,7 @@ fragments alone.
 
 - `generate_specifications.py [slug-or-def-name ...]` regenerates all or some packages;
   `rm -rf specifications && python3 -I generator/specifications/generate_specifications.py`
-  prints `generated 94 specification packages`.
+  prints `generated 115 specification packages`.
 - A def without an algorithm file still generates, with a visible gap the checker reports.
 - `check.sh specifications/*/` validates the Markdown (front matter, internal links and anchors,
   tables, no TODO), lints the algorithm fragments, checks `test-vectors.json` against

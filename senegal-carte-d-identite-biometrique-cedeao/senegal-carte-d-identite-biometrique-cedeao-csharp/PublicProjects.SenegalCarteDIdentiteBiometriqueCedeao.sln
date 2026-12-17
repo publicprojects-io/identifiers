@@ -1,0 +1,31 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PublicProjects.SenegalCarteDIdentiteBiometriqueCedeao", "src\PublicProjects.SenegalCarteDIdentiteBiometriqueCedeao\PublicProjects.SenegalCarteDIdentiteBiometriqueCedeao.csproj", "{FFBF18FB-BB70-51E4-B54E-36AFDB008B41}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PublicProjects.SenegalCarteDIdentiteBiometriqueCedeao.Tests", "tests\PublicProjects.SenegalCarteDIdentiteBiometriqueCedeao.Tests\PublicProjects.SenegalCarteDIdentiteBiometriqueCedeao.Tests.csproj", "{5BECF17C-1D73-5854-90CE-BFAFF9C88A0F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FFBF18FB-BB70-51E4-B54E-36AFDB008B41}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FFBF18FB-BB70-51E4-B54E-36AFDB008B41}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FFBF18FB-BB70-51E4-B54E-36AFDB008B41}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FFBF18FB-BB70-51E4-B54E-36AFDB008B41}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5BECF17C-1D73-5854-90CE-BFAFF9C88A0F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5BECF17C-1D73-5854-90CE-BFAFF9C88A0F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5BECF17C-1D73-5854-90CE-BFAFF9C88A0F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5BECF17C-1D73-5854-90CE-BFAFF9C88A0F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E9960E86-1762-59CB-A898-89C609427E42}
+	EndGlobalSection
+EndGlobal

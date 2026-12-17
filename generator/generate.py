@@ -1210,7 +1210,7 @@ pedantic = {{ level = "deny", priority = -1 }}
 # Proper names of documents, agencies and portals that appear in prose. They are not code, so
 # they are declared valid for clippy::doc_markdown instead of being put in backticks. ".." keeps
 # clippy's default list.
-CLIPPY_TOML = """doc-valid-idents = ["DigiD", "JShShIR", "MijnOverheid", "MyKad", "PhilHealth", ".."]
+CLIPPY_TOML = """doc-valid-idents = ["DigiD", "JShShIR", "MijnOverheid", "MyKad", "PhilHealth", "PhilID", "PhilSys", "ePhilID", ".."]
 """
 
 

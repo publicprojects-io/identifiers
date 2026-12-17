@@ -1,0 +1,16 @@
+.{
+    .name = .azerbaycan_vergi_odeyicisinin,
+    .version = "0.1.0",
+    .fingerprint = 0x72946c4e99bc643a, // Changing this has security and trust implications.
+    .minimum_zig_version = "0.17.1",
+    .dependencies = .{},
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        "spec",
+        "README.md",
+        "LICENSE.md",
+        "LICENSES",
+    },
+}

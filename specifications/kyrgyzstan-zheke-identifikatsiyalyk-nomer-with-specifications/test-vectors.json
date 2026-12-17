@@ -1,0 +1,57 @@
+{
+  "identifier": "kyrgyzstan-zheke-identifikatsiyalyk-nomer",
+  "crate": "kyrgyzstan-zheke-identifikatsiyalyk-nomer",
+  "version": "0.1.0",
+  "kinds": {
+    "Characters": "characters that cannot appear in this identifier",
+    "Length": "the wrong number of characters",
+    "Checksum": "the check digit or check letter does not match",
+    "Date": "an embedded date that is not a real calendar date",
+    "Structure": "a structural rule of the scheme is broken"
+  },
+  "vectors": [
+    {
+      "id": "TV-1",
+      "input": "21501199010012",
+      "expected": "Ok",
+      "compact": "21501199010012"
+    },
+    {
+      "id": "TV-2",
+      "input": "2150119901001",
+      "expected": "Length",
+      "compact": "2150119901001"
+    },
+    {
+      "id": "TV-3",
+      "input": "01501199010012",
+      "expected": "Structure",
+      "compact": "01501199010012"
+    },
+    {
+      "id": "TV-4",
+      "input": "23002199010012",
+      "expected": "Date",
+      "compact": "23002199010012"
+    },
+    {
+      "id": "TV-5",
+      "input": "12902200050011",
+      "expected": "Ok",
+      "compact": "12902200050011"
+    },
+    {
+      "id": "TV-6",
+      "input": "§1501199010012",
+      "expected": "Characters",
+      "compact": "§1501199010012"
+    }
+  ],
+  "compact_vectors": [
+    {
+      "id": "CV-1",
+      "input": "21501199010012",
+      "compact": "21501199010012"
+    }
+  ]
+}

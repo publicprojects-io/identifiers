@@ -482,6 +482,9 @@ def tests(c, rdef):
     extra = rdef["tests"]
     worked = ",\n".join(f"    [{rbstr(v)}, {result_lit(r)}]" for v, r in c.examples)
     ex, bad, cex = rbstr(c.example), rbstr(c.bad), rbstr(c.compact_example)
+    # A cut-off UTF-8 sequence to append to the binary example; it must be binary too when the
+    # example is not ASCII, or Ruby refuses to concatenate the two.
+    cut = '"\\xE2\\x82"' if c.example.isascii() else '"\\xE2\\x82".b'
     extra_block = ""
     if extra:
         extra_block = "\n  # Scheme-specific cases, ported from the Rust crate's tests.\n\n" + indent(extra, 2) + "\n"
@@ -599,7 +602,7 @@ class Test{ty} < Minitest::Test
     samples = [
       "\\xFF\\xFE".b,
       String.new("\\xC3", encoding: Encoding::UTF_8),
-      String.new({ex}.b + "\\xE2\\x82", encoding: Encoding::UTF_8),
+      String.new({ex}.b + {cut}, encoding: Encoding::UTF_8),
       {ex}.encode(Encoding::UTF_16LE),
       {ex}.encode(Encoding::ISO_8859_1, undef: :replace),
       String.new({ex}, encoding: Encoding::UTF_7),

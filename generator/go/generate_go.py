@@ -61,7 +61,7 @@ if err != nil {{
 	panic(err)
 }}
 fmt.Println(id)
-fmt.Printf("stored %d characters\\n", len(id.String()))""", f"{c.compact_example}\nstored {len(c.compact_example)} characters"),
+fmt.Printf("stored %d characters\\n", {"len(id.String())" if c.compact_example.isascii() else "len([]rune(id.String()))"})""", f"{c.compact_example}\nstored {len(c.compact_example)} characters"),
         ("4. Normalize before storing", "Example_compact", f"""fmt.Println({p}.Compact({ex}))""", c.compact_example),
         ("5. Check many values at once", "Example_many", f"""inputs := []string{{{ex}, {bad}, ""}}
 var accepted []string

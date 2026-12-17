@@ -1,0 +1,22 @@
+# frozen_string_literal: true
+
+require_relative "lib/publicprojects/bharat_ayushman_bharat_health_account_number/version"
+
+Gem::Specification.new do |spec|
+  spec.name = "publicprojects-bharat-ayushman-bharat-health-account-number"
+  spec.version = PublicProjects::BharatAyushmanBharatHealthAccountNumber::VERSION
+  spec.authors = ["Joel Parker Henderson"]
+  spec.email = ["joel@joelparkerhenderson.com"]
+  spec.summary = "Validate the Ayushman Bharat Health Account (ABHA) Number of India: format, embedded date and check digit where published."
+  spec.description = "The Ruby twin of the Rust crate bharat-ayushman-bharat-health-account-number: validate the Ayushman Bharat Health Account (ABHA) Number of India (आयुष्मान भारत स्वास्थ्य खाता संख्या (ABHA Number)) with the same rules, error kinds and worked examples. No dependencies."
+  spec.homepage = "https://github.com/publicprojects-io/bharat-ayushman-bharat-health-account-number-with-ruby"
+  spec.licenses = ["MIT", "Apache-2.0", "BSD-3-Clause", "GPL-2.0-only", "GPL-3.0-only", "OGL-UK-3.0", "CC-BY-SA-4.0"]
+  spec.required_ruby_version = ">= 3.0"
+  spec.metadata = {
+    "source_code_uri" => "https://github.com/publicprojects-io/bharat-ayushman-bharat-health-account-number-with-ruby",
+    "documentation_uri" => "https://github.com/publicprojects-io/bharat-ayushman-bharat-health-account-number-with-ruby/blob/main/spec/index.md",
+    "rubygems_mfa_required" => "true"
+  }
+  spec.files = Dir.glob(["lib/**/*.rb", "README.md", "LICENSE.md", "LICENSES/**/*", "spec/index.md"], base: __dir__)
+  spec.require_paths = ["lib"]
+end

@@ -1,0 +1,31 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PublicProjects.LibyaAlRaqmAlWatani", "src\PublicProjects.LibyaAlRaqmAlWatani\PublicProjects.LibyaAlRaqmAlWatani.csproj", "{02CC5654-CE15-5057-B4F4-22C0421B08F4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PublicProjects.LibyaAlRaqmAlWatani.Tests", "tests\PublicProjects.LibyaAlRaqmAlWatani.Tests\PublicProjects.LibyaAlRaqmAlWatani.Tests.csproj", "{8EB127BF-6BF1-513C-87CC-314EC5FC614B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{02CC5654-CE15-5057-B4F4-22C0421B08F4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{02CC5654-CE15-5057-B4F4-22C0421B08F4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{02CC5654-CE15-5057-B4F4-22C0421B08F4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{02CC5654-CE15-5057-B4F4-22C0421B08F4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8EB127BF-6BF1-513C-87CC-314EC5FC614B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8EB127BF-6BF1-513C-87CC-314EC5FC614B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8EB127BF-6BF1-513C-87CC-314EC5FC614B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8EB127BF-6BF1-513C-87CC-314EC5FC614B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1FB2ED1B-3BBA-547D-81E5-E907DB601169}
+	EndGlobalSection
+EndGlobal

@@ -426,7 +426,7 @@ final class {ty}Test extends TestCase
         self::assertTrue($id->equals($again));
         self::assertTrue($id->equals({ty}::parse({ty}::compact({ex}))));
         self::assertFalse($id->equals($id->value()));
-        self::assertSame({s(json.dumps(c.compact_example))}, json_encode($id, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES));
+        self::assertSame({s(json.dumps(c.compact_example, ensure_ascii=False))}, json_encode($id, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES));
     }}
 
     #[DataProvider('worked')]

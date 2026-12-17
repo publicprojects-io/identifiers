@@ -1,0 +1,16 @@
+.{
+    .name = .uganda_national_identification,
+    .version = "0.1.0",
+    .fingerprint = 0xf5c18731a2421a1c, // Changing this has security and trust implications.
+    .minimum_zig_version = "0.17.1",
+    .dependencies = .{},
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        "spec",
+        "README.md",
+        "LICENSE.md",
+        "LICENSES",
+    },
+}

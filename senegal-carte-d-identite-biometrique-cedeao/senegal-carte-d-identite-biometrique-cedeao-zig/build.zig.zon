@@ -1,0 +1,16 @@
+.{
+    .name = .senegal_carte_d_identite,
+    .version = "0.1.0",
+    .fingerprint = 0x0db8e240062154e7, // Changing this has security and trust implications.
+    .minimum_zig_version = "0.17.1",
+    .dependencies = .{},
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        "spec",
+        "README.md",
+        "LICENSE.md",
+        "LICENSES",
+    },
+}

@@ -2,8 +2,8 @@
 """Generate repository navigation READMEs from the identifier metadata and Rust definitions.
 
 Writes:
-  README.md                 Repository overview, 15-language matrix, workflow, 94-identifier index
-  specifications/README.md  Overview and index of all 94 language-neutral specifications
+  README.md                 Repository overview, 15-language matrix, workflow, identifier index
+  specifications/README.md  Overview and index of all language-neutral specifications
   <crate>/README.md         Per-identifier hub linking to all 15 language packages and the spec
 
 Usage: python3 -I generator/generate_readmes.py
@@ -146,7 +146,7 @@ generator/regenerate_all.sh [slug-or-def-name ...]
 # Fast verification: generator tests, specifications, and 15-language differential tests
 generator/check_all.sh --fast
 
-# Full verification across all 1,410 packages and 94 specifications
+# Full verification across all {n_ids * n_langs:,} packages and {n_ids} specifications
 generator/check_all.sh
 
 # Generator invariant tests and targeted per-language checks
@@ -296,7 +296,7 @@ store, or transmit input, and their errors carry no part of the rejected value.
 
 
 def monorepo_readme(ctxs):
-    """Root README.md for the Public Projects monorepo (1,410 packages + 94 specs)."""
+    """Root README.md for the Public Projects monorepo (one package per identifier and language, plus specs)."""
     n_ids = len(ctxs)
     n_langs = len(LANG_META)
     n_pkgs = n_ids * n_langs
