@@ -1,7 +1,7 @@
 ---
 title: "Specification: Individual Health Card (TSI) (Spain)"
 identifier: espana-tarjeta-sanitaria-individual
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | Individual Health Card (TSI) — Tarjeta Sanitaria Individual (TSI) |
 | Country | Spain (España), ISO 3166 code `ES` |
 | Slug | `espana-tarjeta-sanitaria-individual` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`espana-tarjeta-sanitaria-individual`](https://github.com/publicprojects-io/espana-tarjeta-sanitaria-individual/tree/main/implementations/rust) (Rust) |
 

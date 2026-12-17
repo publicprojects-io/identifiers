@@ -1,7 +1,7 @@
 ---
 title: "Specification: Computerized National Identity Card Number (CNIC) (Pakistan)"
 identifier: pakistan-computerized-national-identity-card
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | Computerized National Identity Card Number (CNIC) — قومی شناختی کارڈ نمبر (Qaumī Shanākhtī Card Number) |
 | Country | Pakistan (پاکستان (Pākistān)), ISO 3166 code `PK` |
 | Slug | `pakistan-computerized-national-identity-card` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`pakistan-computerized-national-identity-card`](https://github.com/publicprojects-io/pakistan-computerized-national-identity-card/tree/main/implementations/rust) (Rust) |
 

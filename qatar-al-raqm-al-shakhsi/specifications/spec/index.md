@@ -1,7 +1,7 @@
 ---
 title: "Specification: Qatar ID Number (QID) (Qatar)"
 identifier: qatar-al-raqm-al-shakhsi
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | Qatar ID Number (QID) — الرقم الشخصي (al-Raqm al-Shakhṣī) |
 | Country | Qatar (قطر (Qaṭar)), ISO 3166 code `QA` |
 | Slug | `qatar-al-raqm-al-shakhsi` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`qatar-al-raqm-al-shakhsi`](https://github.com/publicprojects-io/qatar-al-raqm-al-shakhsi/tree/main/implementations/rust) (Rust) |
 

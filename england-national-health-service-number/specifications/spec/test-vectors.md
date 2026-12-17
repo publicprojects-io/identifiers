@@ -1,7 +1,7 @@
 ---
 title: "Test vectors: National Health Service (NHS) Number (England)"
 identifier: england-national-health-service-number
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

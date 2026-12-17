@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: Identity Card Number (Costa Rica)"
 identifier: costa-rica-cedula-de-identidad
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -173,5 +173,5 @@ function check_digits(s, lengths):
 
 ## Source
 
-The reference implementation is section `costa-rica-cedula-de-identidad` of `generator/defs/costa-rica-cedula-de-identidad/defs/rust.rs` in the Rust
+The reference implementation is section `costa-rica-cedula-de-identidad` of `costa-rica-cedula-de-identidad/defs/rust.rs` in the Rust
 generator, emitted as the crate [`costa-rica-cedula-de-identidad`](https://github.com/publicprojects-io/costa-rica-cedula-de-identidad/tree/main/implementations/rust).

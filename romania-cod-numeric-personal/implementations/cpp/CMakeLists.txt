@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.16)
 
 project(romania_cod_numeric_personal
-  VERSION 0.1.0
+  VERSION 0.1.1
   DESCRIPTION "Validate the Personal Numerical Code (CNP) of Romania"
   HOMEPAGE_URL "https://github.com/publicprojects-io/romania-cod-numeric-personal/tree/main/implementations/cpp"
   LANGUAGES CXX)

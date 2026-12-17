@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.16)
 
 project(colombia_cedula_de_ciudadania
-  VERSION 0.1.0
+  VERSION 0.1.1
   DESCRIPTION "Validate the Citizenship Card Number of Colombia"
   HOMEPAGE_URL "https://github.com/publicprojects-io/colombia-cedula-de-ciudadania/tree/main/implementations/cpp"
   LANGUAGES CXX)

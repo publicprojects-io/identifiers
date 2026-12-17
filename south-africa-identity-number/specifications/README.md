@@ -1,7 +1,7 @@
 ---
 title: "south-africa-identity-number-with-specifications"
 identifier: south-africa-identity-number
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

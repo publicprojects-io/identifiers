@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: Personal Identification Number of an Individual (PINFL) (Uzbekistan)"
 identifier: ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -126,5 +126,5 @@ function check_digits(s, lengths):
 
 ## Source
 
-The reference implementation is section `ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami` of `generator/defs/ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami/defs/rust.rs` in the Rust
+The reference implementation is section `ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami` of `ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami/defs/rust.rs` in the Rust
 generator, emitted as the crate [`ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami`](https://github.com/publicprojects-io/ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami/tree/main/implementations/rust).

@@ -31,7 +31,7 @@ whether it was issued, and to whom.
 
 ```toml
 [dependencies]
-ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami = "0.1.0"
+ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami = "0.1.1"
 ```
 
 The minimum supported Rust version is 1.100.

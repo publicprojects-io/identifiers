@@ -1,7 +1,7 @@
 ---
 title: "Specification: Civil Registration Number (Mongolia)"
 identifier: mongol-registriin-dugaar
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | Civil Registration Number — Регистрийн дугаар (Registriin dugaar) |
 | Country | Mongolia (Монгол Улс (Mongol Uls)), ISO 3166 code `MN` |
 | Slug | `mongol-registriin-dugaar` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`mongol-registriin-dugaar`](https://github.com/publicprojects-io/mongol-registriin-dugaar/tree/main/implementations/rust) (Rust) |
 

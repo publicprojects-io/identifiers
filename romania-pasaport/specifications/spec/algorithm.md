@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: National Passport Number (Romania)"
 identifier: romania-pasaport
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -152,5 +152,5 @@ function is_upper_alnum(s):
 
 ## Source
 
-The reference implementation is section `romania-pasaport` of `generator/defs/romania-pasaport/defs/rust.rs` in the Rust
+The reference implementation is section `romania-pasaport` of `romania-pasaport/defs/rust.rs` in the Rust
 generator, emitted as the crate [`romania-pasaport`](https://github.com/publicprojects-io/romania-pasaport/tree/main/implementations/rust).

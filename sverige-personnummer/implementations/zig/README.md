@@ -33,7 +33,7 @@ whether it was issued, and to whom.
 Add the package to your `build.zig.zon` under the name `sverige_personnummer`:
 
 ```sh
-zig fetch --save=sverige_personnummer https://github.com/publicprojects-io/sverige-personnummer/releases/download/implementations/zig/v0.1.0/sverige-personnummer-with-zig-0.1.0.tar.gz
+zig fetch --save=sverige_personnummer https://github.com/publicprojects-io/sverige-personnummer/releases/download/implementations/zig/v0.1.1/sverige-personnummer-with-zig-0.1.1.tar.gz
 ```
 
 Then import its module in `build.zig`:

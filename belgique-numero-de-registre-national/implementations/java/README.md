@@ -36,14 +36,14 @@ Maven:
 <dependency>
   <groupId>io.publicprojects</groupId>
   <artifactId>belgique-numero-de-registre-national-with-java</artifactId>
-  <version>0.1.0</version>
+  <version>0.1.1</version>
 </dependency>
 ```
 
 Gradle:
 
 ```kotlin
-implementation("io.publicprojects:belgique-numero-de-registre-national-with-java:0.1.0")
+implementation("io.publicprojects:belgique-numero-de-registre-national-with-java:0.1.1")
 ```
 
 The package needs Java 17 or later. Its Java package is `io.publicprojects.belgique_numero_de_registre_national` (the JPMS module has the same name), so it can be used alongside the other identifier packages of this family.

@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: Tax Identification Number (NIP) (Poland)"
 identifier: polska-numer-identyfikacji-podatkowej
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -155,5 +155,5 @@ function weighted_sum(digits, weights):
 
 ## Source
 
-The reference implementation is section `polska-numer-identyfikacji-podatkowej` of `generator/defs/polska-numer-identyfikacji-podatkowej/defs/rust.rs` in the Rust
+The reference implementation is section `polska-numer-identyfikacji-podatkowej` of `polska-numer-identyfikacji-podatkowej/defs/rust.rs` in the Rust
 generator, emitted as the crate [`polska-numer-identyfikacji-podatkowej`](https://github.com/publicprojects-io/polska-numer-identyfikacji-podatkowej/tree/main/implementations/rust).

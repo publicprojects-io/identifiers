@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: Personal Numerical Code (CNP) (Romania)"
 identifier: romania-cod-numeric-personal
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -243,5 +243,5 @@ function is_month_day(month, day):
 
 ## Source
 
-The reference implementation is section `romania-cod-numeric-personal` of `generator/defs/romania-cod-numeric-personal/defs/rust.rs` in the Rust
+The reference implementation is section `romania-cod-numeric-personal` of `romania-cod-numeric-personal/defs/rust.rs` in the Rust
 generator, emitted as the crate [`romania-cod-numeric-personal`](https://github.com/publicprojects-io/romania-cod-numeric-personal/tree/main/implementations/rust).

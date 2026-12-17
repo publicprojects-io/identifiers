@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: Civil ID Number (Kuwait)"
 identifier: al-kuwayt-al-raqm-al-madani
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -224,5 +224,5 @@ function is_calendar_date(year, month, day):
 
 ## Source
 
-The reference implementation is section `al-kuwayt-al-raqm-al-madani` of `generator/defs/al-kuwayt-al-raqm-al-madani/defs/rust.rs` in the Rust
+The reference implementation is section `al-kuwayt-al-raqm-al-madani` of `al-kuwayt-al-raqm-al-madani/defs/rust.rs` in the Rust
 generator, emitted as the crate [`al-kuwayt-al-raqm-al-madani`](https://github.com/publicprojects-io/al-kuwayt-al-raqm-al-madani/tree/main/implementations/rust).

@@ -35,7 +35,7 @@ Add the package to the dependencies in `mix.exs`:
 ```elixir
 def deps do
   [
-    {:cymru_rhif_y_gwasanaeth_iechyd_gwladol, "~> 0.1.0"}
+    {:cymru_rhif_y_gwasanaeth_iechyd_gwladol, "~> 0.1.1"}
   ]
 end
 ```

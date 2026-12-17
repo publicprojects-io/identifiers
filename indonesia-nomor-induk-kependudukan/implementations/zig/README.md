@@ -33,7 +33,7 @@ whether it was issued, and to whom.
 Add the package to your `build.zig.zon` under the name `indonesia_nomor_induk_kependudukan`:
 
 ```sh
-zig fetch --save=indonesia_nomor_induk_kependudukan https://github.com/publicprojects-io/indonesia-nomor-induk-kependudukan/releases/download/implementations/zig/v0.1.0/indonesia-nomor-induk-kependudukan-with-zig-0.1.0.tar.gz
+zig fetch --save=indonesia_nomor_induk_kependudukan https://github.com/publicprojects-io/indonesia-nomor-induk-kependudukan/releases/download/implementations/zig/v0.1.1/indonesia-nomor-induk-kependudukan-with-zig-0.1.1.tar.gz
 ```
 
 Then import its module in `build.zig`:

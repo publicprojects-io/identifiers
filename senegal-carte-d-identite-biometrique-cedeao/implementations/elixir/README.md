@@ -35,7 +35,7 @@ Add the package to the dependencies in `mix.exs`:
 ```elixir
 def deps do
   [
-    {:senegal_carte_d_identite_biometrique_cedeao, "~> 0.1.0"}
+    {:senegal_carte_d_identite_biometrique_cedeao, "~> 0.1.1"}
   ]
 end
 ```

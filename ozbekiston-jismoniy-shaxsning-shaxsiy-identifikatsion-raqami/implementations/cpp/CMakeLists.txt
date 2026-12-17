@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.16)
 
 project(ozbekiston_jismoniy_shaxsning_shaxsiy_identifikatsion_raqami
-  VERSION 0.1.0
+  VERSION 0.1.1
   DESCRIPTION "Validate the Personal Identification Number of an Individual (PINFL) of Uzbekistan"
   HOMEPAGE_URL "https://github.com/publicprojects-io/ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami/tree/main/implementations/cpp"
   LANGUAGES CXX)

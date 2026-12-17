@@ -1,7 +1,7 @@
 ---
 title: "Identifier: Birth Number / 11-digit Personal ID (Norway)"
 identifier: norge-fodselsnummer
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

@@ -31,7 +31,7 @@ whether it was issued, and to whom.
 
 ```toml
 [dependencies]
-colombia-cedula-de-ciudadania = "0.1.0"
+colombia-cedula-de-ciudadania = "0.1.1"
 ```
 
 The minimum supported Rust version is 1.100.

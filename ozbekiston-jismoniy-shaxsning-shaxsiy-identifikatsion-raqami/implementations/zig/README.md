@@ -33,7 +33,7 @@ whether it was issued, and to whom.
 Add the package to your `build.zig.zon` under the name `ozbekiston_jismoniy_shaxsning_shaxsiy_identifikatsion_raqami`:
 
 ```sh
-zig fetch --save=ozbekiston_jismoniy_shaxsning_shaxsiy_identifikatsion_raqami https://github.com/publicprojects-io/ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami/releases/download/implementations/zig/v0.1.0/ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami-with-zig-0.1.0.tar.gz
+zig fetch --save=ozbekiston_jismoniy_shaxsning_shaxsiy_identifikatsion_raqami https://github.com/publicprojects-io/ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami/releases/download/implementations/zig/v0.1.1/ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami-with-zig-0.1.1.tar.gz
 ```
 
 Then import its module in `build.zig`:

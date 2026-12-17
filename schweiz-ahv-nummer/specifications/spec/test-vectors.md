@@ -1,7 +1,7 @@
 ---
 title: "Test vectors: Swiss Social Security Number (AHV/AVS Number) (Switzerland)"
 identifier: schweiz-ahv-nummer
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

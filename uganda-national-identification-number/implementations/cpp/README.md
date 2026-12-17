@@ -37,7 +37,7 @@ project, or let CMake fetch it and link the target `publicprojects::uganda_natio
 include(FetchContent)
 FetchContent_Declare(uganda_national_identification_number
   GIT_REPOSITORY https://github.com/publicprojects-io/uganda-national-identification-number.git
-  GIT_TAG implementations/cpp/v0.1.0
+  GIT_TAG implementations/cpp/v0.1.1
   SOURCE_SUBDIR implementations/cpp)
 FetchContent_MakeAvailable(uganda_national_identification_number)
 target_link_libraries(your_target PRIVATE publicprojects::uganda_national_identification_number)

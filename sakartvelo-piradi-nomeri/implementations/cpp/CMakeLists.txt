@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.16)
 
 project(sakartvelo_piradi_nomeri
-  VERSION 0.1.0
+  VERSION 0.1.1
   DESCRIPTION "Validate the Personal Number of Georgia"
   HOMEPAGE_URL "https://github.com/publicprojects-io/sakartvelo-piradi-nomeri/tree/main/implementations/cpp"
   LANGUAGES CXX)

@@ -1,7 +1,7 @@
 ---
 title: "Specification: Personal Numerical Code (CNP) (Romania)"
 identifier: romania-cod-numeric-personal
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | Personal Numerical Code (CNP) — Cod Numeric Personal (CNP) |
 | Country | Romania (România), ISO 3166 code `RO` |
 | Slug | `romania-cod-numeric-personal` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`romania-cod-numeric-personal`](https://github.com/publicprojects-io/romania-cod-numeric-personal/tree/main/implementations/rust) (Rust) |
 

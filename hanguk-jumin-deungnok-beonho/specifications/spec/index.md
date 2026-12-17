@@ -1,7 +1,7 @@
 ---
 title: "Specification: Resident Registration Number (RRN) (South Korea)"
 identifier: hanguk-jumin-deungnok-beonho
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | Resident Registration Number (RRN) — 주민등록번호 (Jumin Deungnok Beonho) |
 | Country | South Korea (한국 (Hanguk)), ISO 3166 code `KR` |
 | Slug | `hanguk-jumin-deungnok-beonho` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`hanguk-jumin-deungnok-beonho`](https://github.com/publicprojects-io/hanguk-jumin-deungnok-beonho/tree/main/implementations/rust) (Rust) |
 

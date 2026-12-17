@@ -1,7 +1,7 @@
 defmodule PublicProjects.UnitedStatesSocialSecurityNumber.MixProject do
   use Mix.Project
 
-  @version "0.1.0"
+  @version "0.1.1"
   @source_url "https://github.com/publicprojects-io/united-states-social-security-number"
   @package_url "https://github.com/publicprojects-io/united-states-social-security-number/tree/main/implementations/elixir"
 

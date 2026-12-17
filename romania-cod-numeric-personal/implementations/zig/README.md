@@ -33,7 +33,7 @@ whether it was issued, and to whom.
 Add the package to your `build.zig.zon` under the name `romania_cod_numeric_personal`:
 
 ```sh
-zig fetch --save=romania_cod_numeric_personal https://github.com/publicprojects-io/romania-cod-numeric-personal/releases/download/implementations/zig/v0.1.0/romania-cod-numeric-personal-with-zig-0.1.0.tar.gz
+zig fetch --save=romania_cod_numeric_personal https://github.com/publicprojects-io/romania-cod-numeric-personal/releases/download/implementations/zig/v0.1.1/romania-cod-numeric-personal-with-zig-0.1.1.tar.gz
 ```
 
 Then import its module in `build.zig`:

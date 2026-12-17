@@ -37,7 +37,7 @@ project, or let CMake fetch it and link the target `publicprojects::tuaisceart_e
 include(FetchContent)
 FetchContent_Declare(tuaisceart_eireann_health_and_care_number
   GIT_REPOSITORY https://github.com/publicprojects-io/tuaisceart-eireann-health-and-care-number.git
-  GIT_TAG implementations/cpp/v0.1.0
+  GIT_TAG implementations/cpp/v0.1.1
   SOURCE_SUBDIR implementations/cpp)
 FetchContent_MakeAvailable(tuaisceart_eireann_health_and_care_number)
 target_link_libraries(your_target PRIVATE publicprojects::tuaisceart_eireann_health_and_care_number)

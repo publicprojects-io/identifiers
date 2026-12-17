@@ -33,7 +33,7 @@ whether it was issued, and to whom.
 Add the package to your `build.zig.zon` under the name `mexico_clave_unica_de_registro_de_poblacion`:
 
 ```sh
-zig fetch --save=mexico_clave_unica_de_registro_de_poblacion https://github.com/publicprojects-io/mexico-clave-unica-de-registro-de-poblacion/releases/download/implementations/zig/v0.1.0/mexico-clave-unica-de-registro-de-poblacion-with-zig-0.1.0.tar.gz
+zig fetch --save=mexico_clave_unica_de_registro_de_poblacion https://github.com/publicprojects-io/mexico-clave-unica-de-registro-de-poblacion/releases/download/implementations/zig/v0.1.1/mexico-clave-unica-de-registro-de-poblacion-with-zig-0.1.1.tar.gz
 ```
 
 Then import its module in `build.zig`:

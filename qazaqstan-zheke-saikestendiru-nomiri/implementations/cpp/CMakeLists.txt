@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.16)
 
 project(qazaqstan_zheke_saikestendiru_nomiri
-  VERSION 0.1.0
+  VERSION 0.1.1
   DESCRIPTION "Validate the Individual Identification Number (IIN) of Kazakhstan"
   HOMEPAGE_URL "https://github.com/publicprojects-io/qazaqstan-zheke-saikestendiru-nomiri/tree/main/implementations/cpp"
   LANGUAGES CXX)

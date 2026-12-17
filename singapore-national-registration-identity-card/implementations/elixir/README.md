@@ -35,7 +35,7 @@ Add the package to the dependencies in `mix.exs`:
 ```elixir
 def deps do
   [
-    {:singapore_national_registration_identity_card, "~> 0.1.0"}
+    {:singapore_national_registration_identity_card, "~> 0.1.1"}
   ]
 end
 ```

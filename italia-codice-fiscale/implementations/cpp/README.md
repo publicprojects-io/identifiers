@@ -37,7 +37,7 @@ project, or let CMake fetch it and link the target `publicprojects::italia_codic
 include(FetchContent)
 FetchContent_Declare(italia_codice_fiscale
   GIT_REPOSITORY https://github.com/publicprojects-io/italia-codice-fiscale.git
-  GIT_TAG implementations/cpp/v0.1.0
+  GIT_TAG implementations/cpp/v0.1.1
   SOURCE_SUBDIR implementations/cpp)
 FetchContent_MakeAvailable(italia_codice_fiscale)
 target_link_libraries(your_target PRIVATE publicprojects::italia_codice_fiscale)

@@ -1,7 +1,7 @@
 ---
 title: "Specification: Social Insurance Number (SVNR) (Austria)"
 identifier: osterreich-sozialversicherungsnummer
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | Social Insurance Number (SVNR) — Sozialversicherungsnummer (SVNR) |
 | Country | Austria (Österreich), ISO 3166 code `AT` |
 | Slug | `osterreich-sozialversicherungsnummer` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`osterreich-sozialversicherungsnummer`](https://github.com/publicprojects-io/osterreich-sozialversicherungsnummer/tree/main/implementations/rust) (Rust) |
 

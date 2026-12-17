@@ -1,7 +1,7 @@
 ---
 title: "Specification: National Identification Card Number (Taiwan)"
 identifier: taiwan-guomin-shenfenzheng-tongyi-bianhao
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | National Identification Card Number — 國民身分證統一編號 (Guómín Shēnfènzhèng Tǒngyī Biānhào) |
 | Country | Taiwan (臺灣 (Táiwān)), ISO 3166 code `TW` |
 | Slug | `taiwan-guomin-shenfenzheng-tongyi-bianhao` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`taiwan-guomin-shenfenzheng-tongyi-bianhao`](https://github.com/publicprojects-io/taiwan-guomin-shenfenzheng-tongyi-bianhao/tree/main/implementations/rust) (Rust) |
 

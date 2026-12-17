@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: Citizen Service Number (BSN) (Netherlands)"
 identifier: nederland-burgerservice-nummer
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -140,5 +140,5 @@ function digits_of(s):
 
 ## Source
 
-The reference implementation is section `nederland-burgerservice-nummer` of `generator/defs/nederland-burgerservice-nummer/defs/rust.rs` in the Rust
+The reference implementation is section `nederland-burgerservice-nummer` of `nederland-burgerservice-nummer/defs/rust.rs` in the Rust
 generator, emitted as the crate [`nederland-burgerservice-nummer`](https://github.com/publicprojects-io/nederland-burgerservice-nummer/tree/main/implementations/rust).

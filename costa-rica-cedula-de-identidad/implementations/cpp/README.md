@@ -37,7 +37,7 @@ project, or let CMake fetch it and link the target `publicprojects::costa_rica_c
 include(FetchContent)
 FetchContent_Declare(costa_rica_cedula_de_identidad
   GIT_REPOSITORY https://github.com/publicprojects-io/costa-rica-cedula-de-identidad.git
-  GIT_TAG implementations/cpp/v0.1.0
+  GIT_TAG implementations/cpp/v0.1.1
   SOURCE_SUBDIR implementations/cpp)
 FetchContent_MakeAvailable(costa_rica_cedula_de_identidad)
 target_link_libraries(your_target PRIVATE publicprojects::costa_rica_cedula_de_identidad)

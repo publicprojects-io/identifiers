@@ -1,6 +1,6 @@
 {
   "name": "@publicprojects/malaysia-kad-pengenalan-with-typescript",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Validate the MyKad Number (NRIC) of Malaysia: format, embedded date and check digit where published.",
   "keywords": [
     "national-identifier",

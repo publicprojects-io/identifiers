@@ -1,7 +1,7 @@
 ---
 title: "Specification: Personal Number (Georgia)"
 identifier: sakartvelo-piradi-nomeri
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | Personal Number — პირადი ნომერი (Piradi nomeri) |
 | Country | Georgia (საქართველო (Sakartvelo)), ISO 3166 code `GE` |
 | Slug | `sakartvelo-piradi-nomeri` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`sakartvelo-piradi-nomeri`](https://github.com/publicprojects-io/sakartvelo-piradi-nomeri/tree/main/implementations/rust) (Rust) |
 

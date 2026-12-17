@@ -1,7 +1,7 @@
 ---
 title: "Specification: National Code (Iran)"
 identifier: iran-kod-e-melli
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | National Code — کد ملی (Kod-e Melli) |
 | Country | Iran (ایران (Īrān)), ISO 3166 code `IR` |
 | Slug | `iran-kod-e-melli` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`iran-kod-e-melli`](https://github.com/publicprojects-io/iran-kod-e-melli/tree/main/implementations/rust) (Rust) |
 

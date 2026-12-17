@@ -1,7 +1,7 @@
 ---
 title: "Specification: Swiss Social Security Number (AHV/AVS Number) (Switzerland)"
 identifier: schweiz-ahv-nummer
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | Swiss Social Security Number (AHV/AVS Number) — AHV-Nummer / Numéro AVS |
 | Country | Switzerland (Schweiz / Suisse / Svizzera), ISO 3166 code `CH` |
 | Slug | `schweiz-ahv-nummer` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`schweiz-ahv-nummer`](https://github.com/publicprojects-io/schweiz-ahv-nummer/tree/main/implementations/rust) (Rust) |
 

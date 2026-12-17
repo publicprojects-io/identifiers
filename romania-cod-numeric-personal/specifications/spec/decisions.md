@@ -1,7 +1,7 @@
 ---
 title: "Decisions: Personal Numerical Code (CNP) (Romania)"
 identifier: romania-cod-numeric-personal
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Specification: Birth Number / Personal Number (Slovakia)"
 identifier: slovensko-rodne-cislo
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | Birth Number / Personal Number — Rodné číslo (RČ) |
 | Country | Slovakia (Slovensko), ISO 3166 code `SK` |
 | Slug | `slovensko-rodne-cislo` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`slovensko-rodne-cislo`](https://github.com/publicprojects-io/slovensko-rodne-cislo/tree/main/implementations/rust) (Rust) |
 

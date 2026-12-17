@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: Population Identification Number (NIK) (Indonesia)"
 identifier: indonesia-nomor-induk-kependudukan
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -199,5 +199,5 @@ function is_month_day(month, day):
 
 ## Source
 
-The reference implementation is section `indonesia-nomor-induk-kependudukan` of `generator/defs/indonesia-nomor-induk-kependudukan/defs/rust.rs` in the Rust
+The reference implementation is section `indonesia-nomor-induk-kependudukan` of `indonesia-nomor-induk-kependudukan/defs/rust.rs` in the Rust
 generator, emitted as the crate [`indonesia-nomor-induk-kependudukan`](https://github.com/publicprojects-io/indonesia-nomor-induk-kependudukan/tree/main/implementations/rust).

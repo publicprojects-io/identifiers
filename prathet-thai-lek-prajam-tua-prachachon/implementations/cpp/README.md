@@ -37,7 +37,7 @@ project, or let CMake fetch it and link the target `publicprojects::prathet_thai
 include(FetchContent)
 FetchContent_Declare(prathet_thai_lek_prajam_tua_prachachon
   GIT_REPOSITORY https://github.com/publicprojects-io/prathet-thai-lek-prajam-tua-prachachon.git
-  GIT_TAG implementations/cpp/v0.1.0
+  GIT_TAG implementations/cpp/v0.1.1
   SOURCE_SUBDIR implementations/cpp)
 FetchContent_MakeAvailable(prathet_thai_lek_prajam_tua_prachachon)
 target_link_libraries(your_target PRIVATE publicprojects::prathet_thai_lek_prajam_tua_prachachon)

@@ -1,7 +1,7 @@
 {
   "identifier": "pakistan-computerized-national-identity-card",
   "crate": "pakistan-computerized-national-identity-card",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "kinds": {
     "Characters": "characters that cannot appear in this identifier",
     "Length": "the wrong number of characters",

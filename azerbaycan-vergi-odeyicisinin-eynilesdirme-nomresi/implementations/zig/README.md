@@ -33,7 +33,7 @@ whether it was issued, and to whom.
 Add the package to your `build.zig.zon` under the name `azerbaycan_vergi_odeyicisinin_eynilesdirme_nomresi`:
 
 ```sh
-zig fetch --save=azerbaycan_vergi_odeyicisinin_eynilesdirme_nomresi https://github.com/publicprojects-io/azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi/releases/download/implementations/zig/v0.1.0/azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi-with-zig-0.1.0.tar.gz
+zig fetch --save=azerbaycan_vergi_odeyicisinin_eynilesdirme_nomresi https://github.com/publicprojects-io/azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi/releases/download/implementations/zig/v0.1.1/azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi-with-zig-0.1.1.tar.gz
 ```
 
 Then import its module in `build.zig`:

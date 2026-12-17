@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.16)
 
 project(united_kingdom_national_insurance_number
-  VERSION 0.1.0
+  VERSION 0.1.1
   DESCRIPTION "Validate the National Insurance Number (NINO) of United Kingdom"
   HOMEPAGE_URL "https://github.com/publicprojects-io/united-kingdom-national-insurance-number/tree/main/implementations/cpp"
   LANGUAGES CXX)

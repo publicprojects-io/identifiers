@@ -37,7 +37,7 @@ project, or let CMake fetch it and link the target `publicprojects::pilipinas_ph
 include(FetchContent)
 FetchContent_Declare(pilipinas_philhealth_identification_number
   GIT_REPOSITORY https://github.com/publicprojects-io/pilipinas-philhealth-identification-number.git
-  GIT_TAG implementations/cpp/v0.1.0
+  GIT_TAG implementations/cpp/v0.1.1
   SOURCE_SUBDIR implementations/cpp)
 FetchContent_MakeAvailable(pilipinas_philhealth_identification_number)
 target_link_libraries(your_target PRIVATE publicprojects::pilipinas_philhealth_identification_number)

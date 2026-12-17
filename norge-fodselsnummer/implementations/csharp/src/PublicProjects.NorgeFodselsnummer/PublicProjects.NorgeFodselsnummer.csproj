@@ -15,7 +15,7 @@
     <RootNamespace>PublicProjects</RootNamespace>
 
     <PackageId>PublicProjects.NorgeFodselsnummer</PackageId>
-    <Version>0.1.0</Version>
+    <Version>0.1.1</Version>
     <Authors>Joel Parker Henderson</Authors>
     <Description>Validate the Birth Number / 11-digit Personal ID of Norway: format, embedded date and check digit where published.</Description>
     <PackageTags>national-identifier;identity;validation;checksum;no</PackageTags>

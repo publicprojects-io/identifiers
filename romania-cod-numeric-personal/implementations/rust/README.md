@@ -31,7 +31,7 @@ whether it was issued, and to whom.
 
 ```toml
 [dependencies]
-romania-cod-numeric-personal = "0.1.0"
+romania-cod-numeric-personal = "0.1.1"
 ```
 
 The minimum supported Rust version is 1.100.

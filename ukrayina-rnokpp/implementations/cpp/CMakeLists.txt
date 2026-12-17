@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.16)
 
 project(ukrayina_rnokpp
-  VERSION 0.1.0
+  VERSION 0.1.1
   DESCRIPTION "Validate the Taxpayer Registration Card Number (RNOKPP) of Ukraine"
   HOMEPAGE_URL "https://github.com/publicprojects-io/ukrayina-rnokpp/tree/main/implementations/cpp"
   LANGUAGES CXX)

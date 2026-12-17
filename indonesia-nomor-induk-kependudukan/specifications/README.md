@@ -1,7 +1,7 @@
 ---
 title: "indonesia-nomor-induk-kependudukan-with-specifications"
 identifier: indonesia-nomor-induk-kependudukan
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

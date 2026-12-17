@@ -1,7 +1,7 @@
 ---
 title: "Glossary: Individual Identification Number (IIN) (Kazakhstan)"
 identifier: qazaqstan-zheke-saikestendiru-nomiri
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

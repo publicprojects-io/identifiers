@@ -33,7 +33,7 @@ whether it was issued, and to whom.
 Add the package to your `build.zig.zon` under the name `colombia_cedula_de_ciudadania`:
 
 ```sh
-zig fetch --save=colombia_cedula_de_ciudadania https://github.com/publicprojects-io/colombia-cedula-de-ciudadania/releases/download/implementations/zig/v0.1.0/colombia-cedula-de-ciudadania-with-zig-0.1.0.tar.gz
+zig fetch --save=colombia_cedula_de_ciudadania https://github.com/publicprojects-io/colombia-cedula-de-ciudadania/releases/download/implementations/zig/v0.1.1/colombia-cedula-de-ciudadania-with-zig-0.1.1.tar.gz
 ```
 
 Then import its module in `build.zig`:

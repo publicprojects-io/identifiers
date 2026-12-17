@@ -37,7 +37,7 @@ project, or let CMake fetch it and link the target `publicprojects::south_africa
 include(FetchContent)
 FetchContent_Declare(south_africa_identity_number
   GIT_REPOSITORY https://github.com/publicprojects-io/south-africa-identity-number.git
-  GIT_TAG implementations/cpp/v0.1.0
+  GIT_TAG implementations/cpp/v0.1.1
   SOURCE_SUBDIR implementations/cpp)
 FetchContent_MakeAvailable(south_africa_identity_number)
 target_link_libraries(your_target PRIVATE publicprojects::south_africa_identity_number)

@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: Individual Healthcare Identifier (IHI) (Australia)"
 identifier: australia-individual-healthcare-identifier
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -150,5 +150,5 @@ function luhn_valid(digits):
 
 ## Source
 
-The reference implementation is section `australia-individual-healthcare-identifier` of `generator/defs/australia-individual-healthcare-identifier/defs/rust.rs` in the Rust
+The reference implementation is section `australia-individual-healthcare-identifier` of `australia-individual-healthcare-identifier/defs/rust.rs` in the Rust
 generator, emitted as the crate [`australia-individual-healthcare-identifier`](https://github.com/publicprojects-io/australia-individual-healthcare-identifier/tree/main/implementations/rust).

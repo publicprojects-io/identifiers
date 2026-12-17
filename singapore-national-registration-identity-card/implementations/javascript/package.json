@@ -1,6 +1,6 @@
 {
   "name": "@publicprojects/singapore-national-registration-identity-card-with-javascript",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Validate the National Registration Identity Card Number (NRIC) / Foreign Identification Number (FIN) of Singapore: format, embedded date and check digit where published. Vanilla JavaScript, no dependencies.",
   "keywords": [
     "national-identifier",

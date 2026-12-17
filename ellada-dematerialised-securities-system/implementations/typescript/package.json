@@ -1,6 +1,6 @@
 {
   "name": "@publicprojects/ellada-dematerialised-securities-system-with-typescript",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Validate the Dematerialised Securities System (DSS) Investor Share Code of Greece: format, embedded date and check digit where published.",
   "keywords": [
     "national-identifier",

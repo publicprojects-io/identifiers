@@ -37,7 +37,7 @@ project, or let CMake fetch it and link the target `publicprojects::espana_codig
 include(FetchContent)
 FetchContent_Declare(espana_codigo_de_identificacion_fiscal
   GIT_REPOSITORY https://github.com/publicprojects-io/espana-codigo-de-identificacion-fiscal.git
-  GIT_TAG implementations/cpp/v0.1.0
+  GIT_TAG implementations/cpp/v0.1.1
   SOURCE_SUBDIR implementations/cpp)
 FetchContent_MakeAvailable(espana_codigo_de_identificacion_fiscal)
 target_link_libraries(your_target PRIVATE publicprojects::espana_codigo_de_identificacion_fiscal)

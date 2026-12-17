@@ -35,7 +35,7 @@ Add the package to the dependencies in `mix.exs`:
 ```elixir
 def deps do
   [
-    {:guatemala_codigo_unico_de_identificacion, "~> 0.1.0"}
+    {:guatemala_codigo_unico_de_identificacion, "~> 0.1.1"}
   ]
 end
 ```

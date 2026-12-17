@@ -1,7 +1,7 @@
 ---
 title: "Specification: Unique Population Registry Code (CURP) (Mexico)"
 identifier: mexico-clave-unica-de-registro-de-poblacion
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | Unique Population Registry Code (CURP) — Clave Única de Registro de Población (CURP) |
 | Country | Mexico (México), ISO 3166 code `MX` |
 | Slug | `mexico-clave-unica-de-registro-de-poblacion` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`mexico-clave-unica-de-registro-de-poblacion`](https://github.com/publicprojects-io/mexico-clave-unica-de-registro-de-poblacion/tree/main/implementations/rust) (Rust) |
 

@@ -1,6 +1,6 @@
 {
   "name": "@publicprojects/bharat-permanent-account-number-with-typescript",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Validate the Permanent Account Number (PAN) of India: format, embedded date and check digit where published.",
   "keywords": [
     "national-identifier",

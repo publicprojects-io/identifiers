@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: Individual Health Identifier (IHI) (Eire)"
 identifier: eire-individual-health-identifier
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -123,5 +123,5 @@ function check_digits(s, lengths):
 
 ## Source
 
-The reference implementation is section `eire-individual-health-identifier` of `generator/defs/eire-individual-health-identifier/defs/rust.rs` in the Rust
+The reference implementation is section `eire-individual-health-identifier` of `eire-individual-health-identifier/defs/rust.rs` in the Rust
 generator, emitted as the crate [`eire-individual-health-identifier`](https://github.com/publicprojects-io/eire-individual-health-identifier/tree/main/implementations/rust).

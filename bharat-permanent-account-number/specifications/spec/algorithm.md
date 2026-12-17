@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: Permanent Account Number (PAN) (India)"
 identifier: bharat-permanent-account-number
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -174,5 +174,5 @@ function field(s):
 
 ## Source
 
-The reference implementation is section `bharat-permanent-account-number` of `generator/defs/bharat-permanent-account-number/defs/rust.rs` in the Rust
+The reference implementation is section `bharat-permanent-account-number` of `bharat-permanent-account-number/defs/rust.rs` in the Rust
 generator, emitted as the crate [`bharat-permanent-account-number`](https://github.com/publicprojects-io/bharat-permanent-account-number/tree/main/implementations/rust).

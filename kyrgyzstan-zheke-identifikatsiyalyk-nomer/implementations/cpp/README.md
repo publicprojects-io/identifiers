@@ -37,7 +37,7 @@ project, or let CMake fetch it and link the target `publicprojects::kyrgyzstan_z
 include(FetchContent)
 FetchContent_Declare(kyrgyzstan_zheke_identifikatsiyalyk_nomer
   GIT_REPOSITORY https://github.com/publicprojects-io/kyrgyzstan-zheke-identifikatsiyalyk-nomer.git
-  GIT_TAG implementations/cpp/v0.1.0
+  GIT_TAG implementations/cpp/v0.1.1
   SOURCE_SUBDIR implementations/cpp)
 FetchContent_MakeAvailable(kyrgyzstan_zheke_identifikatsiyalyk_nomer)
 target_link_libraries(your_target PRIVATE publicprojects::kyrgyzstan_zheke_identifikatsiyalyk_nomer)

@@ -37,7 +37,7 @@ project, or let CMake fetch it and link the target `publicprojects::alba_communi
 include(FetchContent)
 FetchContent_Declare(alba_community_health_index
   GIT_REPOSITORY https://github.com/publicprojects-io/alba-community-health-index.git
-  GIT_TAG implementations/cpp/v0.1.0
+  GIT_TAG implementations/cpp/v0.1.1
   SOURCE_SUBDIR implementations/cpp)
 FetchContent_MakeAvailable(alba_community_health_index)
 target_link_libraries(your_target PRIVATE publicprojects::alba_community_health_index)

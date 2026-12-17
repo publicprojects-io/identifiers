@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: National Identification Number (Matricule) (Luxembourg)"
 identifier: luxembourg-matricule
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -248,5 +248,5 @@ function is_calendar_date(year, month, day):
 
 ## Source
 
-The reference implementation is section `luxembourg-matricule` of `generator/defs/luxembourg-matricule/defs/rust.rs` in the Rust
+The reference implementation is section `luxembourg-matricule` of `luxembourg-matricule/defs/rust.rs` in the Rust
 generator, emitted as the crate [`luxembourg-matricule`](https://github.com/publicprojects-io/luxembourg-matricule/tree/main/implementations/rust).

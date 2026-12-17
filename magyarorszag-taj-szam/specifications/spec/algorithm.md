@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: Social Security Identification Sign (TAJ) (Hungary)"
 identifier: magyarorszag-taj-szam
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -151,5 +151,5 @@ function weighted_sum(digits, weights):
 
 ## Source
 
-The reference implementation is section `magyarorszag-taj-szam` of `generator/defs/magyarorszag-taj-szam/defs/rust.rs` in the Rust
+The reference implementation is section `magyarorszag-taj-szam` of `magyarorszag-taj-szam/defs/rust.rs` in the Rust
 generator, emitted as the crate [`magyarorszag-taj-szam`](https://github.com/publicprojects-io/magyarorszag-taj-szam/tree/main/implementations/rust).

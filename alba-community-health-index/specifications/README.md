@@ -1,7 +1,7 @@
 ---
 title: "alba-community-health-index-with-specifications"
 identifier: alba-community-health-index
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

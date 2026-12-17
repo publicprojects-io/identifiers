@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: Turkish Republic Identity Number (Turkey)"
 identifier: turkiye-tc-kimlik-numarasi
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -149,5 +149,5 @@ function digits_of(s):
 
 ## Source
 
-The reference implementation is section `turkiye-tc-kimlik-numarasi` of `generator/defs/turkiye-tc-kimlik-numarasi/defs/rust.rs` in the Rust
+The reference implementation is section `turkiye-tc-kimlik-numarasi` of `turkiye-tc-kimlik-numarasi/defs/rust.rs` in the Rust
 generator, emitted as the crate [`turkiye-tc-kimlik-numarasi`](https://github.com/publicprojects-io/turkiye-tc-kimlik-numarasi/tree/main/implementations/rust).

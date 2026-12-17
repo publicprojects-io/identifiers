@@ -31,7 +31,7 @@ whether it was issued, and to whom.
 
 ```toml
 [dependencies]
-viet-nam-can-cuoc-cong-dan = "0.1.0"
+viet-nam-can-cuoc-cong-dan = "0.1.1"
 ```
 
 The minimum supported Rust version is 1.100.

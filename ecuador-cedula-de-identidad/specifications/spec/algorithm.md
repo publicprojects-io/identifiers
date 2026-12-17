@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: Identity Card Number (Ecuador)"
 identifier: ecuador-cedula-de-identidad
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -186,5 +186,5 @@ function field(s):
 
 ## Source
 
-The reference implementation is section `ecuador-cedula-de-identidad` of `generator/defs/ecuador-cedula-de-identidad/defs/rust.rs` in the Rust
+The reference implementation is section `ecuador-cedula-de-identidad` of `ecuador-cedula-de-identidad/defs/rust.rs` in the Rust
 generator, emitted as the crate [`ecuador-cedula-de-identidad`](https://github.com/publicprojects-io/ecuador-cedula-de-identidad/tree/main/implementations/rust).

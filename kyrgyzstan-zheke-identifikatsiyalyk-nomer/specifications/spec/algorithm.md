@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: Personal Identification Number (PIN) (Kyrgyzstan)"
 identifier: kyrgyzstan-zheke-identifikatsiyalyk-nomer
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -182,5 +182,5 @@ function is_calendar_date(year, month, day):
 
 ## Source
 
-The reference implementation is section `kyrgyzstan-zheke-identifikatsiyalyk-nomer` of `generator/defs/kyrgyzstan-zheke-identifikatsiyalyk-nomer/defs/rust.rs` in the Rust
+The reference implementation is section `kyrgyzstan-zheke-identifikatsiyalyk-nomer` of `kyrgyzstan-zheke-identifikatsiyalyk-nomer/defs/rust.rs` in the Rust
 generator, emitted as the crate [`kyrgyzstan-zheke-identifikatsiyalyk-nomer`](https://github.com/publicprojects-io/kyrgyzstan-zheke-identifikatsiyalyk-nomer/tree/main/implementations/rust).

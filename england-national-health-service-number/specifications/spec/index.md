@@ -1,7 +1,7 @@
 ---
 title: "Specification: National Health Service (NHS) Number (England)"
 identifier: england-national-health-service-number
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | National Health Service (NHS) Number |
 | Country | England, ISO 3166 code `GB-ENG` |
 | Slug | `england-national-health-service-number` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`england-national-health-service-number`](https://github.com/publicprojects-io/england-national-health-service-number/tree/main/implementations/rust) (Rust) |
 

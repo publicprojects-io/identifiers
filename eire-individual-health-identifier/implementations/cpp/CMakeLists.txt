@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.16)
 
 project(eire_individual_health_identifier
-  VERSION 0.1.0
+  VERSION 0.1.1
   DESCRIPTION "Validate the Individual Health Identifier (IHI) of Eire"
   HOMEPAGE_URL "https://github.com/publicprojects-io/eire-individual-health-identifier/tree/main/implementations/cpp"
   LANGUAGES CXX)

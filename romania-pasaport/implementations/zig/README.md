@@ -33,7 +33,7 @@ whether it was issued, and to whom.
 Add the package to your `build.zig.zon` under the name `romania_pasaport`:
 
 ```sh
-zig fetch --save=romania_pasaport https://github.com/publicprojects-io/romania-pasaport/releases/download/implementations/zig/v0.1.0/romania-pasaport-with-zig-0.1.0.tar.gz
+zig fetch --save=romania_pasaport https://github.com/publicprojects-io/romania-pasaport/releases/download/implementations/zig/v0.1.1/romania-pasaport-with-zig-0.1.1.tar.gz
 ```
 
 Then import its module in `build.zig`:

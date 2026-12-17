@@ -1,7 +1,7 @@
 ---
 title: "united-kingdom-national-health-service-number-with-specifications"
 identifier: united-kingdom-national-health-service-number
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

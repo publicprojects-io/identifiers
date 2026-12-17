@@ -35,7 +35,7 @@ Add the package to the dependencies in `mix.exs`:
 ```elixir
 def deps do
   [
-    {:romania_cod_numeric_personal, "~> 0.1.0"}
+    {:romania_cod_numeric_personal, "~> 0.1.1"}
   ]
 end
 ```

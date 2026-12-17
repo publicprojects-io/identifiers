@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.16)
 
 project(bharat_aadhaar
-  VERSION 0.1.0
+  VERSION 0.1.1
   DESCRIPTION "Validate the Aadhaar of India"
   HOMEPAGE_URL "https://github.com/publicprojects-io/bharat-aadhaar/tree/main/implementations/cpp"
   LANGUAGES CXX)

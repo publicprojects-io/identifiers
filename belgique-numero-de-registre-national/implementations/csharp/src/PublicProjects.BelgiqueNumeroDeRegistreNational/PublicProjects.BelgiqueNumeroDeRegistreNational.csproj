@@ -15,7 +15,7 @@
     <RootNamespace>PublicProjects</RootNamespace>
 
     <PackageId>PublicProjects.BelgiqueNumeroDeRegistreNational</PackageId>
-    <Version>0.1.0</Version>
+    <Version>0.1.1</Version>
     <Authors>Joel Parker Henderson</Authors>
     <Description>Validate the National Register Number (NRN) of Belgium: format, embedded date and check digit where published.</Description>
     <PackageTags>national-identifier;identity;validation;checksum;be</PackageTags>

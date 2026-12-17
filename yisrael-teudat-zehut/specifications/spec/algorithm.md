@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: Israeli Identity Number (Israel)"
 identifier: yisrael-teudat-zehut
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -147,5 +147,5 @@ function digits_of(s):
 
 ## Source
 
-The reference implementation is section `yisrael-teudat-zehut` of `generator/defs/yisrael-teudat-zehut/defs/rust.rs` in the Rust
+The reference implementation is section `yisrael-teudat-zehut` of `yisrael-teudat-zehut/defs/rust.rs` in the Rust
 generator, emitted as the crate [`yisrael-teudat-zehut`](https://github.com/publicprojects-io/yisrael-teudat-zehut/tree/main/implementations/rust).

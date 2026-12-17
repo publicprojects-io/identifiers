@@ -1,6 +1,6 @@
 {
   "name": "@publicprojects/mongol-registriin-dugaar-with-typescript",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Validate the Civil Registration Number of Mongolia: format, embedded date and check digit where published.",
   "keywords": [
     "national-identifier",

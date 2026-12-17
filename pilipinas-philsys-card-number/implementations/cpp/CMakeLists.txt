@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.16)
 
 project(pilipinas_philsys_card_number
-  VERSION 0.1.0
+  VERSION 0.1.1
   DESCRIPTION "Validate the PhilSys Card Number (PCN) of Philippines"
   HOMEPAGE_URL "https://github.com/publicprojects-io/pilipinas-philsys-card-number/tree/main/implementations/cpp"
   LANGUAGES CXX)

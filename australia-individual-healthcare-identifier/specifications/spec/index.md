@@ -1,7 +1,7 @@
 ---
 title: "Specification: Individual Healthcare Identifier (IHI) (Australia)"
 identifier: australia-individual-healthcare-identifier
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | Individual Healthcare Identifier (IHI) |
 | Country | Australia, ISO 3166 code `AU` |
 | Slug | `australia-individual-healthcare-identifier` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`australia-individual-healthcare-identifier`](https://github.com/publicprojects-io/australia-individual-healthcare-identifier/tree/main/implementations/rust) (Rust) |
 

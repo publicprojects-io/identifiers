@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.16)
 
 project(al_kuwayt_al_raqm_al_madani
-  VERSION 0.1.0
+  VERSION 0.1.1
   DESCRIPTION "Validate the Civil ID Number of Kuwait"
   HOMEPAGE_URL "https://github.com/publicprojects-io/al-kuwayt-al-raqm-al-madani/tree/main/implementations/cpp"
   LANGUAGES CXX)

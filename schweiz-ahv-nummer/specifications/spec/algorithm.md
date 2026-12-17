@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: Swiss Social Security Number (AHV/AVS Number) (Switzerland)"
 identifier: schweiz-ahv-nummer
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -146,5 +146,5 @@ function digits_of(s):
 
 ## Source
 
-The reference implementation is section `schweiz-ahv-nummer` of `generator/defs/schweiz-ahv-nummer/defs/rust.rs` in the Rust
+The reference implementation is section `schweiz-ahv-nummer` of `schweiz-ahv-nummer/defs/rust.rs` in the Rust
 generator, emitted as the crate [`schweiz-ahv-nummer`](https://github.com/publicprojects-io/schweiz-ahv-nummer/tree/main/implementations/rust).

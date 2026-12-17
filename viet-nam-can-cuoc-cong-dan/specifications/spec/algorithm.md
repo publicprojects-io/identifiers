@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: Citizen Identification Number (CCCD) (Viet Nam)"
 identifier: viet-nam-can-cuoc-cong-dan
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -123,5 +123,5 @@ function check_digits(s, lengths):
 
 ## Source
 
-The reference implementation is section `viet-nam-can-cuoc-cong-dan` of `generator/defs/viet-nam-can-cuoc-cong-dan/defs/rust.rs` in the Rust
+The reference implementation is section `viet-nam-can-cuoc-cong-dan` of `viet-nam-can-cuoc-cong-dan/defs/rust.rs` in the Rust
 generator, emitted as the crate [`viet-nam-can-cuoc-cong-dan`](https://github.com/publicprojects-io/viet-nam-can-cuoc-cong-dan/tree/main/implementations/rust).

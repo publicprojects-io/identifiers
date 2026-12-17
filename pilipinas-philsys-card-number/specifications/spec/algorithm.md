@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: PhilSys Card Number (PCN) (Philippines)"
 identifier: pilipinas-philsys-card-number
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -124,5 +124,5 @@ function check_digits(s, lengths):
 
 ## Source
 
-The reference implementation is section `pilipinas-philsys-card-number` of `generator/defs/pilipinas-philsys-card-number/defs/rust.rs` in the Rust
+The reference implementation is section `pilipinas-philsys-card-number` of `pilipinas-philsys-card-number/defs/rust.rs` in the Rust
 generator, emitted as the crate [`pilipinas-philsys-card-number`](https://github.com/publicprojects-io/pilipinas-philsys-card-number/tree/main/implementations/rust).

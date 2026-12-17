@@ -1,7 +1,7 @@
 ---
 title: "Specification: Identity Card Number (Ecuador)"
 identifier: ecuador-cedula-de-identidad
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | Identity Card Number — Cédula de Identidad |
 | Country | Ecuador, ISO 3166 code `EC` |
 | Slug | `ecuador-cedula-de-identidad` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`ecuador-cedula-de-identidad`](https://github.com/publicprojects-io/ecuador-cedula-de-identidad/tree/main/implementations/rust) (Rust) |
 

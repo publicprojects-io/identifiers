@@ -31,7 +31,7 @@ whether it was issued, and to whom.
 
 ```toml
 [dependencies]
-cymru-rhif-y-gwasanaeth-iechyd-gwladol = "0.1.0"
+cymru-rhif-y-gwasanaeth-iechyd-gwladol = "0.1.1"
 ```
 
 The minimum supported Rust version is 1.100.

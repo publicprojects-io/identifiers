@@ -35,7 +35,7 @@ Add the package to the dependencies in `mix.exs`:
 ```elixir
 def deps do
   [
-    {:mexico_clave_unica_de_registro_de_poblacion, "~> 0.1.0"}
+    {:mexico_clave_unica_de_registro_de_poblacion, "~> 0.1.1"}
   ]
 end
 ```

@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.16)
 
 project(italia_codice_fiscale
-  VERSION 0.1.0
+  VERSION 0.1.1
   DESCRIPTION "Validate the Italian Fiscal Code (CF) of Italy"
   HOMEPAGE_URL "https://github.com/publicprojects-io/italia-codice-fiscale/tree/main/implementations/cpp"
   LANGUAGES CXX)

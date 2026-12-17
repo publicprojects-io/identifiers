@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: National Register Number (NRN) (Belgium)"
 identifier: belgique-numero-de-registre-national
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -179,5 +179,5 @@ function field(s):
 
 ## Source
 
-The reference implementation is section `belgique-numero-de-registre-national` of `generator/defs/belgique-numero-de-registre-national/defs/rust.rs` in the Rust
+The reference implementation is section `belgique-numero-de-registre-national` of `belgique-numero-de-registre-national/defs/rust.rs` in the Rust
 generator, emitted as the crate [`belgique-numero-de-registre-national`](https://github.com/publicprojects-io/belgique-numero-de-registre-national/tree/main/implementations/rust).

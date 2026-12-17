@@ -1,7 +1,7 @@
 ---
 title: "portugal-numero-de-identificacao-fiscal-with-specifications"
 identifier: portugal-numero-de-identificacao-fiscal
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

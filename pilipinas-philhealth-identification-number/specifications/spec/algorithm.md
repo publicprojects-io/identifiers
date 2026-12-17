@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: PhilHealth Identification Number (PIN) (Philippines)"
 identifier: pilipinas-philhealth-identification-number
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -123,5 +123,5 @@ function check_digits(s, lengths):
 
 ## Source
 
-The reference implementation is section `pilipinas-philhealth-identification-number` of `generator/defs/pilipinas-philhealth-identification-number/defs/rust.rs` in the Rust
+The reference implementation is section `pilipinas-philhealth-identification-number` of `pilipinas-philhealth-identification-number/defs/rust.rs` in the Rust
 generator, emitted as the crate [`pilipinas-philhealth-identification-number`](https://github.com/publicprojects-io/pilipinas-philhealth-identification-number/tree/main/implementations/rust).

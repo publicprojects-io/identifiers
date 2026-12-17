@@ -1,6 +1,6 @@
 .{
     .name = .costa_rica_cedula_de_identidad,
-    .version = "0.1.0",
+    .version = "0.1.1",
     .fingerprint = 0x2bc6dc237c45410e, // Changing this has security and trust implications.
     .minimum_zig_version = "0.17.1",
     .dependencies = .{},

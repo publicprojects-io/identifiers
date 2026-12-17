@@ -1,6 +1,6 @@
 {
   "name": "@publicprojects/mexico-clave-unica-de-registro-de-poblacion-with-typescript",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Validate the Unique Population Registry Code (CURP) of Mexico: format, embedded date and check digit where published.",
   "keywords": [
     "national-identifier",

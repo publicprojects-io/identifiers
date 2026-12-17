@@ -35,7 +35,7 @@ Add the package to the dependencies in `mix.exs`:
 ```elixir
 def deps do
   [
-    {:ukrayina_rnokpp, "~> 0.1.0"}
+    {:ukrayina_rnokpp, "~> 0.1.1"}
   ]
 end
 ```

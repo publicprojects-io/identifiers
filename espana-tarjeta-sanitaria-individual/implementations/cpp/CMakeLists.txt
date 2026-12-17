@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.16)
 
 project(espana_tarjeta_sanitaria_individual
-  VERSION 0.1.0
+  VERSION 0.1.1
   DESCRIPTION "Validate the Individual Health Card (TSI) of Spain"
   HOMEPAGE_URL "https://github.com/publicprojects-io/espana-tarjeta-sanitaria-individual/tree/main/implementations/cpp"
   LANGUAGES CXX)

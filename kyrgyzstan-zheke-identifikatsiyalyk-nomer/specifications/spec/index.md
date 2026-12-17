@@ -1,7 +1,7 @@
 ---
 title: "Specification: Personal Identification Number (PIN) (Kyrgyzstan)"
 identifier: kyrgyzstan-zheke-identifikatsiyalyk-nomer
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | Personal Identification Number (PIN) — Жеке идентификациялык номер / Персональный идентификационный номер (ПИН) |
 | Country | Kyrgyzstan (Кыргызстан (Kyrgyzstan)), ISO 3166 code `KG` |
 | Slug | `kyrgyzstan-zheke-identifikatsiyalyk-nomer` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`kyrgyzstan-zheke-identifikatsiyalyk-nomer`](https://github.com/publicprojects-io/kyrgyzstan-zheke-identifikatsiyalyk-nomer/tree/main/implementations/rust) (Rust) |
 

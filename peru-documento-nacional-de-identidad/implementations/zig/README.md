@@ -33,7 +33,7 @@ whether it was issued, and to whom.
 Add the package to your `build.zig.zon` under the name `peru_documento_nacional_de_identidad`:
 
 ```sh
-zig fetch --save=peru_documento_nacional_de_identidad https://github.com/publicprojects-io/peru-documento-nacional-de-identidad/releases/download/implementations/zig/v0.1.0/peru-documento-nacional-de-identidad-with-zig-0.1.0.tar.gz
+zig fetch --save=peru_documento_nacional_de_identidad https://github.com/publicprojects-io/peru-documento-nacional-de-identidad/releases/download/implementations/zig/v0.1.1/peru-documento-nacional-de-identidad-with-zig-0.1.1.tar.gz
 ```
 
 Then import its module in `build.zig`:

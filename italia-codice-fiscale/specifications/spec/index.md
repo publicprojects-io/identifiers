@@ -1,7 +1,7 @@
 ---
 title: "Specification: Italian Fiscal Code (CF) (Italy)"
 identifier: italia-codice-fiscale
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | Italian Fiscal Code (CF) — Codice Fiscale (CF) |
 | Country | Italy (Italia), ISO 3166 code `IT` |
 | Slug | `italia-codice-fiscale` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`italia-codice-fiscale`](https://github.com/publicprojects-io/italia-codice-fiscale/tree/main/implementations/rust) (Rust) |
 

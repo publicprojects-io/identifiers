@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.16)
 
 project(australia_individual_healthcare_identifier
-  VERSION 0.1.0
+  VERSION 0.1.1
   DESCRIPTION "Validate the Individual Healthcare Identifier (IHI) of Australia"
   HOMEPAGE_URL "https://github.com/publicprojects-io/australia-individual-healthcare-identifier/tree/main/implementations/cpp"
   LANGUAGES CXX)

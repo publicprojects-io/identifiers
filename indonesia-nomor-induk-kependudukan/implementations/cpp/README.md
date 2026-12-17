@@ -37,7 +37,7 @@ project, or let CMake fetch it and link the target `publicprojects::indonesia_no
 include(FetchContent)
 FetchContent_Declare(indonesia_nomor_induk_kependudukan
   GIT_REPOSITORY https://github.com/publicprojects-io/indonesia-nomor-induk-kependudukan.git
-  GIT_TAG implementations/cpp/v0.1.0
+  GIT_TAG implementations/cpp/v0.1.1
   SOURCE_SUBDIR implementations/cpp)
 FetchContent_MakeAvailable(indonesia_nomor_induk_kependudukan)
 target_link_libraries(your_target PRIVATE publicprojects::indonesia_nomor_induk_kependudukan)

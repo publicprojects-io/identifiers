@@ -1,6 +1,6 @@
 {
   "name": "@publicprojects/pakistan-computerized-national-identity-card-with-typescript",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Validate the Computerized National Identity Card Number (CNIC) of Pakistan: format, embedded date and check digit where published.",
   "keywords": [
     "national-identifier",

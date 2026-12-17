@@ -1,7 +1,7 @@
 ---
 title: "Glossary: Resident Registration Number (RRN) (South Korea)"
 identifier: hanguk-jumin-deungnok-beonho
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

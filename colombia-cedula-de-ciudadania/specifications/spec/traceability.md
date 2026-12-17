@@ -1,7 +1,7 @@
 ---
 title: "Traceability: Citizenship Card Number (Colombia)"
 identifier: colombia-cedula-de-ciudadania
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

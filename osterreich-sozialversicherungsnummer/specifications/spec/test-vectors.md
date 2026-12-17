@@ -1,7 +1,7 @@
 ---
 title: "Test vectors: Social Insurance Number (SVNR) (Austria)"
 identifier: osterreich-sozialversicherungsnummer
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.16)
 
 project(bharat_permanent_account_number
-  VERSION 0.1.0
+  VERSION 0.1.1
   DESCRIPTION "Validate the Permanent Account Number (PAN) of India"
   HOMEPAGE_URL "https://github.com/publicprojects-io/bharat-permanent-account-number/tree/main/implementations/cpp"
   LANGUAGES CXX)

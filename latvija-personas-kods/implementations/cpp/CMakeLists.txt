@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.16)
 
 project(latvija_personas_kods
-  VERSION 0.1.0
+  VERSION 0.1.1
   DESCRIPTION "Validate the Personal Code of Latvia"
   HOMEPAGE_URL "https://github.com/publicprojects-io/latvija-personas-kods/tree/main/implementations/cpp"
   LANGUAGES CXX)

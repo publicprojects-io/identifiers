@@ -1,7 +1,7 @@
 ---
 title: "Specification: Civil ID Number (Kuwait)"
 identifier: al-kuwayt-al-raqm-al-madani
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | Civil ID Number — الرقم المدني (al-Raqm al-Madanī) |
 | Country | Kuwait (الكويت (al-Kuwayt)), ISO 3166 code `KW` |
 | Slug | `al-kuwayt-al-raqm-al-madani` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`al-kuwayt-al-raqm-al-madani`](https://github.com/publicprojects-io/al-kuwayt-al-raqm-al-madani/tree/main/implementations/rust) (Rust) |
 

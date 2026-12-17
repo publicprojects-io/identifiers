@@ -1,6 +1,6 @@
 .{
     .name = .luxembourg_matricule,
-    .version = "0.1.0",
+    .version = "0.1.1",
     .fingerprint = 0x46cabdf22680fcd5, // Changing this has security and trust implications.
     .minimum_zig_version = "0.17.1",
     .dependencies = .{},

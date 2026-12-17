@@ -1,7 +1,7 @@
 ---
 title: "Specification: Unique Labour Identification Code (CUIL) (Argentina)"
 identifier: argentina-codigo-unico-de-identificacion-laboral
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | Unique Labour Identification Code (CUIL) — Código Único de Identificación Laboral (CUIL) |
 | Country | Argentina, ISO 3166 code `AR` |
 | Slug | `argentina-codigo-unico-de-identificacion-laboral` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`argentina-codigo-unico-de-identificacion-laboral`](https://github.com/publicprojects-io/argentina-codigo-unico-de-identificacion-laboral/tree/main/implementations/rust) (Rust) |
 

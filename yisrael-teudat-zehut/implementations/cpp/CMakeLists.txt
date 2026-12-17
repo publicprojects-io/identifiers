@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.16)
 
 project(yisrael_teudat_zehut
-  VERSION 0.1.0
+  VERSION 0.1.1
   DESCRIPTION "Validate the Israeli Identity Number of Israel"
   HOMEPAGE_URL "https://github.com/publicprojects-io/yisrael-teudat-zehut/tree/main/implementations/cpp"
   LANGUAGES CXX)

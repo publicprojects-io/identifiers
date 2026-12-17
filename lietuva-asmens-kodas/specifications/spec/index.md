@@ -1,7 +1,7 @@
 ---
 title: "Specification: Personal Code (Lithuania)"
 identifier: lietuva-asmens-kodas
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | Personal Code — Asmens kodas (AK) |
 | Country | Lithuania (Lietuva), ISO 3166 code `LT` |
 | Slug | `lietuva-asmens-kodas` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`lietuva-asmens-kodas`](https://github.com/publicprojects-io/lietuva-asmens-kodas/tree/main/implementations/rust) (Rust) |
 

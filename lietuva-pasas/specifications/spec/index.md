@@ -1,7 +1,7 @@
 ---
 title: "Specification: Lithuanian Passport Number (Lithuania)"
 identifier: lietuva-pasas
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | Lithuanian Passport Number — Pasas |
 | Country | Lithuania (Lietuva), ISO 3166 code `LT` |
 | Slug | `lietuva-pasas` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`lietuva-pasas`](https://github.com/publicprojects-io/lietuva-pasas/tree/main/implementations/rust) (Rust) |
 

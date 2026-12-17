@@ -1,7 +1,7 @@
 ---
 title: "Specification: Citizen Service Number (BSN) (Netherlands)"
 identifier: nederland-burgerservice-nummer
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | Citizen Service Number (BSN) — Burgerservicenummer (BSN) |
 | Country | Netherlands (Nederland), ISO 3166 code `NL` |
 | Slug | `nederland-burgerservice-nummer` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`nederland-burgerservice-nummer`](https://github.com/publicprojects-io/nederland-burgerservice-nummer/tree/main/implementations/rust) (Rust) |
 

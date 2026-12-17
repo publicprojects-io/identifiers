@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: National Identity Card Number (Liechtenstein)"
 identifier: liechtenstein-national-identity-card-number
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -158,5 +158,5 @@ function is_upper_alnum(s):
 
 ## Source
 
-The reference implementation is section `liechtenstein-national-identity-card-number` of `generator/defs/liechtenstein-national-identity-card-number/defs/rust.rs` in the Rust
+The reference implementation is section `liechtenstein-national-identity-card-number` of `liechtenstein-national-identity-card-number/defs/rust.rs` in the Rust
 generator, emitted as the crate [`liechtenstein-national-identity-card-number`](https://github.com/publicprojects-io/liechtenstein-national-identity-card-number/tree/main/implementations/rust).

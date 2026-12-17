@@ -33,7 +33,7 @@ whether it was issued, and to whom.
 Add the package to your `build.zig.zon` under the name `mongol_registriin_dugaar`:
 
 ```sh
-zig fetch --save=mongol_registriin_dugaar https://github.com/publicprojects-io/mongol-registriin-dugaar/releases/download/implementations/zig/v0.1.0/mongol-registriin-dugaar-with-zig-0.1.0.tar.gz
+zig fetch --save=mongol_registriin_dugaar https://github.com/publicprojects-io/mongol-registriin-dugaar/releases/download/implementations/zig/v0.1.1/mongol-registriin-dugaar-with-zig-0.1.1.tar.gz
 ```
 
 Then import its module in `build.zig`:

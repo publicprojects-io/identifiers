@@ -31,7 +31,7 @@ whether it was issued, and to whom.
 
 ```toml
 [dependencies]
-norge-fodselsnummer = "0.1.0"
+norge-fodselsnummer = "0.1.1"
 ```
 
 The minimum supported Rust version is 1.100.

@@ -37,7 +37,7 @@ project, or let CMake fetch it and link the target `publicprojects::portugal_num
 include(FetchContent)
 FetchContent_Declare(portugal_numero_de_identificacao_fiscal
   GIT_REPOSITORY https://github.com/publicprojects-io/portugal-numero-de-identificacao-fiscal.git
-  GIT_TAG implementations/cpp/v0.1.0
+  GIT_TAG implementations/cpp/v0.1.1
   SOURCE_SUBDIR implementations/cpp)
 FetchContent_MakeAvailable(portugal_numero_de_identificacao_fiscal)
 target_link_libraries(your_target PRIVATE publicprojects::portugal_numero_de_identificacao_fiscal)

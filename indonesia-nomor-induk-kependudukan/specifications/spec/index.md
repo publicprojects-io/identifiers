@@ -1,7 +1,7 @@
 ---
 title: "Specification: Population Identification Number (NIK) (Indonesia)"
 identifier: indonesia-nomor-induk-kependudukan
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | Population Identification Number (NIK) — Nomor Induk Kependudukan (NIK) |
 | Country | Indonesia, ISO 3166 code `ID` |
 | Slug | `indonesia-nomor-induk-kependudukan` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`indonesia-nomor-induk-kependudukan`](https://github.com/publicprojects-io/indonesia-nomor-induk-kependudukan/tree/main/implementations/rust) (Rust) |
 

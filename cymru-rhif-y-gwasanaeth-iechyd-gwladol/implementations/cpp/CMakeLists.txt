@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.16)
 
 project(cymru_rhif_y_gwasanaeth_iechyd_gwladol
-  VERSION 0.1.0
+  VERSION 0.1.1
   DESCRIPTION "Validate the National Health Service (NHS) Number of Wales"
   HOMEPAGE_URL "https://github.com/publicprojects-io/cymru-rhif-y-gwasanaeth-iechyd-gwladol/tree/main/implementations/cpp"
   LANGUAGES CXX)

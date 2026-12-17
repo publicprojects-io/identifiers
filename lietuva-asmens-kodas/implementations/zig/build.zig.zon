@@ -1,6 +1,6 @@
 .{
     .name = .lietuva_asmens_kodas,
-    .version = "0.1.0",
+    .version = "0.1.1",
     .fingerprint = 0x9864d8edf82e99ca, // Changing this has security and trust implications.
     .minimum_zig_version = "0.17.1",
     .dependencies = .{},

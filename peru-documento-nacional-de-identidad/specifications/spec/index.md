@@ -1,7 +1,7 @@
 ---
 title: "Specification: National Identity Document (DNI) (Peru)"
 identifier: peru-documento-nacional-de-identidad
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | National Identity Document (DNI) — Documento Nacional de Identidad (DNI) |
 | Country | Peru (Perú), ISO 3166 code `PE` |
 | Slug | `peru-documento-nacional-de-identidad` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`peru-documento-nacional-de-identidad`](https://github.com/publicprojects-io/peru-documento-nacional-de-identidad/tree/main/implementations/rust) (Rust) |
 

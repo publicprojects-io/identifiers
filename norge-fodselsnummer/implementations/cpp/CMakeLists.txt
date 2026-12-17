@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.16)
 
 project(norge_fodselsnummer
-  VERSION 0.1.0
+  VERSION 0.1.1
   DESCRIPTION "Validate the Birth Number / 11-digit Personal ID of Norway"
   HOMEPAGE_URL "https://github.com/publicprojects-io/norge-fodselsnummer/tree/main/implementations/cpp"
   LANGUAGES CXX)

@@ -1,7 +1,7 @@
 ---
 title: "Specification: Ayushman Bharat Health Account (ABHA) Number (India)"
 identifier: bharat-ayushman-bharat-health-account-number
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | Ayushman Bharat Health Account (ABHA) Number — आयुष्मान भारत स्वास्थ्य खाता संख्या (ABHA Number) |
 | Country | India (भारत (Bhārat)), ISO 3166 code `IN` |
 | Slug | `bharat-ayushman-bharat-health-account-number` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`bharat-ayushman-bharat-health-account-number`](https://github.com/publicprojects-io/bharat-ayushman-bharat-health-account-number/tree/main/implementations/rust) (Rust) |
 

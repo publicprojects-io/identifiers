@@ -1,7 +1,7 @@
 ---
 title: "Specification: Hong Kong Identity Card Number (Hong Kong)"
 identifier: hong-kong-identity-card
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | Hong Kong Identity Card Number — 香港身份證號碼 |
 | Country | Hong Kong (香港 (Hēunggóng)), ISO 3166 code `HK` |
 | Slug | `hong-kong-identity-card` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`hong-kong-identity-card`](https://github.com/publicprojects-io/hong-kong-identity-card/tree/main/implementations/rust) (Rust) |
 

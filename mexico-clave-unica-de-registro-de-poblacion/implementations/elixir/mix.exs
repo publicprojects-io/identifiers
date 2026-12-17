@@ -1,7 +1,7 @@
 defmodule PublicProjects.MexicoClaveUnicaDeRegistroDePoblacion.MixProject do
   use Mix.Project
 
-  @version "0.1.0"
+  @version "0.1.1"
   @source_url "https://github.com/publicprojects-io/mexico-clave-unica-de-registro-de-poblacion"
   @package_url "https://github.com/publicprojects-io/mexico-clave-unica-de-registro-de-poblacion/tree/main/implementations/elixir"
 

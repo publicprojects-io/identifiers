@@ -1,7 +1,7 @@
 ---
 title: "united-kingdom-national-insurance-number-with-specifications"
 identifier: united-kingdom-national-insurance-number
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

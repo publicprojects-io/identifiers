@@ -1,7 +1,7 @@
 ---
 title: "Specification: Israeli Identity Number (Israel)"
 identifier: yisrael-teudat-zehut
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | Israeli Identity Number — תעודת זהות (Teudat Zehut) |
 | Country | Israel (ישראל (Yisrael)), ISO 3166 code `IL` |
 | Slug | `yisrael-teudat-zehut` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`yisrael-teudat-zehut`](https://github.com/publicprojects-io/yisrael-teudat-zehut/tree/main/implementations/rust) (Rust) |
 

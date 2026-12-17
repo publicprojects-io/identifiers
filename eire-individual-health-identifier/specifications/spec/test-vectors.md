@@ -1,7 +1,7 @@
 ---
 title: "Test vectors: Individual Health Identifier (IHI) (Eire)"
 identifier: eire-individual-health-identifier
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

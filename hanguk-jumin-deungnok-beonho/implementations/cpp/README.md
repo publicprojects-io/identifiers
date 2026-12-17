@@ -37,7 +37,7 @@ project, or let CMake fetch it and link the target `publicprojects::hanguk_jumin
 include(FetchContent)
 FetchContent_Declare(hanguk_jumin_deungnok_beonho
   GIT_REPOSITORY https://github.com/publicprojects-io/hanguk-jumin-deungnok-beonho.git
-  GIT_TAG implementations/cpp/v0.1.0
+  GIT_TAG implementations/cpp/v0.1.1
   SOURCE_SUBDIR implementations/cpp)
 FetchContent_MakeAvailable(hanguk_jumin_deungnok_beonho)
 target_link_libraries(your_target PRIVATE publicprojects::hanguk_jumin_deungnok_beonho)

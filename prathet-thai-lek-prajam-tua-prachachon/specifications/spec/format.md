@@ -1,7 +1,7 @@
 ---
 title: "Format: National Identification Number (Thailand)"
 identifier: prathet-thai-lek-prajam-tua-prachachon
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

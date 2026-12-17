@@ -1,6 +1,6 @@
 .{
     .name = .south_africa_identity_number,
-    .version = "0.1.0",
+    .version = "0.1.1",
     .fingerprint = 0x0369516125571aa4, // Changing this has security and trust implications.
     .minimum_zig_version = "0.17.1",
     .dependencies = .{},

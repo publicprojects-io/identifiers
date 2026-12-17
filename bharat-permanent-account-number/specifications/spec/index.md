@@ -1,7 +1,7 @@
 ---
 title: "Specification: Permanent Account Number (PAN) (India)"
 identifier: bharat-permanent-account-number
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | Permanent Account Number (PAN) |
 | Country | India (भारत (Bhārat)), ISO 3166 code `IN` |
 | Slug | `bharat-permanent-account-number` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`bharat-permanent-account-number`](https://github.com/publicprojects-io/bharat-permanent-account-number/tree/main/implementations/rust) (Rust) |
 

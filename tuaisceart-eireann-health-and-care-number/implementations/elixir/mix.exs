@@ -1,7 +1,7 @@
 defmodule PublicProjects.TuaisceartEireannHealthAndCareNumber.MixProject do
   use Mix.Project
 
-  @version "0.1.0"
+  @version "0.1.1"
   @source_url "https://github.com/publicprojects-io/tuaisceart-eireann-health-and-care-number"
   @package_url "https://github.com/publicprojects-io/tuaisceart-eireann-health-and-care-number/tree/main/implementations/elixir"
 

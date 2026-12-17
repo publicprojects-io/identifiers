@@ -1,7 +1,7 @@
 {
   "identifier": "cymru-rhif-y-gwasanaeth-iechyd-gwladol",
   "crate": "cymru-rhif-y-gwasanaeth-iechyd-gwladol",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "kinds": {
     "Characters": "characters that cannot appear in this identifier",
     "Length": "the wrong number of characters",

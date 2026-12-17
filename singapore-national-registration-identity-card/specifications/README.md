@@ -1,7 +1,7 @@
 ---
 title: "singapore-national-registration-identity-card-with-specifications"
 identifier: singapore-national-registration-identity-card
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

@@ -1,7 +1,7 @@
 defmodule PublicProjects.UkrayinaRnokpp.MixProject do
   use Mix.Project
 
-  @version "0.1.0"
+  @version "0.1.1"
   @source_url "https://github.com/publicprojects-io/ukrayina-rnokpp"
   @package_url "https://github.com/publicprojects-io/ukrayina-rnokpp/tree/main/implementations/elixir"
 

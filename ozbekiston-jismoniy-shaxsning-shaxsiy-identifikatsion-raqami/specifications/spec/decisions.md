@@ -1,7 +1,7 @@
 ---
 title: "Decisions: Personal Identification Number of an Individual (PINFL) (Uzbekistan)"
 identifier: ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

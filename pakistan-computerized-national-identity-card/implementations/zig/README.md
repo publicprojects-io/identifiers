@@ -33,7 +33,7 @@ whether it was issued, and to whom.
 Add the package to your `build.zig.zon` under the name `pakistan_computerized_national_identity_card`:
 
 ```sh
-zig fetch --save=pakistan_computerized_national_identity_card https://github.com/publicprojects-io/pakistan-computerized-national-identity-card/releases/download/implementations/zig/v0.1.0/pakistan-computerized-national-identity-card-with-zig-0.1.0.tar.gz
+zig fetch --save=pakistan_computerized_national_identity_card https://github.com/publicprojects-io/pakistan-computerized-national-identity-card/releases/download/implementations/zig/v0.1.1/pakistan-computerized-national-identity-card-with-zig-0.1.1.tar.gz
 ```
 
 Then import its module in `build.zig`:

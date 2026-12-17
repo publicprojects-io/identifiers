@@ -1,7 +1,7 @@
 ---
 title: "al-kuwayt-al-raqm-al-madani-with-specifications"
 identifier: al-kuwayt-al-raqm-al-madani
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

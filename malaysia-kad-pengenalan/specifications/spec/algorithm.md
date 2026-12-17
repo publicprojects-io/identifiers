@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: MyKad Number (NRIC) (Malaysia)"
 identifier: malaysia-kad-pengenalan
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -187,5 +187,5 @@ function is_month_day(month, day):
 
 ## Source
 
-The reference implementation is section `malaysia-kad-pengenalan` of `generator/defs/malaysia-kad-pengenalan/defs/rust.rs` in the Rust
+The reference implementation is section `malaysia-kad-pengenalan` of `malaysia-kad-pengenalan/defs/rust.rs` in the Rust
 generator, emitted as the crate [`malaysia-kad-pengenalan`](https://github.com/publicprojects-io/malaysia-kad-pengenalan/tree/main/implementations/rust).

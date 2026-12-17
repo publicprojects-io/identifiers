@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: National Identification Number (Thailand)"
 identifier: prathet-thai-lek-prajam-tua-prachachon
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -160,5 +160,5 @@ function weighted_sum(digits, weights):
 
 ## Source
 
-The reference implementation is section `prathet-thai-lek-prajam-tua-prachachon` of `generator/defs/prathet-thai-lek-prajam-tua-prachachon/defs/rust.rs` in the Rust
+The reference implementation is section `prathet-thai-lek-prajam-tua-prachachon` of `prathet-thai-lek-prajam-tua-prachachon/defs/rust.rs` in the Rust
 generator, emitted as the crate [`prathet-thai-lek-prajam-tua-prachachon`](https://github.com/publicprojects-io/prathet-thai-lek-prajam-tua-prachachon/tree/main/implementations/rust).

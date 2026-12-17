@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: National Passport Number (Malta)"
 identifier: malta-passport-number
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -123,5 +123,5 @@ function check_digits(s, lengths):
 
 ## Source
 
-The reference implementation is section `malta-passport-number` of `generator/defs/malta-passport-number/defs/rust.rs` in the Rust
+The reference implementation is section `malta-passport-number` of `malta-passport-number/defs/rust.rs` in the Rust
 generator, emitted as the crate [`malta-passport-number`](https://github.com/publicprojects-io/malta-passport-number/tree/main/implementations/rust).

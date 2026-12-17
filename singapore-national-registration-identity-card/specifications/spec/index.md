@@ -1,7 +1,7 @@
 ---
 title: "Specification: National Registration Identity Card Number (NRIC) / Foreign Identification Number (FIN) (Singapore)"
 identifier: singapore-national-registration-identity-card
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | National Registration Identity Card Number (NRIC) / Foreign Identification Number (FIN) |
 | Country | Singapore, ISO 3166 code `SG` |
 | Slug | `singapore-national-registration-identity-card` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`singapore-national-registration-identity-card`](https://github.com/publicprojects-io/singapore-national-registration-identity-card/tree/main/implementations/rust) (Rust) |
 

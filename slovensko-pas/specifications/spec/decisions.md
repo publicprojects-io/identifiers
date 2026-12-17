@@ -1,7 +1,7 @@
 ---
 title: "Decisions: National Passport Number (Slovakia)"
 identifier: slovensko-pas
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

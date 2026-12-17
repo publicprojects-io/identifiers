@@ -37,7 +37,7 @@ project, or let CMake fetch it and link the target `publicprojects::colombia_ced
 include(FetchContent)
 FetchContent_Declare(colombia_cedula_de_ciudadania
   GIT_REPOSITORY https://github.com/publicprojects-io/colombia-cedula-de-ciudadania.git
-  GIT_TAG implementations/cpp/v0.1.0
+  GIT_TAG implementations/cpp/v0.1.1
   SOURCE_SUBDIR implementations/cpp)
 FetchContent_MakeAvailable(colombia_cedula_de_ciudadania)
 target_link_libraries(your_target PRIVATE publicprojects::colombia_cedula_de_ciudadania)

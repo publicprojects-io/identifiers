@@ -1,7 +1,7 @@
 ---
 title: "Decisions: Italian Fiscal Code (CF) (Italy)"
 identifier: italia-codice-fiscale
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

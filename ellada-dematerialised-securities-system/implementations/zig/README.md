@@ -33,7 +33,7 @@ whether it was issued, and to whom.
 Add the package to your `build.zig.zon` under the name `ellada_dematerialised_securities_system`:
 
 ```sh
-zig fetch --save=ellada_dematerialised_securities_system https://github.com/publicprojects-io/ellada-dematerialised-securities-system/releases/download/implementations/zig/v0.1.0/ellada-dematerialised-securities-system-with-zig-0.1.0.tar.gz
+zig fetch --save=ellada_dematerialised_securities_system https://github.com/publicprojects-io/ellada-dematerialised-securities-system/releases/download/implementations/zig/v0.1.1/ellada-dematerialised-securities-system-with-zig-0.1.1.tar.gz
 ```
 
 Then import its module in `build.zig`:

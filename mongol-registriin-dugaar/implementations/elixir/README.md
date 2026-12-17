@@ -35,7 +35,7 @@ Add the package to the dependencies in `mix.exs`:
 ```elixir
 def deps do
   [
-    {:mongol_registriin_dugaar, "~> 0.1.0"}
+    {:mongol_registriin_dugaar, "~> 0.1.1"}
   ]
 end
 ```

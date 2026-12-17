@@ -1,7 +1,7 @@
 ---
 title: "Specification: Unique Master Citizen Number (EMŠO) (Slovenia)"
 identifier: slovenija-emso
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | Unique Master Citizen Number (EMŠO) — Enotna Matična Številka Občana (EMŠO) |
 | Country | Slovenia (Slovenija), ISO 3166 code `SI` |
 | Slug | `slovenija-emso` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`slovenija-emso`](https://github.com/publicprojects-io/slovenija-emso/tree/main/implementations/rust) (Rust) |
 

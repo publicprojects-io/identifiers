@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: Individual Health Card (TSI) (Spain)"
 identifier: espana-tarjeta-sanitaria-individual
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -109,5 +109,5 @@ function is_upper_alnum(s):
 
 ## Source
 
-The reference implementation is section `espana-tarjeta-sanitaria-individual` of `generator/defs/espana-tarjeta-sanitaria-individual/defs/rust.rs` in the Rust
+The reference implementation is section `espana-tarjeta-sanitaria-individual` of `espana-tarjeta-sanitaria-individual/defs/rust.rs` in the Rust
 generator, emitted as the crate [`espana-tarjeta-sanitaria-individual`](https://github.com/publicprojects-io/espana-tarjeta-sanitaria-individual/tree/main/implementations/rust).

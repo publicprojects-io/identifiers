@@ -1,7 +1,7 @@
 ---
 title: "Test vectors: Hong Kong Identity Card Number (Hong Kong)"
 identifier: hong-kong-identity-card
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

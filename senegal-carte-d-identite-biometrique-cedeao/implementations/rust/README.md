@@ -31,7 +31,7 @@ whether it was issued, and to whom.
 
 ```toml
 [dependencies]
-senegal-carte-d-identite-biometrique-cedeao = "0.1.0"
+senegal-carte-d-identite-biometrique-cedeao = "0.1.1"
 ```
 
 The minimum supported Rust version is 1.100.

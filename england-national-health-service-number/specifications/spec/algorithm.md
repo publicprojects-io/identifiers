@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: National Health Service (NHS) Number (England)"
 identifier: england-national-health-service-number
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -160,5 +160,5 @@ function weighted_sum(digits, weights):
 
 ## Source
 
-The reference implementation is section `england-national-health-service-number` of `generator/defs/england-national-health-service-number/defs/rust.rs` in the Rust
+The reference implementation is section `england-national-health-service-number` of `england-national-health-service-number/defs/rust.rs` in the Rust
 generator, emitted as the crate [`england-national-health-service-number`](https://github.com/publicprojects-io/england-national-health-service-number/tree/main/implementations/rust).

@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.16)
 
 project(iran_kod_e_melli
-  VERSION 0.1.0
+  VERSION 0.1.1
   DESCRIPTION "Validate the National Code of Iran"
   HOMEPAGE_URL "https://github.com/publicprojects-io/iran-kod-e-melli/tree/main/implementations/cpp"
   LANGUAGES CXX)

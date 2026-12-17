@@ -1,7 +1,7 @@
 ---
 title: "Specification: Individual Health Identifier (IHI) (Eire)"
 identifier: eire-individual-health-identifier
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | Individual Health Identifier (IHI) |
 | Country | Eire (Éire / Eire), ISO 3166 code `IE` |
 | Slug | `eire-individual-health-identifier` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`eire-individual-health-identifier`](https://github.com/publicprojects-io/eire-individual-health-identifier/tree/main/implementations/rust) (Rust) |
 

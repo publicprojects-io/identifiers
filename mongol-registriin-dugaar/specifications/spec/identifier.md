@@ -1,7 +1,7 @@
 ---
 title: "Identifier: Civil Registration Number (Mongolia)"
 identifier: mongol-registriin-dugaar
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

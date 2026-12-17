@@ -1,6 +1,6 @@
 .{
     .name = .bharat_ayushman_bharat_health,
-    .version = "0.1.0",
+    .version = "0.1.1",
     .fingerprint = 0x6785c1d48cadc9a0, // Changing this has security and trust implications.
     .minimum_zig_version = "0.17.1",
     .dependencies = .{},

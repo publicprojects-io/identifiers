@@ -1,7 +1,7 @@
 ---
 title: "Traceability: National Insurance Number (NINO) (United Kingdom)"
 identifier: united-kingdom-national-insurance-number
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

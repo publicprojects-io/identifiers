@@ -37,7 +37,7 @@ project, or let CMake fetch it and link the target `publicprojects::ecuador_cedu
 include(FetchContent)
 FetchContent_Declare(ecuador_cedula_de_identidad
   GIT_REPOSITORY https://github.com/publicprojects-io/ecuador-cedula-de-identidad.git
-  GIT_TAG implementations/cpp/v0.1.0
+  GIT_TAG implementations/cpp/v0.1.1
   SOURCE_SUBDIR implementations/cpp)
 FetchContent_MakeAvailable(ecuador_cedula_de_identidad)
 target_link_libraries(your_target PRIVATE publicprojects::ecuador_cedula_de_identidad)

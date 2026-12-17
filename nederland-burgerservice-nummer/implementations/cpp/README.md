@@ -37,7 +37,7 @@ project, or let CMake fetch it and link the target `publicprojects::nederland_bu
 include(FetchContent)
 FetchContent_Declare(nederland_burgerservice_nummer
   GIT_REPOSITORY https://github.com/publicprojects-io/nederland-burgerservice-nummer.git
-  GIT_TAG implementations/cpp/v0.1.0
+  GIT_TAG implementations/cpp/v0.1.1
   SOURCE_SUBDIR implementations/cpp)
 FetchContent_MakeAvailable(nederland_burgerservice_nummer)
 target_link_libraries(your_target PRIVATE publicprojects::nederland_burgerservice_nummer)

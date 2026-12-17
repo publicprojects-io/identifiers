@@ -35,7 +35,7 @@ Add the package to the dependencies in `mix.exs`:
 ```elixir
 def deps do
   [
-    {:costa_rica_cedula_de_identidad, "~> 0.1.0"}
+    {:costa_rica_cedula_de_identidad, "~> 0.1.1"}
   ]
 end
 ```

@@ -33,7 +33,7 @@ whether it was issued, and to whom.
 Add the package to your `build.zig.zon` under the name `espana_tarjeta_sanitaria_individual`:
 
 ```sh
-zig fetch --save=espana_tarjeta_sanitaria_individual https://github.com/publicprojects-io/espana-tarjeta-sanitaria-individual/releases/download/implementations/zig/v0.1.0/espana-tarjeta-sanitaria-individual-with-zig-0.1.0.tar.gz
+zig fetch --save=espana_tarjeta_sanitaria_individual https://github.com/publicprojects-io/espana-tarjeta-sanitaria-individual/releases/download/implementations/zig/v0.1.1/espana-tarjeta-sanitaria-individual-with-zig-0.1.1.tar.gz
 ```
 
 Then import its module in `build.zig`:

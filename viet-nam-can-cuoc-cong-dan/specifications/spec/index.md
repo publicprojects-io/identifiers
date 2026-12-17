@@ -1,7 +1,7 @@
 ---
 title: "Specification: Citizen Identification Number (CCCD) (Viet Nam)"
 identifier: viet-nam-can-cuoc-cong-dan
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | Citizen Identification Number (CCCD) — Số căn cước công dân (CCCD) |
 | Country | Viet Nam (Việt Nam), ISO 3166 code `VN` |
 | Slug | `viet-nam-can-cuoc-cong-dan` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`viet-nam-can-cuoc-cong-dan`](https://github.com/publicprojects-io/viet-nam-can-cuoc-cong-dan/tree/main/implementations/rust) (Rust) |
 

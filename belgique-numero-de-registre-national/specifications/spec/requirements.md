@@ -1,7 +1,7 @@
 ---
 title: "Requirements: National Register Number (NRN) (Belgium)"
 identifier: belgique-numero-de-registre-national
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

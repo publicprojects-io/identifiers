@@ -1,7 +1,7 @@
 ---
 title: "Specification: Tax Identification Number (Spain)"
 identifier: espana-codigo-de-identificacion-fiscal
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | Tax Identification Number — Código de Identificación Fiscal (CIF) / Número de Identificación Fiscal (NIF) |
 | Country | Spain (España), ISO 3166 code `ES` |
 | Slug | `espana-codigo-de-identificacion-fiscal` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`espana-codigo-de-identificacion-fiscal`](https://github.com/publicprojects-io/espana-codigo-de-identificacion-fiscal/tree/main/implementations/rust) (Rust) |
 

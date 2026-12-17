@@ -1,7 +1,7 @@
 defmodule PublicProjects.SenegalCarteDIdentiteBiometriqueCedeao.MixProject do
   use Mix.Project
 
-  @version "0.1.0"
+  @version "0.1.1"
   @source_url "https://github.com/publicprojects-io/senegal-carte-d-identite-biometrique-cedeao"
   @package_url "https://github.com/publicprojects-io/senegal-carte-d-identite-biometrique-cedeao/tree/main/implementations/elixir"
 

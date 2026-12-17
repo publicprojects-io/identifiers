@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.16)
 
 project(slovenija_emso
-  VERSION 0.1.0
+  VERSION 0.1.1
   DESCRIPTION "Validate the Unique Master Citizen Number (EMŠO) of Slovenia"
   HOMEPAGE_URL "https://github.com/publicprojects-io/slovenija-emso/tree/main/implementations/cpp"
   LANGUAGES CXX)

@@ -1,7 +1,7 @@
 ---
 title: "azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi-with-specifications"
 identifier: azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

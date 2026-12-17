@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.16)
 
 project(osterreich_sozialversicherungsnummer
-  VERSION 0.1.0
+  VERSION 0.1.1
   DESCRIPTION "Validate the Social Insurance Number (SVNR) of Austria"
   HOMEPAGE_URL "https://github.com/publicprojects-io/osterreich-sozialversicherungsnummer/tree/main/implementations/cpp"
   LANGUAGES CXX)

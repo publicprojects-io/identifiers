@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: Individual Identification Number (IIN) (Kazakhstan)"
 identifier: qazaqstan-zheke-saikestendiru-nomiri
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -223,5 +223,5 @@ function is_calendar_date(year, month, day):
 
 ## Source
 
-The reference implementation is section `qazaqstan-zheke-saikestendiru-nomiri` of `generator/defs/qazaqstan-zheke-saikestendiru-nomiri/defs/rust.rs` in the Rust
+The reference implementation is section `qazaqstan-zheke-saikestendiru-nomiri` of `qazaqstan-zheke-saikestendiru-nomiri/defs/rust.rs` in the Rust
 generator, emitted as the crate [`qazaqstan-zheke-saikestendiru-nomiri`](https://github.com/publicprojects-io/qazaqstan-zheke-saikestendiru-nomiri/tree/main/implementations/rust).

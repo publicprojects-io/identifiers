@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: National Insurance Number (NINO) (United Kingdom)"
 identifier: united-kingdom-national-insurance-number
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -126,5 +126,5 @@ function is_upper_alnum(s):
 
 ## Source
 
-The reference implementation is section `united-kingdom-national-insurance-number` of `generator/defs/united-kingdom-national-insurance-number/defs/rust.rs` in the Rust
+The reference implementation is section `united-kingdom-national-insurance-number` of `united-kingdom-national-insurance-number/defs/rust.rs` in the Rust
 generator, emitted as the crate [`united-kingdom-national-insurance-number`](https://github.com/publicprojects-io/united-kingdom-national-insurance-number/tree/main/implementations/rust).

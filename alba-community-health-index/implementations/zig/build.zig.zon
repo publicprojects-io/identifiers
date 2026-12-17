@@ -1,6 +1,6 @@
 .{
     .name = .alba_community_health_index,
-    .version = "0.1.0",
+    .version = "0.1.1",
     .fingerprint = 0xc2744b6d250f225d, // Changing this has security and trust implications.
     .minimum_zig_version = "0.17.1",
     .dependencies = .{},

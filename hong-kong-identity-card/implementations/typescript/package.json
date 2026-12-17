@@ -1,6 +1,6 @@
 {
   "name": "@publicprojects/hong-kong-identity-card-with-typescript",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Validate the Hong Kong Identity Card Number of Hong Kong: format, embedded date and check digit where published.",
   "keywords": [
     "national-identifier",

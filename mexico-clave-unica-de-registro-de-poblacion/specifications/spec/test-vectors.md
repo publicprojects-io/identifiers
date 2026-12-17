@@ -1,7 +1,7 @@
 ---
 title: "Test vectors: Unique Population Registry Code (CURP) (Mexico)"
 identifier: mexico-clave-unica-de-registro-de-poblacion
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

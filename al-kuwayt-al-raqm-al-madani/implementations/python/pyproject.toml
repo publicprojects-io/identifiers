@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "publicprojects-al-kuwayt-al-raqm-al-madani"
-version = "0.1.0"
+version = "0.1.1"
 description = "Validate the Civil ID Number of Kuwait: format, embedded date and check digit where published."
 readme = "README.md"
 requires-python = ">=3.10"

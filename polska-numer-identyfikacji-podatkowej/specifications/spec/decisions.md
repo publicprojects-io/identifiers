@@ -1,7 +1,7 @@
 ---
 title: "Decisions: Tax Identification Number (NIP) (Poland)"
 identifier: polska-numer-identyfikacji-podatkowej
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

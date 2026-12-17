@@ -36,14 +36,14 @@ Maven:
 <dependency>
   <groupId>io.publicprojects</groupId>
   <artifactId>mexico-clave-unica-de-registro-de-poblacion-with-java</artifactId>
-  <version>0.1.0</version>
+  <version>0.1.1</version>
 </dependency>
 ```
 
 Gradle:
 
 ```kotlin
-implementation("io.publicprojects:mexico-clave-unica-de-registro-de-poblacion-with-java:0.1.0")
+implementation("io.publicprojects:mexico-clave-unica-de-registro-de-poblacion-with-java:0.1.1")
 ```
 
 The package needs Java 17 or later. Its Java package is `io.publicprojects.mexico_clave_unica_de_registro_de_poblacion` (the JPMS module has the same name), so it can be used alongside the other identifier packages of this family.

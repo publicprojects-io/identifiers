@@ -37,7 +37,7 @@ project, or let CMake fetch it and link the target `publicprojects::qatar_al_raq
 include(FetchContent)
 FetchContent_Declare(qatar_al_raqm_al_shakhsi
   GIT_REPOSITORY https://github.com/publicprojects-io/qatar-al-raqm-al-shakhsi.git
-  GIT_TAG implementations/cpp/v0.1.0
+  GIT_TAG implementations/cpp/v0.1.1
   SOURCE_SUBDIR implementations/cpp)
 FetchContent_MakeAvailable(qatar_al_raqm_al_shakhsi)
 target_link_libraries(your_target PRIVATE publicprojects::qatar_al_raqm_al_shakhsi)

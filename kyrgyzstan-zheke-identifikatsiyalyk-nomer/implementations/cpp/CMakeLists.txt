@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.16)
 
 project(kyrgyzstan_zheke_identifikatsiyalyk_nomer
-  VERSION 0.1.0
+  VERSION 0.1.1
   DESCRIPTION "Validate the Personal Identification Number (PIN) of Kyrgyzstan"
   HOMEPAGE_URL "https://github.com/publicprojects-io/kyrgyzstan-zheke-identifikatsiyalyk-nomer/tree/main/implementations/cpp"
   LANGUAGES CXX)

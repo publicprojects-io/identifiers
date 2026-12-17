@@ -33,7 +33,7 @@ whether it was issued, and to whom.
 Add the package to your `build.zig.zon` under the name `senegal_carte_d_identite_biometrique_cedeao`:
 
 ```sh
-zig fetch --save=senegal_carte_d_identite_biometrique_cedeao https://github.com/publicprojects-io/senegal-carte-d-identite-biometrique-cedeao/releases/download/implementations/zig/v0.1.0/senegal-carte-d-identite-biometrique-cedeao-with-zig-0.1.0.tar.gz
+zig fetch --save=senegal_carte_d_identite_biometrique_cedeao https://github.com/publicprojects-io/senegal-carte-d-identite-biometrique-cedeao/releases/download/implementations/zig/v0.1.1/senegal-carte-d-identite-biometrique-cedeao-with-zig-0.1.1.tar.gz
 ```
 
 Then import its module in `build.zig`:

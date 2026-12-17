@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: Unique Labour Identification Code (CUIL) (Argentina)"
 identifier: argentina-codigo-unico-de-identificacion-laboral
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -167,5 +167,5 @@ function weighted_sum(digits, weights):
 
 ## Source
 
-The reference implementation is section `argentina-codigo-unico-de-identificacion-laboral` of `generator/defs/argentina-codigo-unico-de-identificacion-laboral/defs/rust.rs` in the Rust
+The reference implementation is section `argentina-codigo-unico-de-identificacion-laboral` of `argentina-codigo-unico-de-identificacion-laboral/defs/rust.rs` in the Rust
 generator, emitted as the crate [`argentina-codigo-unico-de-identificacion-laboral`](https://github.com/publicprojects-io/argentina-codigo-unico-de-identificacion-laboral/tree/main/implementations/rust).

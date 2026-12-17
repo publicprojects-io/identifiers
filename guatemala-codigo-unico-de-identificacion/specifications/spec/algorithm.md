@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: Unique Identification Code (CUI) (Guatemala)"
 identifier: guatemala-codigo-unico-de-identificacion
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -167,5 +167,5 @@ function field(s):
 
 ## Source
 
-The reference implementation is section `guatemala-codigo-unico-de-identificacion` of `generator/defs/guatemala-codigo-unico-de-identificacion/defs/rust.rs` in the Rust
+The reference implementation is section `guatemala-codigo-unico-de-identificacion` of `guatemala-codigo-unico-de-identificacion/defs/rust.rs` in the Rust
 generator, emitted as the crate [`guatemala-codigo-unico-de-identificacion`](https://github.com/publicprojects-io/guatemala-codigo-unico-de-identificacion/tree/main/implementations/rust).

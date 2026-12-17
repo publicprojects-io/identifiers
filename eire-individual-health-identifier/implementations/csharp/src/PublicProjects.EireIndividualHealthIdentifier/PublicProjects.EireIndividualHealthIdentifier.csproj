@@ -15,7 +15,7 @@
     <RootNamespace>PublicProjects</RootNamespace>
 
     <PackageId>PublicProjects.EireIndividualHealthIdentifier</PackageId>
-    <Version>0.1.0</Version>
+    <Version>0.1.1</Version>
     <Authors>Joel Parker Henderson</Authors>
     <Description>Validate the Individual Health Identifier (IHI) of Eire: format, embedded date and check digit where published.</Description>
     <PackageTags>national-identifier;identity;validation;checksum;ie</PackageTags>

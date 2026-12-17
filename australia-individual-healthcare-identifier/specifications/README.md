@@ -1,7 +1,7 @@
 ---
 title: "australia-individual-healthcare-identifier-with-specifications"
 identifier: australia-individual-healthcare-identifier
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

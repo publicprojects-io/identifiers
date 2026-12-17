@@ -1,7 +1,7 @@
 ---
 title: "Specification: National Identity Card Number (Liechtenstein)"
 identifier: liechtenstein-national-identity-card-number
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | National Identity Card Number — Identitätskarten-Nummer |
 | Country | Liechtenstein, ISO 3166 code `LI` |
 | Slug | `liechtenstein-national-identity-card-number` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`liechtenstein-national-identity-card-number`](https://github.com/publicprojects-io/liechtenstein-national-identity-card-number/tree/main/implementations/rust) (Rust) |
 

@@ -35,7 +35,7 @@ Add the package to the dependencies in `mix.exs`:
 ```elixir
 def deps do
   [
-    {:viet_nam_can_cuoc_cong_dan, "~> 0.1.0"}
+    {:viet_nam_can_cuoc_cong_dan, "~> 0.1.1"}
   ]
 end
 ```

@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: Personal Number (Georgia)"
 identifier: sakartvelo-piradi-nomeri
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -123,5 +123,5 @@ function check_digits(s, lengths):
 
 ## Source
 
-The reference implementation is section `sakartvelo-piradi-nomeri` of `generator/defs/sakartvelo-piradi-nomeri/defs/rust.rs` in the Rust
+The reference implementation is section `sakartvelo-piradi-nomeri` of `sakartvelo-piradi-nomeri/defs/rust.rs` in the Rust
 generator, emitted as the crate [`sakartvelo-piradi-nomeri`](https://github.com/publicprojects-io/sakartvelo-piradi-nomeri/tree/main/implementations/rust).

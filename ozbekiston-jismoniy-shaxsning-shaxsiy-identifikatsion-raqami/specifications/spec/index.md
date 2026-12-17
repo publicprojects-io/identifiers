@@ -1,7 +1,7 @@
 ---
 title: "Specification: Personal Identification Number of an Individual (PINFL) (Uzbekistan)"
 identifier: ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | Personal Identification Number of an Individual (PINFL) — Jismoniy shaxsning shaxsiy identifikatsion raqami (JShShIR) |
 | Country | Uzbekistan (Oʻzbekiston), ISO 3166 code `UZ` |
 | Slug | `ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami`](https://github.com/publicprojects-io/ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami/tree/main/implementations/rust) (Rust) |
 

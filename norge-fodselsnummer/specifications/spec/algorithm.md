@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: Birth Number / 11-digit Personal ID (Norway)"
 identifier: norge-fodselsnummer
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -234,5 +234,5 @@ function is_calendar_date(year, month, day):
 
 ## Source
 
-The reference implementation is section `norge-fodselsnummer` of `generator/defs/norge-fodselsnummer/defs/rust.rs` in the Rust
+The reference implementation is section `norge-fodselsnummer` of `norge-fodselsnummer/defs/rust.rs` in the Rust
 generator, emitted as the crate [`norge-fodselsnummer`](https://github.com/publicprojects-io/norge-fodselsnummer/tree/main/implementations/rust).

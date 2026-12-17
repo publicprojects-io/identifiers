@@ -1,7 +1,7 @@
 ---
 title: "Format: Personal Identification Number (PIN) (Kyrgyzstan)"
 identifier: kyrgyzstan-zheke-identifikatsiyalyk-nomer
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

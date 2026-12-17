@@ -37,7 +37,7 @@ project, or let CMake fetch it and link the target `publicprojects::libya_al_raq
 include(FetchContent)
 FetchContent_Declare(libya_al_raqm_al_watani
   GIT_REPOSITORY https://github.com/publicprojects-io/libya-al-raqm-al-watani.git
-  GIT_TAG implementations/cpp/v0.1.0
+  GIT_TAG implementations/cpp/v0.1.1
   SOURCE_SUBDIR implementations/cpp)
 FetchContent_MakeAvailable(libya_al_raqm_al_watani)
 target_link_libraries(your_target PRIVATE publicprojects::libya_al_raqm_al_watani)

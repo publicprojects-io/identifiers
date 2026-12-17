@@ -33,7 +33,7 @@ whether it was issued, and to whom.
 Add the package to your `build.zig.zon` under the name `lietuva_asmens_kodas`:
 
 ```sh
-zig fetch --save=lietuva_asmens_kodas https://github.com/publicprojects-io/lietuva-asmens-kodas/releases/download/implementations/zig/v0.1.0/lietuva-asmens-kodas-with-zig-0.1.0.tar.gz
+zig fetch --save=lietuva_asmens_kodas https://github.com/publicprojects-io/lietuva-asmens-kodas/releases/download/implementations/zig/v0.1.1/lietuva-asmens-kodas-with-zig-0.1.1.tar.gz
 ```
 
 Then import its module in `build.zig`:

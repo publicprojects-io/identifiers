@@ -1,7 +1,7 @@
 ---
 title: "Specification: Unique Identification Code (CUI) (Guatemala)"
 identifier: guatemala-codigo-unico-de-identificacion
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | Unique Identification Code (CUI) — Código Único de Identificación (CUI) |
 | Country | Guatemala, ISO 3166 code `GT` |
 | Slug | `guatemala-codigo-unico-de-identificacion` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`guatemala-codigo-unico-de-identificacion`](https://github.com/publicprojects-io/guatemala-codigo-unico-de-identificacion/tree/main/implementations/rust) (Rust) |
 

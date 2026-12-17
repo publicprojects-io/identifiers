@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.16)
 
 project(magyarorszag_taj_szam
-  VERSION 0.1.0
+  VERSION 0.1.1
   DESCRIPTION "Validate the Social Security Identification Sign (TAJ) of Hungary"
   HOMEPAGE_URL "https://github.com/publicprojects-io/magyarorszag-taj-szam/tree/main/implementations/cpp"
   LANGUAGES CXX)

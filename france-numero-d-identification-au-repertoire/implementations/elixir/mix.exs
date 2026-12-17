@@ -1,7 +1,7 @@
 defmodule PublicProjects.FranceNumeroDIdentificationAuRepertoire.MixProject do
   use Mix.Project
 
-  @version "0.1.0"
+  @version "0.1.1"
   @source_url "https://github.com/publicprojects-io/france-numero-d-identification-au-repertoire"
   @package_url "https://github.com/publicprojects-io/france-numero-d-identification-au-repertoire/tree/main/implementations/elixir"
 

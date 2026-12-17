@@ -1,7 +1,7 @@
 ---
 title: "Specification: Health and Care (H&C) Number (Tuaisceart Eireann)"
 identifier: tuaisceart-eireann-health-and-care-number
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | Health and Care (H&C) Number |
 | Country | Tuaisceart Eireann (Tuaisceart Eireann / Tuaisceart Éireann), ISO 3166 code `GB-NIR` |
 | Slug | `tuaisceart-eireann-health-and-care-number` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`tuaisceart-eireann-health-and-care-number`](https://github.com/publicprojects-io/tuaisceart-eireann-health-and-care-number/tree/main/implementations/rust) (Rust) |
 

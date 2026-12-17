@@ -1,7 +1,7 @@
 ---
 title: "Specification: PhilHealth Identification Number (PIN) (Philippines)"
 identifier: pilipinas-philhealth-identification-number
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | PhilHealth Identification Number (PIN) |
 | Country | Philippines (Pilipinas), ISO 3166 code `PH` |
 | Slug | `pilipinas-philhealth-identification-number` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`pilipinas-philhealth-identification-number`](https://github.com/publicprojects-io/pilipinas-philhealth-identification-number/tree/main/implementations/rust) (Rust) |
 

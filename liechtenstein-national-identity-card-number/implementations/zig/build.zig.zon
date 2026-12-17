@@ -1,6 +1,6 @@
 .{
     .name = .liechtenstein_national_identity,
-    .version = "0.1.0",
+    .version = "0.1.1",
     .fingerprint = 0x9d49dd5fd8c102b7, // Changing this has security and trust implications.
     .minimum_zig_version = "0.17.1",
     .dependencies = .{},

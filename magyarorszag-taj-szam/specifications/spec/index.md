@@ -1,7 +1,7 @@
 ---
 title: "Specification: Social Security Identification Sign (TAJ) (Hungary)"
 identifier: magyarorszag-taj-szam
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | Social Security Identification Sign (TAJ) — Társadalombiztosítási Azonosító Jel (TAJ) |
 | Country | Hungary (Magyarország), ISO 3166 code `HU` |
 | Slug | `magyarorszag-taj-szam` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`magyarorszag-taj-szam`](https://github.com/publicprojects-io/magyarorszag-taj-szam/tree/main/implementations/rust) (Rust) |
 

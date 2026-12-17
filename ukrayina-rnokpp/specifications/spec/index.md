@@ -1,7 +1,7 @@
 ---
 title: "Specification: Taxpayer Registration Card Number (RNOKPP) (Ukraine)"
 identifier: ukrayina-reyestratsiyniy-nomer-oblikovoyi-kartky-platnyka-podatkiv
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | Taxpayer Registration Card Number (RNOKPP) — Реєстраційний номер облікової картки платника податків (РНОКПП) |
 | Country | Ukraine (Україна (Ukrayina)), ISO 3166 code `UA` |
 | Slug | `ukrayina-reyestratsiyniy-nomer-oblikovoyi-kartky-platnyka-podatkiv` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`ukrayina-rnokpp`](https://github.com/publicprojects-io/ukrayina-rnokpp/tree/main/implementations/rust) (Rust) |
 

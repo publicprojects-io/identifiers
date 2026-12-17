@@ -31,7 +31,7 @@ whether it was issued, and to whom.
 
 ```toml
 [dependencies]
-eire-individual-health-identifier = "0.1.0"
+eire-individual-health-identifier = "0.1.1"
 ```
 
 The minimum supported Rust version is 1.100.

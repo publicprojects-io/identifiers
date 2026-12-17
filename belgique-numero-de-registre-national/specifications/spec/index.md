@@ -1,7 +1,7 @@
 ---
 title: "Specification: National Register Number (NRN) (Belgium)"
 identifier: belgique-numero-de-registre-national
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | National Register Number (NRN) — Numéro de Registre National / Rijksregisternummer (NRN) |
 | Country | Belgium (Belgique / België / Belgien), ISO 3166 code `BE` |
 | Slug | `belgique-numero-de-registre-national` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`belgique-numero-de-registre-national`](https://github.com/publicprojects-io/belgique-numero-de-registre-national/tree/main/implementations/rust) (Rust) |
 

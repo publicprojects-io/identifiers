@@ -35,7 +35,7 @@ Add the package to the dependencies in `mix.exs`:
 ```elixir
 def deps do
   [
-    {:argentina_codigo_unico_de_identificacion_laboral, "~> 0.1.0"}
+    {:argentina_codigo_unico_de_identificacion_laboral, "~> 0.1.1"}
   ]
 end
 ```

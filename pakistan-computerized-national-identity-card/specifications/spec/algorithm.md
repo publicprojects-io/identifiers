@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: Computerized National Identity Card Number (CNIC) (Pakistan)"
 identifier: pakistan-computerized-national-identity-card
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -125,5 +125,5 @@ function check_digits(s, lengths):
 
 ## Source
 
-The reference implementation is section `pakistan-computerized-national-identity-card` of `generator/defs/pakistan-computerized-national-identity-card/defs/rust.rs` in the Rust
+The reference implementation is section `pakistan-computerized-national-identity-card` of `pakistan-computerized-national-identity-card/defs/rust.rs` in the Rust
 generator, emitted as the crate [`pakistan-computerized-national-identity-card`](https://github.com/publicprojects-io/pakistan-computerized-national-identity-card/tree/main/implementations/rust).

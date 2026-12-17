@@ -1,7 +1,7 @@
 ---
 title: "Format: MyKad Number (NRIC) (Malaysia)"
 identifier: malaysia-kad-pengenalan
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

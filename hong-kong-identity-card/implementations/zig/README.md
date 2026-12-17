@@ -33,7 +33,7 @@ whether it was issued, and to whom.
 Add the package to your `build.zig.zon` under the name `hong_kong_identity_card`:
 
 ```sh
-zig fetch --save=hong_kong_identity_card https://github.com/publicprojects-io/hong-kong-identity-card/releases/download/implementations/zig/v0.1.0/hong-kong-identity-card-with-zig-0.1.0.tar.gz
+zig fetch --save=hong_kong_identity_card https://github.com/publicprojects-io/hong-kong-identity-card/releases/download/implementations/zig/v0.1.1/hong-kong-identity-card-with-zig-0.1.1.tar.gz
 ```
 
 Then import its module in `build.zig`:

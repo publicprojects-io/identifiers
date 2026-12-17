@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.16)
 
 project(lietuva_asmens_kodas
-  VERSION 0.1.0
+  VERSION 0.1.1
   DESCRIPTION "Validate the Personal Code of Lithuania"
   HOMEPAGE_URL "https://github.com/publicprojects-io/lietuva-asmens-kodas/tree/main/implementations/cpp"
   LANGUAGES CXX)

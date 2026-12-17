@@ -33,7 +33,7 @@ whether it was issued, and to whom.
 Add the package to your `build.zig.zon` under the name `hanguk_jumin_deungnok_beonho`:
 
 ```sh
-zig fetch --save=hanguk_jumin_deungnok_beonho https://github.com/publicprojects-io/hanguk-jumin-deungnok-beonho/releases/download/implementations/zig/v0.1.0/hanguk-jumin-deungnok-beonho-with-zig-0.1.0.tar.gz
+zig fetch --save=hanguk_jumin_deungnok_beonho https://github.com/publicprojects-io/hanguk-jumin-deungnok-beonho/releases/download/implementations/zig/v0.1.1/hanguk-jumin-deungnok-beonho-with-zig-0.1.1.tar.gz
 ```
 
 Then import its module in `build.zig`:

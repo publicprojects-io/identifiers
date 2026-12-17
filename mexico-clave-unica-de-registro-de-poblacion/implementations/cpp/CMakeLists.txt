@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.16)
 
 project(mexico_clave_unica_de_registro_de_poblacion
-  VERSION 0.1.0
+  VERSION 0.1.1
   DESCRIPTION "Validate the Unique Population Registry Code (CURP) of Mexico"
   HOMEPAGE_URL "https://github.com/publicprojects-io/mexico-clave-unica-de-registro-de-poblacion/tree/main/implementations/cpp"
   LANGUAGES CXX)

@@ -1,7 +1,7 @@
 ---
 title: "espana-codigo-de-identificacion-fiscal-with-specifications"
 identifier: espana-codigo-de-identificacion-fiscal
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

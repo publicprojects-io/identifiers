@@ -1,6 +1,6 @@
 .{
     .name = .malta_passport_number,
-    .version = "0.1.0",
+    .version = "0.1.1",
     .fingerprint = 0xa2c0bb8f07aa44a5, // Changing this has security and trust implications.
     .minimum_zig_version = "0.17.1",
     .dependencies = .{},

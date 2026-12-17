@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: South African Identity Number (South Africa)"
 identifier: south-africa-identity-number
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -217,5 +217,5 @@ function is_month_day(month, day):
 
 ## Source
 
-The reference implementation is section `south-africa-identity-number` of `generator/defs/south-africa-identity-number/defs/rust.rs` in the Rust
+The reference implementation is section `south-africa-identity-number` of `south-africa-identity-number/defs/rust.rs` in the Rust
 generator, emitted as the crate [`south-africa-identity-number`](https://github.com/publicprojects-io/south-africa-identity-number/tree/main/implementations/rust).

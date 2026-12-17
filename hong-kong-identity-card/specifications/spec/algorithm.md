@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: Hong Kong Identity Card Number (Hong Kong)"
 identifier: hong-kong-identity-card
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -205,5 +205,5 @@ function weighted_sum(digits, weights):
 
 ## Source
 
-The reference implementation is section `hong-kong-identity-card` of `generator/defs/hong-kong-identity-card/defs/rust.rs` in the Rust
+The reference implementation is section `hong-kong-identity-card` of `hong-kong-identity-card/defs/rust.rs` in the Rust
 generator, emitted as the crate [`hong-kong-identity-card`](https://github.com/publicprojects-io/hong-kong-identity-card/tree/main/implementations/rust).

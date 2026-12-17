@@ -35,7 +35,7 @@ Add the package to the dependencies in `mix.exs`:
 ```elixir
 def deps do
   [
-    {:south_africa_identity_number, "~> 0.1.0"}
+    {:south_africa_identity_number, "~> 0.1.1"}
   ]
 end
 ```

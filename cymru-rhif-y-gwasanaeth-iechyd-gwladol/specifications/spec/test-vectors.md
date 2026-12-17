@@ -1,7 +1,7 @@
 ---
 title: "Test vectors: National Health Service (NHS) Number (Wales)"
 identifier: cymru-rhif-y-gwasanaeth-iechyd-gwladol
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

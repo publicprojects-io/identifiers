@@ -1,7 +1,7 @@
 ---
 title: "Specification: National Insurance Number (NINO) (United Kingdom)"
 identifier: united-kingdom-national-insurance-number
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | National Insurance Number (NINO) |
 | Country | United Kingdom, ISO 3166 code `GB` |
 | Slug | `united-kingdom-national-insurance-number` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`united-kingdom-national-insurance-number`](https://github.com/publicprojects-io/united-kingdom-national-insurance-number/tree/main/implementations/rust) (Rust) |
 

@@ -35,7 +35,7 @@ Add the package to the dependencies in `mix.exs`:
 ```elixir
 def deps do
   [
-    {:yisrael_teudat_zehut, "~> 0.1.0"}
+    {:yisrael_teudat_zehut, "~> 0.1.1"}
   ]
 end
 ```

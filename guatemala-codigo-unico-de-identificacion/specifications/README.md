@@ -1,7 +1,7 @@
 ---
 title: "guatemala-codigo-unico-de-identificacion-with-specifications"
 identifier: guatemala-codigo-unico-de-identificacion
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

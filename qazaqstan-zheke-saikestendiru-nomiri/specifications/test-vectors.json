@@ -1,7 +1,7 @@
 {
   "identifier": "qazaqstan-zheke-saikestendiru-nomiri",
   "crate": "qazaqstan-zheke-saikestendiru-nomiri",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "kinds": {
     "Characters": "characters that cannot appear in this identifier",
     "Length": "the wrong number of characters",

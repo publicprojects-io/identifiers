@@ -1,7 +1,7 @@
 ---
 title: "Specification: National Passport Number (Netherlands)"
 identifier: nederland-paspoort-nummer
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | National Passport Number — Paspoortnummer |
 | Country | Netherlands (Nederland), ISO 3166 code `NL` |
 | Slug | `nederland-paspoort-nummer` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`nederland-paspoort-nummer`](https://github.com/publicprojects-io/nederland-paspoort-nummer/tree/main/implementations/rust) (Rust) |
 

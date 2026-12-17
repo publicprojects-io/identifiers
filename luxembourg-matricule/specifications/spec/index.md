@@ -1,7 +1,7 @@
 ---
 title: "Specification: National Identification Number (Matricule) (Luxembourg)"
 identifier: luxembourg-matricule
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | National Identification Number (Matricule) — Numéro d'Identification Nationale (Matricule) |
 | Country | Luxembourg, ISO 3166 code `LU` |
 | Slug | `luxembourg-matricule` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`luxembourg-matricule`](https://github.com/publicprojects-io/luxembourg-matricule/tree/main/implementations/rust) (Rust) |
 

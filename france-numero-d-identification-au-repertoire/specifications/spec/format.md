@@ -1,7 +1,7 @@
 ---
 title: "Format: French Social Security Number (NIR) (France)"
 identifier: france-numero-d-identification-au-repertoire
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

@@ -35,7 +35,7 @@ Add the package to the dependencies in `mix.exs`:
 ```elixir
 def deps do
   [
-    {:ellada_dematerialised_securities_system, "~> 0.1.0"}
+    {:ellada_dematerialised_securities_system, "~> 0.1.1"}
   ]
 end
 ```

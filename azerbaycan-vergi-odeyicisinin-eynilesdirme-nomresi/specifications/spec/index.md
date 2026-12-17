@@ -1,7 +1,7 @@
 ---
 title: "Specification: Taxpayer Identification Number (VOEN) (Azerbaijan)"
 identifier: azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | Taxpayer Identification Number (VOEN) — Vergi ödəyicisinin eyniləşdirmə nömrəsi (VÖEN) |
 | Country | Azerbaijan (Azərbaycan), ISO 3166 code `AZ` |
 | Slug | `azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi`](https://github.com/publicprojects-io/azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi/tree/main/implementations/rust) (Rust) |
 

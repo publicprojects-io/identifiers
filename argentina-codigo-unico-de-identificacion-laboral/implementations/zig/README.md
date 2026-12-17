@@ -33,7 +33,7 @@ whether it was issued, and to whom.
 Add the package to your `build.zig.zon` under the name `argentina_codigo_unico_de_identificacion_laboral`:
 
 ```sh
-zig fetch --save=argentina_codigo_unico_de_identificacion_laboral https://github.com/publicprojects-io/argentina-codigo-unico-de-identificacion-laboral/releases/download/implementations/zig/v0.1.0/argentina-codigo-unico-de-identificacion-laboral-with-zig-0.1.0.tar.gz
+zig fetch --save=argentina_codigo_unico_de_identificacion_laboral https://github.com/publicprojects-io/argentina-codigo-unico-de-identificacion-laboral/releases/download/implementations/zig/v0.1.1/argentina-codigo-unico-de-identificacion-laboral-with-zig-0.1.1.tar.gz
 ```
 
 Then import its module in `build.zig`:

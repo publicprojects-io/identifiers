@@ -37,7 +37,7 @@ project, or let CMake fetch it and link the target `publicprojects::taiwan_guomi
 include(FetchContent)
 FetchContent_Declare(taiwan_guomin_shenfenzheng_tongyi_bianhao
   GIT_REPOSITORY https://github.com/publicprojects-io/taiwan-guomin-shenfenzheng-tongyi-bianhao.git
-  GIT_TAG implementations/cpp/v0.1.0
+  GIT_TAG implementations/cpp/v0.1.1
   SOURCE_SUBDIR implementations/cpp)
 FetchContent_MakeAvailable(taiwan_guomin_shenfenzheng_tongyi_bianhao)
 target_link_libraries(your_target PRIVATE publicprojects::taiwan_guomin_shenfenzheng_tongyi_bianhao)

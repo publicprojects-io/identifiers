@@ -33,7 +33,7 @@ whether it was issued, and to whom.
 Add the package to your `build.zig.zon` under the name `espana_codigo_de_identificacion_fiscal`:
 
 ```sh
-zig fetch --save=espana_codigo_de_identificacion_fiscal https://github.com/publicprojects-io/espana-codigo-de-identificacion-fiscal/releases/download/implementations/zig/v0.1.0/espana-codigo-de-identificacion-fiscal-with-zig-0.1.0.tar.gz
+zig fetch --save=espana_codigo_de_identificacion_fiscal https://github.com/publicprojects-io/espana-codigo-de-identificacion-fiscal/releases/download/implementations/zig/v0.1.1/espana-codigo-de-identificacion-fiscal-with-zig-0.1.1.tar.gz
 ```
 
 Then import its module in `build.zig`:

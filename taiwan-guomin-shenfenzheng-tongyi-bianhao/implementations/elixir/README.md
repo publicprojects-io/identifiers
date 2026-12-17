@@ -35,7 +35,7 @@ Add the package to the dependencies in `mix.exs`:
 ```elixir
 def deps do
   [
-    {:taiwan_guomin_shenfenzheng_tongyi_bianhao, "~> 0.1.0"}
+    {:taiwan_guomin_shenfenzheng_tongyi_bianhao, "~> 0.1.1"}
   ]
 end
 ```

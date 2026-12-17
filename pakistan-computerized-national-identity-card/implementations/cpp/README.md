@@ -37,7 +37,7 @@ project, or let CMake fetch it and link the target `publicprojects::pakistan_com
 include(FetchContent)
 FetchContent_Declare(pakistan_computerized_national_identity_card
   GIT_REPOSITORY https://github.com/publicprojects-io/pakistan-computerized-national-identity-card.git
-  GIT_TAG implementations/cpp/v0.1.0
+  GIT_TAG implementations/cpp/v0.1.1
   SOURCE_SUBDIR implementations/cpp)
 FetchContent_MakeAvailable(pakistan_computerized_national_identity_card)
 target_link_libraries(your_target PRIVATE publicprojects::pakistan_computerized_national_identity_card)

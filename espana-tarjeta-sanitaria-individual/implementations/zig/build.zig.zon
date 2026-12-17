@@ -1,6 +1,6 @@
 .{
     .name = .espana_tarjeta_sanitaria,
-    .version = "0.1.0",
+    .version = "0.1.1",
     .fingerprint = 0xf61cf704fd8541a3, // Changing this has security and trust implications.
     .minimum_zig_version = "0.17.1",
     .dependencies = .{},

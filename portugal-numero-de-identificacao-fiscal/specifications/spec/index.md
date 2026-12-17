@@ -1,7 +1,7 @@
 ---
 title: "Specification: Tax Identification Number (NIF) (Portugal)"
 identifier: portugal-numero-de-identificacao-fiscal
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | Tax Identification Number (NIF) — Número de Identificação Fiscal (NIF) |
 | Country | Portugal, ISO 3166 code `PT` |
 | Slug | `portugal-numero-de-identificacao-fiscal` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`portugal-numero-de-identificacao-fiscal`](https://github.com/publicprojects-io/portugal-numero-de-identificacao-fiscal/tree/main/implementations/rust) (Rust) |
 

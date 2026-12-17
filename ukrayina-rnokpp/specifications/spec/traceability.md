@@ -1,7 +1,7 @@
 ---
 title: "Traceability: Taxpayer Registration Card Number (RNOKPP) (Ukraine)"
 identifier: ukrayina-reyestratsiyniy-nomer-oblikovoyi-kartky-platnyka-podatkiv
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

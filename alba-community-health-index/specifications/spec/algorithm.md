@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: Community Health Index (CHI) Number (Scotland)"
 identifier: alba-community-health-index
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -226,5 +226,5 @@ function is_month_day(month, day):
 
 ## Source
 
-The reference implementation is section `alba-community-health-index` of `generator/defs/alba-community-health-index/defs/rust.rs` in the Rust
+The reference implementation is section `alba-community-health-index` of `alba-community-health-index/defs/rust.rs` in the Rust
 generator, emitted as the crate [`alba-community-health-index`](https://github.com/publicprojects-io/alba-community-health-index/tree/main/implementations/rust).

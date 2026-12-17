@@ -1,7 +1,7 @@
 defmodule PublicProjects.TaiwanGuominShenfenzhengTongyiBianhao.MixProject do
   use Mix.Project
 
-  @version "0.1.0"
+  @version "0.1.1"
   @source_url "https://github.com/publicprojects-io/taiwan-guomin-shenfenzheng-tongyi-bianhao"
   @package_url "https://github.com/publicprojects-io/taiwan-guomin-shenfenzheng-tongyi-bianhao/tree/main/implementations/elixir"
 

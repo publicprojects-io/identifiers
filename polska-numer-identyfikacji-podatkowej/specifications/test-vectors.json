@@ -1,7 +1,7 @@
 {
   "identifier": "polska-numer-identyfikacji-podatkowej",
   "crate": "polska-numer-identyfikacji-podatkowej",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "kinds": {
     "Characters": "characters that cannot appear in this identifier",
     "Length": "the wrong number of characters",

@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: National Identity Document (DNI) (Peru)"
 identifier: peru-documento-nacional-de-identidad
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -168,5 +168,5 @@ function weighted_sum(digits, weights):
 
 ## Source
 
-The reference implementation is section `peru-documento-nacional-de-identidad` of `generator/defs/peru-documento-nacional-de-identidad/defs/rust.rs` in the Rust
+The reference implementation is section `peru-documento-nacional-de-identidad` of `peru-documento-nacional-de-identidad/defs/rust.rs` in the Rust
 generator, emitted as the crate [`peru-documento-nacional-de-identidad`](https://github.com/publicprojects-io/peru-documento-nacional-de-identidad/tree/main/implementations/rust).

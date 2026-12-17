@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: Aadhaar (India)"
 identifier: bharat-aadhaar
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -177,5 +177,5 @@ function verhoeff_valid(digits):
 
 ## Source
 
-The reference implementation is section `bharat-aadhaar` of `generator/defs/bharat-aadhaar/defs/rust.rs` in the Rust
+The reference implementation is section `bharat-aadhaar` of `bharat-aadhaar/defs/rust.rs` in the Rust
 generator, emitted as the crate [`bharat-aadhaar`](https://github.com/publicprojects-io/bharat-aadhaar/tree/main/implementations/rust).

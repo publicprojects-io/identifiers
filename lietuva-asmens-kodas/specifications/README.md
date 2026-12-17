@@ -1,7 +1,7 @@
 ---
 title: "lietuva-asmens-kodas-with-specifications"
 identifier: lietuva-asmens-kodas
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

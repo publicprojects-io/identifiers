@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.16)
 
 project(senegal_carte_d_identite_biometrique_cedeao
-  VERSION 0.1.0
+  VERSION 0.1.1
   DESCRIPTION "Validate the ECOWAS Biometric Identity Card Number of Senegal"
   HOMEPAGE_URL "https://github.com/publicprojects-io/senegal-carte-d-identite-biometrique-cedeao/tree/main/implementations/cpp"
   LANGUAGES CXX)

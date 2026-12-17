@@ -35,7 +35,7 @@ Add the package to the dependencies in `mix.exs`:
 ```elixir
 def deps do
   [
-    {:prathet_thai_lek_prajam_tua_prachachon, "~> 0.1.0"}
+    {:prathet_thai_lek_prajam_tua_prachachon, "~> 0.1.1"}
   ]
 end
 ```

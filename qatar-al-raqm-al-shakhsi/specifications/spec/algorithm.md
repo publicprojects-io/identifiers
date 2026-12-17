@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: Qatar ID Number (QID) (Qatar)"
 identifier: qatar-al-raqm-al-shakhsi
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -127,5 +127,5 @@ function check_digits(s, lengths):
 
 ## Source
 
-The reference implementation is section `qatar-al-raqm-al-shakhsi` of `generator/defs/qatar-al-raqm-al-shakhsi/defs/rust.rs` in the Rust
+The reference implementation is section `qatar-al-raqm-al-shakhsi` of `qatar-al-raqm-al-shakhsi/defs/rust.rs` in the Rust
 generator, emitted as the crate [`qatar-al-raqm-al-shakhsi`](https://github.com/publicprojects-io/qatar-al-raqm-al-shakhsi/tree/main/implementations/rust).

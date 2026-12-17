@@ -33,7 +33,7 @@ whether it was issued, and to whom.
 Add the package to your `build.zig.zon` under the name `australia_individual_healthcare_identifier`:
 
 ```sh
-zig fetch --save=australia_individual_healthcare_identifier https://github.com/publicprojects-io/australia-individual-healthcare-identifier/releases/download/implementations/zig/v0.1.0/australia-individual-healthcare-identifier-with-zig-0.1.0.tar.gz
+zig fetch --save=australia_individual_healthcare_identifier https://github.com/publicprojects-io/australia-individual-healthcare-identifier/releases/download/implementations/zig/v0.1.1/australia-individual-healthcare-identifier-with-zig-0.1.1.tar.gz
 ```
 
 Then import its module in `build.zig`:

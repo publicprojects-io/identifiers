@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.16)
 
 project(argentina_codigo_unico_de_identificacion_laboral
-  VERSION 0.1.0
+  VERSION 0.1.1
   DESCRIPTION "Validate the Unique Labour Identification Code (CUIL) of Argentina"
   HOMEPAGE_URL "https://github.com/publicprojects-io/argentina-codigo-unico-de-identificacion-laboral/tree/main/implementations/cpp"
   LANGUAGES CXX)

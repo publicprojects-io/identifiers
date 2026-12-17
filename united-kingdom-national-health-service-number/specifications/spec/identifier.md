@@ -1,7 +1,7 @@
 ---
 title: "Identifier: National Health Service (NHS) Number (United Kingdom)"
 identifier: united-kingdom-national-health-service-number
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

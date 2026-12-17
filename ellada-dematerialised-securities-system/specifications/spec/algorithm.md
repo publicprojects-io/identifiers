@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: Dematerialised Securities System (DSS) Investor Share Code (Greece)"
 identifier: ellada-dematerialised-securities-system
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -123,5 +123,5 @@ function check_digits(s, lengths):
 
 ## Source
 
-The reference implementation is section `ellada-dematerialised-securities-system` of `generator/defs/ellada-dematerialised-securities-system/defs/rust.rs` in the Rust
+The reference implementation is section `ellada-dematerialised-securities-system` of `ellada-dematerialised-securities-system/defs/rust.rs` in the Rust
 generator, emitted as the crate [`ellada-dematerialised-securities-system`](https://github.com/publicprojects-io/ellada-dematerialised-securities-system/tree/main/implementations/rust).

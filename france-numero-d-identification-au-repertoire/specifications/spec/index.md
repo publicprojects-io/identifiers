@@ -1,7 +1,7 @@
 ---
 title: "Specification: French Social Security Number (NIR) (France)"
 identifier: france-numero-d-identification-au-repertoire
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | French Social Security Number (NIR) — Numéro d'Identification au Répertoire (NIR) |
 | Country | France, ISO 3166 code `FR` |
 | Slug | `france-numero-d-identification-au-repertoire` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`france-numero-d-identification-au-repertoire`](https://github.com/publicprojects-io/france-numero-d-identification-au-repertoire/tree/main/implementations/rust) (Rust) |
 

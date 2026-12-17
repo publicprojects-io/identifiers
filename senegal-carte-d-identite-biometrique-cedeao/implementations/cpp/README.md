@@ -37,7 +37,7 @@ project, or let CMake fetch it and link the target `publicprojects::senegal_cart
 include(FetchContent)
 FetchContent_Declare(senegal_carte_d_identite_biometrique_cedeao
   GIT_REPOSITORY https://github.com/publicprojects-io/senegal-carte-d-identite-biometrique-cedeao.git
-  GIT_TAG implementations/cpp/v0.1.0
+  GIT_TAG implementations/cpp/v0.1.1
   SOURCE_SUBDIR implementations/cpp)
 FetchContent_MakeAvailable(senegal_carte_d_identite_biometrique_cedeao)
 target_link_libraries(your_target PRIVATE publicprojects::senegal_carte_d_identite_biometrique_cedeao)

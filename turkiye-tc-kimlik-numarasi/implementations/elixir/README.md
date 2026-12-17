@@ -35,7 +35,7 @@ Add the package to the dependencies in `mix.exs`:
 ```elixir
 def deps do
   [
-    {:turkiye_tc_kimlik_numarasi, "~> 0.1.0"}
+    {:turkiye_tc_kimlik_numarasi, "~> 0.1.1"}
   ]
 end
 ```

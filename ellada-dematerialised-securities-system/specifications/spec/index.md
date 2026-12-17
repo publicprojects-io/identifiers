@@ -1,7 +1,7 @@
 ---
 title: "Specification: Dematerialised Securities System (DSS) Investor Share Code (Greece)"
 identifier: ellada-dematerialised-securities-system
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | Dematerialised Securities System (DSS) Investor Share Code — Σύστημα Άυλων Τίτλων (ΣΑΤ) |
 | Country | Greece (Ελλάδα), ISO 3166 code `GR` |
 | Slug | `ellada-dematerialised-securities-system` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`ellada-dematerialised-securities-system`](https://github.com/publicprojects-io/ellada-dematerialised-securities-system/tree/main/implementations/rust) (Rust) |
 

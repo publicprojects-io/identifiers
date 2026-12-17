@@ -1,7 +1,7 @@
 ---
 title: "peru-documento-nacional-de-identidad-with-specifications"
 identifier: peru-documento-nacional-de-identidad
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

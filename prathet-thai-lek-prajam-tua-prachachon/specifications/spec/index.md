@@ -1,7 +1,7 @@
 ---
 title: "Specification: National Identification Number (Thailand)"
 identifier: prathet-thai-lek-prajam-tua-prachachon
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | National Identification Number — เลขประจำตัวประชาชน (Lek Prajam Tua Prachachon) |
 | Country | Thailand (ประเทศไทย (Prathet Thai)), ISO 3166 code `TH` |
 | Slug | `prathet-thai-lek-prajam-tua-prachachon` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`prathet-thai-lek-prajam-tua-prachachon`](https://github.com/publicprojects-io/prathet-thai-lek-prajam-tua-prachachon/tree/main/implementations/rust) (Rust) |
 

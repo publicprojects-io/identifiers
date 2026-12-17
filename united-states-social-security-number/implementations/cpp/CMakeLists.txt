@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.16)
 
 project(united_states_social_security_number
-  VERSION 0.1.0
+  VERSION 0.1.1
   DESCRIPTION "Validate the Social Security Number (SSN) of United States"
   HOMEPAGE_URL "https://github.com/publicprojects-io/united-states-social-security-number/tree/main/implementations/cpp"
   LANGUAGES CXX)

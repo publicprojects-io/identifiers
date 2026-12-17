@@ -35,7 +35,7 @@ Add the package to the dependencies in `mix.exs`:
 ```elixir
 def deps do
   [
-    {:malaysia_kad_pengenalan, "~> 0.1.0"}
+    {:malaysia_kad_pengenalan, "~> 0.1.1"}
   ]
 end
 ```

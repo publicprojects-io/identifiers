@@ -6,7 +6,7 @@
 
   <groupId>io.publicprojects</groupId>
   <artifactId>viet-nam-can-cuoc-cong-dan-with-kotlin</artifactId>
-  <version>0.1.0</version>
+  <version>0.1.1</version>
   <packaging>jar</packaging>
 
   <name>viet-nam-can-cuoc-cong-dan-with-kotlin</name>

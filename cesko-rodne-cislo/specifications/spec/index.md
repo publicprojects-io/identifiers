@@ -1,7 +1,7 @@
 ---
 title: "Specification: Birth Number / National Identification Number (Czech Republic)"
 identifier: cesko-rodne-cislo
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | Birth Number / National Identification Number — Rodné číslo (RČ) |
 | Country | Czech Republic (Česko), ISO 3166 code `CZ` |
 | Slug | `cesko-rodne-cislo` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`cesko-rodne-cislo`](https://github.com/publicprojects-io/cesko-rodne-cislo/tree/main/implementations/rust) (Rust) |
 

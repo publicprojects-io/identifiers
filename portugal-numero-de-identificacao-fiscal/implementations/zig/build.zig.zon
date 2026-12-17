@@ -1,6 +1,6 @@
 .{
     .name = .portugal_numero_de_identificacao,
-    .version = "0.1.0",
+    .version = "0.1.1",
     .fingerprint = 0x7b2f8e0cd5bb6c99, // Changing this has security and trust implications.
     .minimum_zig_version = "0.17.1",
     .dependencies = .{},

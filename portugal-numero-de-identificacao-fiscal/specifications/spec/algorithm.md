@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: Tax Identification Number (NIF) (Portugal)"
 identifier: portugal-numero-de-identificacao-fiscal
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -155,5 +155,5 @@ function weighted_sum(digits, weights):
 
 ## Source
 
-The reference implementation is section `portugal-numero-de-identificacao-fiscal` of `generator/defs/portugal-numero-de-identificacao-fiscal/defs/rust.rs` in the Rust
+The reference implementation is section `portugal-numero-de-identificacao-fiscal` of `portugal-numero-de-identificacao-fiscal/defs/rust.rs` in the Rust
 generator, emitted as the crate [`portugal-numero-de-identificacao-fiscal`](https://github.com/publicprojects-io/portugal-numero-de-identificacao-fiscal/tree/main/implementations/rust).

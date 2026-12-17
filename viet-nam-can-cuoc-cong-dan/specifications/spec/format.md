@@ -1,7 +1,7 @@
 ---
 title: "Format: Citizen Identification Number (CCCD) (Viet Nam)"
 identifier: viet-nam-can-cuoc-cong-dan
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

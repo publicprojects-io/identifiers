@@ -1,7 +1,7 @@
 defmodule PublicProjects.KyrgyzstanZhekeIdentifikatsiyalykNomer.MixProject do
   use Mix.Project
 
-  @version "0.1.0"
+  @version "0.1.1"
   @source_url "https://github.com/publicprojects-io/kyrgyzstan-zheke-identifikatsiyalyk-nomer"
   @package_url "https://github.com/publicprojects-io/kyrgyzstan-zheke-identifikatsiyalyk-nomer/tree/main/implementations/elixir"
 

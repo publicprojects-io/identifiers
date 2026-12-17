@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.16)
 
 project(prathet_thai_lek_prajam_tua_prachachon
-  VERSION 0.1.0
+  VERSION 0.1.1
   DESCRIPTION "Validate the National Identification Number of Thailand"
   HOMEPAGE_URL "https://github.com/publicprojects-io/prathet-thai-lek-prajam-tua-prachachon/tree/main/implementations/cpp"
   LANGUAGES CXX)

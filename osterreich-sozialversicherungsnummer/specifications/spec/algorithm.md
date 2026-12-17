@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: Social Insurance Number (SVNR) (Austria)"
 identifier: osterreich-sozialversicherungsnummer
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -223,5 +223,5 @@ function is_month_day(month, day):
 
 ## Source
 
-The reference implementation is section `osterreich-sozialversicherungsnummer` of `generator/defs/osterreich-sozialversicherungsnummer/defs/rust.rs` in the Rust
+The reference implementation is section `osterreich-sozialversicherungsnummer` of `osterreich-sozialversicherungsnummer/defs/rust.rs` in the Rust
 generator, emitted as the crate [`osterreich-sozialversicherungsnummer`](https://github.com/publicprojects-io/osterreich-sozialversicherungsnummer/tree/main/implementations/rust).

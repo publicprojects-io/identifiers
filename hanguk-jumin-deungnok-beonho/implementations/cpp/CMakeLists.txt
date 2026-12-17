@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.16)
 
 project(hanguk_jumin_deungnok_beonho
-  VERSION 0.1.0
+  VERSION 0.1.1
   DESCRIPTION "Validate the Resident Registration Number (RRN) of South Korea"
   HOMEPAGE_URL "https://github.com/publicprojects-io/hanguk-jumin-deungnok-beonho/tree/main/implementations/cpp"
   LANGUAGES CXX)

@@ -1,6 +1,6 @@
 {
   "name": "@publicprojects/slovensko-rodne-cislo-with-javascript",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Validate the Birth Number / Personal Number of Slovakia: format, embedded date and check digit where published. Vanilla JavaScript, no dependencies.",
   "keywords": [
     "national-identifier",

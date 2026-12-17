@@ -37,7 +37,7 @@ project, or let CMake fetch it and link the target `publicprojects::eire_individ
 include(FetchContent)
 FetchContent_Declare(eire_individual_health_identifier
   GIT_REPOSITORY https://github.com/publicprojects-io/eire-individual-health-identifier.git
-  GIT_TAG implementations/cpp/v0.1.0
+  GIT_TAG implementations/cpp/v0.1.1
   SOURCE_SUBDIR implementations/cpp)
 FetchContent_MakeAvailable(eire_individual_health_identifier)
 target_link_libraries(your_target PRIVATE publicprojects::eire_individual_health_identifier)

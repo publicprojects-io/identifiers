@@ -1,7 +1,7 @@
 ---
 title: "Specification: Birth Number / 11-digit Personal ID (Norway)"
 identifier: norge-fodselsnummer
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | Birth Number / 11-digit Personal ID — Fødselsnummer |
 | Country | Norway (Norge), ISO 3166 code `NO` |
 | Slug | `norge-fodselsnummer` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`norge-fodselsnummer`](https://github.com/publicprojects-io/norge-fodselsnummer/tree/main/implementations/rust) (Rust) |
 

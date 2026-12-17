@@ -1,7 +1,7 @@
 ---
 title: "Specification: Community Health Index (CHI) Number (Scotland)"
 identifier: alba-community-health-index
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | Community Health Index (CHI) Number |
 | Country | Scotland (Alba), ISO 3166 code `GB-SCT` |
 | Slug | `alba-community-health-index` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`alba-community-health-index`](https://github.com/publicprojects-io/alba-community-health-index/tree/main/implementations/rust) (Rust) |
 

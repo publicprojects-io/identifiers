@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.16)
 
 project(singapore_national_registration_identity_card
-  VERSION 0.1.0
+  VERSION 0.1.1
   DESCRIPTION "Validate the National Registration Identity Card Number (NRIC) / Foreign Identification Number (FIN) of Singapore"
   HOMEPAGE_URL "https://github.com/publicprojects-io/singapore-national-registration-identity-card/tree/main/implementations/cpp"
   LANGUAGES CXX)

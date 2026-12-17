@@ -1,7 +1,7 @@
 ---
 title: "Requirements: Individual Health Card (TSI) (Spain)"
 identifier: espana-tarjeta-sanitaria-individual
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

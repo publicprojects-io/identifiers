@@ -37,7 +37,7 @@ project, or let CMake fetch it and link the target `publicprojects::malaysia_kad
 include(FetchContent)
 FetchContent_Declare(malaysia_kad_pengenalan
   GIT_REPOSITORY https://github.com/publicprojects-io/malaysia-kad-pengenalan.git
-  GIT_TAG implementations/cpp/v0.1.0
+  GIT_TAG implementations/cpp/v0.1.1
   SOURCE_SUBDIR implementations/cpp)
 FetchContent_MakeAvailable(malaysia_kad_pengenalan)
 target_link_libraries(your_target PRIVATE publicprojects::malaysia_kad_pengenalan)

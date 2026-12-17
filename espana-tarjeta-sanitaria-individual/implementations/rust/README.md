@@ -31,7 +31,7 @@ whether it was issued, and to whom.
 
 ```toml
 [dependencies]
-espana-tarjeta-sanitaria-individual = "0.1.0"
+espana-tarjeta-sanitaria-individual = "0.1.1"
 ```
 
 The minimum supported Rust version is 1.100.

@@ -33,7 +33,7 @@ whether it was issued, and to whom.
 Add the package to your `build.zig.zon` under the name `taiwan_guomin_shenfenzheng_tongyi_bianhao`:
 
 ```sh
-zig fetch --save=taiwan_guomin_shenfenzheng_tongyi_bianhao https://github.com/publicprojects-io/taiwan-guomin-shenfenzheng-tongyi-bianhao/releases/download/implementations/zig/v0.1.0/taiwan-guomin-shenfenzheng-tongyi-bianhao-with-zig-0.1.0.tar.gz
+zig fetch --save=taiwan_guomin_shenfenzheng_tongyi_bianhao https://github.com/publicprojects-io/taiwan-guomin-shenfenzheng-tongyi-bianhao/releases/download/implementations/zig/v0.1.1/taiwan-guomin-shenfenzheng-tongyi-bianhao-with-zig-0.1.1.tar.gz
 ```
 
 Then import its module in `build.zig`:

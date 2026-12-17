@@ -37,7 +37,7 @@ project, or let CMake fetch it and link the target `publicprojects::guatemala_co
 include(FetchContent)
 FetchContent_Declare(guatemala_codigo_unico_de_identificacion
   GIT_REPOSITORY https://github.com/publicprojects-io/guatemala-codigo-unico-de-identificacion.git
-  GIT_TAG implementations/cpp/v0.1.0
+  GIT_TAG implementations/cpp/v0.1.1
   SOURCE_SUBDIR implementations/cpp)
 FetchContent_MakeAvailable(guatemala_codigo_unico_de_identificacion)
 target_link_libraries(your_target PRIVATE publicprojects::guatemala_codigo_unico_de_identificacion)

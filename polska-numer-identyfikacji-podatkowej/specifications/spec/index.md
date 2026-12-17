@@ -1,7 +1,7 @@
 ---
 title: "Specification: Tax Identification Number (NIP) (Poland)"
 identifier: polska-numer-identyfikacji-podatkowej
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | Tax Identification Number (NIP) — Numer Identyfikacji Podatkowej (NIP) |
 | Country | Poland (Polska), ISO 3166 code `PL` |
 | Slug | `polska-numer-identyfikacji-podatkowej` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`polska-numer-identyfikacji-podatkowej`](https://github.com/publicprojects-io/polska-numer-identyfikacji-podatkowej/tree/main/implementations/rust) (Rust) |
 

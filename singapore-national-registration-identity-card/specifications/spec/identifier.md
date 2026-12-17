@@ -1,7 +1,7 @@
 ---
 title: "Identifier: National Registration Identity Card Number (NRIC) / Foreign Identification Number (FIN) (Singapore)"
 identifier: singapore-national-registration-identity-card
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

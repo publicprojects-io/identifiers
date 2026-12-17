@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: Unique Master Citizen Number (EMŠO) (Slovenia)"
 identifier: slovenija-emso
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -212,5 +212,5 @@ function is_calendar_date(year, month, day):
 
 ## Source
 
-The reference implementation is section `slovenija-emso` of `generator/defs/slovenija-emso/defs/rust.rs` in the Rust
+The reference implementation is section `slovenija-emso` of `slovenija-emso/defs/rust.rs` in the Rust
 generator, emitted as the crate [`slovenija-emso`](https://github.com/publicprojects-io/slovenija-emso/tree/main/implementations/rust).

@@ -1,6 +1,6 @@
 .{
     .name = .malaysia_kad_pengenalan,
-    .version = "0.1.0",
+    .version = "0.1.1",
     .fingerprint = 0xae767418ec1ff2d7, // Changing this has security and trust implications.
     .minimum_zig_version = "0.17.1",
     .dependencies = .{},

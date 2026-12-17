@@ -1,7 +1,7 @@
 ---
 title: "Specification: Individual Identification Number (IIN) (Kazakhstan)"
 identifier: qazaqstan-zheke-saikestendiru-nomiri
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | Individual Identification Number (IIN) — Жеке сәйкестендіру нөмірі, ЖСН (Jeke säikestendıru nömırı) |
 | Country | Kazakhstan (Қазақстан (Qazaqstan)), ISO 3166 code `KZ` |
 | Slug | `qazaqstan-zheke-saikestendiru-nomiri` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`qazaqstan-zheke-saikestendiru-nomiri`](https://github.com/publicprojects-io/qazaqstan-zheke-saikestendiru-nomiri/tree/main/implementations/rust) (Rust) |
 

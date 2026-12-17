@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.16)
 
 project(england_national_health_service_number
-  VERSION 0.1.0
+  VERSION 0.1.1
   DESCRIPTION "Validate the National Health Service (NHS) Number of England"
   HOMEPAGE_URL "https://github.com/publicprojects-io/england-national-health-service-number/tree/main/implementations/cpp"
   LANGUAGES CXX)

@@ -35,7 +35,7 @@ Add the package to the dependencies in `mix.exs`:
 ```elixir
 def deps do
   [
-    {:lietuva_asmens_kodas, "~> 0.1.0"}
+    {:lietuva_asmens_kodas, "~> 0.1.1"}
   ]
 end
 ```

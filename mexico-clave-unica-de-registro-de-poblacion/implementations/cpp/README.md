@@ -37,7 +37,7 @@ project, or let CMake fetch it and link the target `publicprojects::mexico_clave
 include(FetchContent)
 FetchContent_Declare(mexico_clave_unica_de_registro_de_poblacion
   GIT_REPOSITORY https://github.com/publicprojects-io/mexico-clave-unica-de-registro-de-poblacion.git
-  GIT_TAG implementations/cpp/v0.1.0
+  GIT_TAG implementations/cpp/v0.1.1
   SOURCE_SUBDIR implementations/cpp)
 FetchContent_MakeAvailable(mexico_clave_unica_de_registro_de_poblacion)
 target_link_libraries(your_target PRIVATE publicprojects::mexico_clave_unica_de_registro_de_poblacion)

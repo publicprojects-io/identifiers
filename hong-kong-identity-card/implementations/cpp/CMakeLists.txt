@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.16)
 
 project(hong_kong_identity_card
-  VERSION 0.1.0
+  VERSION 0.1.1
   DESCRIPTION "Validate the Hong Kong Identity Card Number of Hong Kong"
   HOMEPAGE_URL "https://github.com/publicprojects-io/hong-kong-identity-card/tree/main/implementations/cpp"
   LANGUAGES CXX)

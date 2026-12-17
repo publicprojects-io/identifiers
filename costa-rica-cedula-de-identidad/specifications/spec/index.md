@@ -1,7 +1,7 @@
 ---
 title: "Specification: Identity Card Number (Costa Rica)"
 identifier: costa-rica-cedula-de-identidad
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | Identity Card Number — Cédula de Identidad (Cédula de Persona Física) |
 | Country | Costa Rica, ISO 3166 code `CR` |
 | Slug | `costa-rica-cedula-de-identidad` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`costa-rica-cedula-de-identidad`](https://github.com/publicprojects-io/costa-rica-cedula-de-identidad/tree/main/implementations/rust) (Rust) |
 

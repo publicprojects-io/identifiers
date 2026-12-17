@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: Health and Care (H&C) Number (Tuaisceart Eireann)"
 identifier: tuaisceart-eireann-health-and-care-number
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -160,5 +160,5 @@ function weighted_sum(digits, weights):
 
 ## Source
 
-The reference implementation is section `tuaisceart-eireann-health-and-care-number` of `generator/defs/tuaisceart-eireann-health-and-care-number/defs/rust.rs` in the Rust
+The reference implementation is section `tuaisceart-eireann-health-and-care-number` of `tuaisceart-eireann-health-and-care-number/defs/rust.rs` in the Rust
 generator, emitted as the crate [`tuaisceart-eireann-health-and-care-number`](https://github.com/publicprojects-io/tuaisceart-eireann-health-and-care-number/tree/main/implementations/rust).

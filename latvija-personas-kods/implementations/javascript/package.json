@@ -1,6 +1,6 @@
 {
   "name": "@publicprojects/latvija-personas-kods-with-javascript",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Validate the Personal Code of Latvia: format, embedded date and check digit where published. Vanilla JavaScript, no dependencies.",
   "keywords": [
     "national-identifier",

@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: Italian Fiscal Code (CF) (Italy)"
 identifier: italia-codice-fiscale
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -208,5 +208,5 @@ function is_month_day(month, day):
 
 ## Source
 
-The reference implementation is section `italia-codice-fiscale` of `generator/defs/italia-codice-fiscale/defs/rust.rs` in the Rust
+The reference implementation is section `italia-codice-fiscale` of `italia-codice-fiscale/defs/rust.rs` in the Rust
 generator, emitted as the crate [`italia-codice-fiscale`](https://github.com/publicprojects-io/italia-codice-fiscale/tree/main/implementations/rust).

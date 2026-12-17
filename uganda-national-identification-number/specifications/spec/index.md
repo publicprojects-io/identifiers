@@ -1,7 +1,7 @@
 ---
 title: "Specification: National Identification Number (NIN) (Uganda)"
 identifier: uganda-national-identification-number
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | National Identification Number (NIN) |
 | Country | Uganda, ISO 3166 code `UG` |
 | Slug | `uganda-national-identification-number` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`uganda-national-identification-number`](https://github.com/publicprojects-io/uganda-national-identification-number/tree/main/implementations/rust) (Rust) |
 

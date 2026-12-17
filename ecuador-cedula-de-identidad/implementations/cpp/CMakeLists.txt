@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.16)
 
 project(ecuador_cedula_de_identidad
-  VERSION 0.1.0
+  VERSION 0.1.1
   DESCRIPTION "Validate the Identity Card Number of Ecuador"
   HOMEPAGE_URL "https://github.com/publicprojects-io/ecuador-cedula-de-identidad/tree/main/implementations/cpp"
   LANGUAGES CXX)

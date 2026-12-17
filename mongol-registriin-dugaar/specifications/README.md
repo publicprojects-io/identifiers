@@ -1,7 +1,7 @@
 ---
 title: "mongol-registriin-dugaar-with-specifications"
 identifier: mongol-registriin-dugaar
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

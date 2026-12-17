@@ -1,7 +1,7 @@
 ---
 title: "Specification: Citizenship Card Number (Colombia)"
 identifier: colombia-cedula-de-ciudadania
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | Citizenship Card Number — Cédula de Ciudadanía |
 | Country | Colombia, ISO 3166 code `CO` |
 | Slug | `colombia-cedula-de-ciudadania` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`colombia-cedula-de-ciudadania`](https://github.com/publicprojects-io/colombia-cedula-de-ciudadania/tree/main/implementations/rust) (Rust) |
 

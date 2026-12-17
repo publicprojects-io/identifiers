@@ -1,7 +1,7 @@
 ---
 title: "Glossary: Lithuanian Passport Number (Lithuania)"
 identifier: lietuva-pasas
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Specification: National Passport Number (Romania)"
 identifier: romania-pasaport
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | National Passport Number — Paşaport |
 | Country | Romania (România), ISO 3166 code `RO` |
 | Slug | `romania-pasaport` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`romania-pasaport`](https://github.com/publicprojects-io/romania-pasaport/tree/main/implementations/rust) (Rust) |
 

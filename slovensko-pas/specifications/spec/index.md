@@ -1,7 +1,7 @@
 ---
 title: "Specification: National Passport Number (Slovakia)"
 identifier: slovensko-pas
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | National Passport Number — Cestovný pas |
 | Country | Slovakia (Slovensko), ISO 3166 code `SK` |
 | Slug | `slovensko-pas` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`slovensko-pas`](https://github.com/publicprojects-io/slovensko-pas/tree/main/implementations/rust) (Rust) |
 

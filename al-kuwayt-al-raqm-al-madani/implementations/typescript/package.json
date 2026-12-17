@@ -1,6 +1,6 @@
 {
   "name": "@publicprojects/al-kuwayt-al-raqm-al-madani-with-typescript",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Validate the Civil ID Number of Kuwait: format, embedded date and check digit where published.",
   "keywords": [
     "national-identifier",

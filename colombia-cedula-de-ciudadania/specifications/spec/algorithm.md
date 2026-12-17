@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: Citizenship Card Number (Colombia)"
 identifier: colombia-cedula-de-ciudadania
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -123,5 +123,5 @@ function check_digits(s, lengths):
 
 ## Source
 
-The reference implementation is section `colombia-cedula-de-ciudadania` of `generator/defs/colombia-cedula-de-ciudadania/defs/rust.rs` in the Rust
+The reference implementation is section `colombia-cedula-de-ciudadania` of `colombia-cedula-de-ciudadania/defs/rust.rs` in the Rust
 generator, emitted as the crate [`colombia-cedula-de-ciudadania`](https://github.com/publicprojects-io/colombia-cedula-de-ciudadania/tree/main/implementations/rust).

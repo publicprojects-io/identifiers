@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: Taxpayer Identification Number (VOEN) (Azerbaijan)"
 identifier: azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -126,5 +126,5 @@ function check_digits(s, lengths):
 
 ## Source
 
-The reference implementation is section `azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi` of `generator/defs/azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi/defs/rust.rs` in the Rust
+The reference implementation is section `azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi` of `azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi/defs/rust.rs` in the Rust
 generator, emitted as the crate [`azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi`](https://github.com/publicprojects-io/azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi/tree/main/implementations/rust).

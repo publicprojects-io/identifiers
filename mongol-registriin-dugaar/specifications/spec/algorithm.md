@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: Civil Registration Number (Mongolia)"
 identifier: mongol-registriin-dugaar
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -213,5 +213,5 @@ function is_calendar_date(year, month, day):
 
 ## Source
 
-The reference implementation is section `mongol-registriin-dugaar` of `generator/defs/mongol-registriin-dugaar/defs/rust.rs` in the Rust
+The reference implementation is section `mongol-registriin-dugaar` of `mongol-registriin-dugaar/defs/rust.rs` in the Rust
 generator, emitted as the crate [`mongol-registriin-dugaar`](https://github.com/publicprojects-io/mongol-registriin-dugaar/tree/main/implementations/rust).

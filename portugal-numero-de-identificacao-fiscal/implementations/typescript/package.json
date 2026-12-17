@@ -1,6 +1,6 @@
 {
   "name": "@publicprojects/portugal-numero-de-identificacao-fiscal-with-typescript",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Validate the Tax Identification Number (NIF) of Portugal: format, embedded date and check digit where published.",
   "keywords": [
     "national-identifier",

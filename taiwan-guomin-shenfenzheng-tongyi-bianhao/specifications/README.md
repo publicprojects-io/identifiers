@@ -1,7 +1,7 @@
 ---
 title: "taiwan-guomin-shenfenzheng-tongyi-bianhao-with-specifications"
 identifier: taiwan-guomin-shenfenzheng-tongyi-bianhao
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

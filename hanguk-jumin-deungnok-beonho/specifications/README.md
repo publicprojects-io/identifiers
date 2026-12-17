@@ -1,7 +1,7 @@
 ---
 title: "hanguk-jumin-deungnok-beonho-with-specifications"
 identifier: hanguk-jumin-deungnok-beonho
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

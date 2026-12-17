@@ -33,7 +33,7 @@ whether it was issued, and to whom.
 Add the package to your `build.zig.zon` under the name `alba_community_health_index`:
 
 ```sh
-zig fetch --save=alba_community_health_index https://github.com/publicprojects-io/alba-community-health-index/releases/download/implementations/zig/v0.1.0/alba-community-health-index-with-zig-0.1.0.tar.gz
+zig fetch --save=alba_community_health_index https://github.com/publicprojects-io/alba-community-health-index/releases/download/implementations/zig/v0.1.1/alba-community-health-index-with-zig-0.1.1.tar.gz
 ```
 
 Then import its module in `build.zig`:

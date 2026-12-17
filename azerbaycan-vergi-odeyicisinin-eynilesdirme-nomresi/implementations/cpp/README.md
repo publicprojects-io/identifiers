@@ -37,7 +37,7 @@ project, or let CMake fetch it and link the target `publicprojects::azerbaycan_v
 include(FetchContent)
 FetchContent_Declare(azerbaycan_vergi_odeyicisinin_eynilesdirme_nomresi
   GIT_REPOSITORY https://github.com/publicprojects-io/azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi.git
-  GIT_TAG implementations/cpp/v0.1.0
+  GIT_TAG implementations/cpp/v0.1.1
   SOURCE_SUBDIR implementations/cpp)
 FetchContent_MakeAvailable(azerbaycan_vergi_odeyicisinin_eynilesdirme_nomresi)
 target_link_libraries(your_target PRIVATE publicprojects::azerbaycan_vergi_odeyicisinin_eynilesdirme_nomresi)

@@ -33,7 +33,7 @@ whether it was issued, and to whom.
 Add the package to your `build.zig.zon` under the name `england_national_health_service_number`:
 
 ```sh
-zig fetch --save=england_national_health_service_number https://github.com/publicprojects-io/england-national-health-service-number/releases/download/implementations/zig/v0.1.0/england-national-health-service-number-with-zig-0.1.0.tar.gz
+zig fetch --save=england_national_health_service_number https://github.com/publicprojects-io/england-national-health-service-number/releases/download/implementations/zig/v0.1.1/england-national-health-service-number-with-zig-0.1.1.tar.gz
 ```
 
 Then import its module in `build.zig`:

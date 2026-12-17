@@ -33,7 +33,7 @@ whether it was issued, and to whom.
 Add the package to your `build.zig.zon` under the name `slovensko_rodne_cislo`:
 
 ```sh
-zig fetch --save=slovensko_rodne_cislo https://github.com/publicprojects-io/slovensko-rodne-cislo/releases/download/implementations/zig/v0.1.0/slovensko-rodne-cislo-with-zig-0.1.0.tar.gz
+zig fetch --save=slovensko_rodne_cislo https://github.com/publicprojects-io/slovensko-rodne-cislo/releases/download/implementations/zig/v0.1.1/slovensko-rodne-cislo-with-zig-0.1.1.tar.gz
 ```
 
 Then import its module in `build.zig`:

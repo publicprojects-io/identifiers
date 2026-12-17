@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: French Social Security Number (NIR) (France)"
 identifier: france-numero-d-identification-au-repertoire
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -160,5 +160,5 @@ function modulo(digits, n):
 
 ## Source
 
-The reference implementation is section `france-numero-d-identification-au-repertoire` of `generator/defs/france-numero-d-identification-au-repertoire/defs/rust.rs` in the Rust
+The reference implementation is section `france-numero-d-identification-au-repertoire` of `france-numero-d-identification-au-repertoire/defs/rust.rs` in the Rust
 generator, emitted as the crate [`france-numero-d-identification-au-repertoire`](https://github.com/publicprojects-io/france-numero-d-identification-au-repertoire/tree/main/implementations/rust).

@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.16)
 
 project(south_africa_identity_number
-  VERSION 0.1.0
+  VERSION 0.1.1
   DESCRIPTION "Validate the South African Identity Number of South Africa"
   HOMEPAGE_URL "https://github.com/publicprojects-io/south-africa-identity-number/tree/main/implementations/cpp"
   LANGUAGES CXX)

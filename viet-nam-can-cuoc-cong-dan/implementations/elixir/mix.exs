@@ -1,7 +1,7 @@
 defmodule PublicProjects.VietNamCanCuocCongDan.MixProject do
   use Mix.Project
 
-  @version "0.1.0"
+  @version "0.1.1"
   @source_url "https://github.com/publicprojects-io/viet-nam-can-cuoc-cong-dan"
   @package_url "https://github.com/publicprojects-io/viet-nam-can-cuoc-cong-dan/tree/main/implementations/elixir"
 

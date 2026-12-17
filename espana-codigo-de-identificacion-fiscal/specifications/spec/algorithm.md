@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: Tax Identification Number (Spain)"
 identifier: espana-codigo-de-identificacion-fiscal
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -147,5 +147,5 @@ function number(s):
 
 ## Source
 
-The reference implementation is section `espana-codigo-de-identificacion-fiscal` of `generator/defs/espana-codigo-de-identificacion-fiscal/defs/rust.rs` in the Rust
+The reference implementation is section `espana-codigo-de-identificacion-fiscal` of `espana-codigo-de-identificacion-fiscal/defs/rust.rs` in the Rust
 generator, emitted as the crate [`espana-codigo-de-identificacion-fiscal`](https://github.com/publicprojects-io/espana-codigo-de-identificacion-fiscal/tree/main/implementations/rust).

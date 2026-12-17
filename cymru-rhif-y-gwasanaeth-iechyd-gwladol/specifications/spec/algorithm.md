@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: National Health Service (NHS) Number (Wales)"
 identifier: cymru-rhif-y-gwasanaeth-iechyd-gwladol
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -160,5 +160,5 @@ function weighted_sum(digits, weights):
 
 ## Source
 
-The reference implementation is section `cymru-rhif-y-gwasanaeth-iechyd-gwladol` of `generator/defs/cymru-rhif-y-gwasanaeth-iechyd-gwladol/defs/rust.rs` in the Rust
+The reference implementation is section `cymru-rhif-y-gwasanaeth-iechyd-gwladol` of `cymru-rhif-y-gwasanaeth-iechyd-gwladol/defs/rust.rs` in the Rust
 generator, emitted as the crate [`cymru-rhif-y-gwasanaeth-iechyd-gwladol`](https://github.com/publicprojects-io/cymru-rhif-y-gwasanaeth-iechyd-gwladol/tree/main/implementations/rust).

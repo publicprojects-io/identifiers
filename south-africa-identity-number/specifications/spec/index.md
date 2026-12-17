@@ -1,7 +1,7 @@
 ---
 title: "Specification: South African Identity Number (South Africa)"
 identifier: south-africa-identity-number
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | South African Identity Number |
 | Country | South Africa, ISO 3166 code `ZA` |
 | Slug | `south-africa-identity-number` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`south-africa-identity-number`](https://github.com/publicprojects-io/south-africa-identity-number/tree/main/implementations/rust) (Rust) |
 

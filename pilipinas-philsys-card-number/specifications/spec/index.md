@@ -1,7 +1,7 @@
 ---
 title: "Specification: PhilSys Card Number (PCN) (Philippines)"
 identifier: pilipinas-philsys-card-number
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | PhilSys Card Number (PCN) |
 | Country | Philippines (Pilipinas), ISO 3166 code `PH` |
 | Slug | `pilipinas-philsys-card-number` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`pilipinas-philsys-card-number`](https://github.com/publicprojects-io/pilipinas-philsys-card-number/tree/main/implementations/rust) (Rust) |
 

@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: National Number (Libya)"
 identifier: libya-al-raqm-al-watani
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -161,5 +161,5 @@ function field(s):
 
 ## Source
 
-The reference implementation is section `libya-al-raqm-al-watani` of `generator/defs/libya-al-raqm-al-watani/defs/rust.rs` in the Rust
+The reference implementation is section `libya-al-raqm-al-watani` of `libya-al-raqm-al-watani/defs/rust.rs` in the Rust
 generator, emitted as the crate [`libya-al-raqm-al-watani`](https://github.com/publicprojects-io/libya-al-raqm-al-watani/tree/main/implementations/rust).

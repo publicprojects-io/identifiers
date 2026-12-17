@@ -1,6 +1,6 @@
 {
   "name": "@publicprojects/ukrayina-rnokpp-with-javascript",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Validate the Taxpayer Registration Card Number (RNOKPP) of Ukraine: format, embedded date and check digit where published. Vanilla JavaScript, no dependencies.",
   "keywords": [
     "national-identifier",

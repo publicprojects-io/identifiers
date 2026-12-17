@@ -1,7 +1,7 @@
 ---
 title: "Identifier: Community Health Index (CHI) Number (Scotland)"
 identifier: alba-community-health-index
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

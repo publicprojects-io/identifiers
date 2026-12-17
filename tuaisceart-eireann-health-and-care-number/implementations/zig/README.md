@@ -33,7 +33,7 @@ whether it was issued, and to whom.
 Add the package to your `build.zig.zon` under the name `tuaisceart_eireann_health_and_care_number`:
 
 ```sh
-zig fetch --save=tuaisceart_eireann_health_and_care_number https://github.com/publicprojects-io/tuaisceart-eireann-health-and-care-number/releases/download/implementations/zig/v0.1.0/tuaisceart-eireann-health-and-care-number-with-zig-0.1.0.tar.gz
+zig fetch --save=tuaisceart_eireann_health_and_care_number https://github.com/publicprojects-io/tuaisceart-eireann-health-and-care-number/releases/download/implementations/zig/v0.1.1/tuaisceart-eireann-health-and-care-number-with-zig-0.1.1.tar.gz
 ```
 
 Then import its module in `build.zig`:

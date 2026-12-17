@@ -37,7 +37,7 @@ project, or let CMake fetch it and link the target `publicprojects::argentina_co
 include(FetchContent)
 FetchContent_Declare(argentina_codigo_unico_de_identificacion_laboral
   GIT_REPOSITORY https://github.com/publicprojects-io/argentina-codigo-unico-de-identificacion-laboral.git
-  GIT_TAG implementations/cpp/v0.1.0
+  GIT_TAG implementations/cpp/v0.1.1
   SOURCE_SUBDIR implementations/cpp)
 FetchContent_MakeAvailable(argentina_codigo_unico_de_identificacion_laboral)
 target_link_libraries(your_target PRIVATE publicprojects::argentina_codigo_unico_de_identificacion_laboral)

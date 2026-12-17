@@ -37,7 +37,7 @@ project, or let CMake fetch it and link the target `publicprojects::ukrayina_rno
 include(FetchContent)
 FetchContent_Declare(ukrayina_rnokpp
   GIT_REPOSITORY https://github.com/publicprojects-io/ukrayina-rnokpp.git
-  GIT_TAG implementations/cpp/v0.1.0
+  GIT_TAG implementations/cpp/v0.1.1
   SOURCE_SUBDIR implementations/cpp)
 FetchContent_MakeAvailable(ukrayina_rnokpp)
 target_link_libraries(your_target PRIVATE publicprojects::ukrayina_rnokpp)

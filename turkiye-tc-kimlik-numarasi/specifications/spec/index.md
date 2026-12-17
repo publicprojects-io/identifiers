@@ -1,7 +1,7 @@
 ---
 title: "Specification: Turkish Republic Identity Number (Turkey)"
 identifier: turkiye-tc-kimlik-numarasi
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | Turkish Republic Identity Number — T.C. Kimlik Numarası |
 | Country | Turkey (Türkiye), ISO 3166 code `TR` |
 | Slug | `turkiye-tc-kimlik-numarasi` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`turkiye-tc-kimlik-numarasi`](https://github.com/publicprojects-io/turkiye-tc-kimlik-numarasi/tree/main/implementations/rust) (Rust) |
 

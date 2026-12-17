@@ -1,7 +1,7 @@
 ---
 title: "Identifier: Dematerialised Securities System (DSS) Investor Share Code (Greece)"
 identifier: ellada-dematerialised-securities-system
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

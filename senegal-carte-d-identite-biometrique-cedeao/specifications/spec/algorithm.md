@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: ECOWAS Biometric Identity Card Number (Senegal)"
 identifier: senegal-carte-d-identite-biometrique-cedeao
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -180,5 +180,5 @@ function is_calendar_date(year, month, day):
 
 ## Source
 
-The reference implementation is section `senegal-carte-d-identite-biometrique-cedeao` of `generator/defs/senegal-carte-d-identite-biometrique-cedeao/defs/rust.rs` in the Rust
+The reference implementation is section `senegal-carte-d-identite-biometrique-cedeao` of `senegal-carte-d-identite-biometrique-cedeao/defs/rust.rs` in the Rust
 generator, emitted as the crate [`senegal-carte-d-identite-biometrique-cedeao`](https://github.com/publicprojects-io/senegal-carte-d-identite-biometrique-cedeao/tree/main/implementations/rust).

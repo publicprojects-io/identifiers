@@ -35,7 +35,7 @@ Add the package to the dependencies in `mix.exs`:
 ```elixir
 def deps do
   [
-    {:hanguk_jumin_deungnok_beonho, "~> 0.1.0"}
+    {:hanguk_jumin_deungnok_beonho, "~> 0.1.1"}
   ]
 end
 ```

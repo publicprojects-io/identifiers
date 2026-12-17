@@ -6,7 +6,7 @@
 
   <groupId>io.publicprojects</groupId>
   <artifactId>mexico-clave-unica-de-registro-de-poblacion-with-kotlin</artifactId>
-  <version>0.1.0</version>
+  <version>0.1.1</version>
   <packaging>jar</packaging>
 
   <name>mexico-clave-unica-de-registro-de-poblacion-with-kotlin</name>

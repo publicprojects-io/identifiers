@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: Personal Code (Latvia)"
 identifier: latvija-personas-kods
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -217,5 +217,5 @@ function is_calendar_date(year, month, day):
 
 ## Source
 
-The reference implementation is section `latvija-personas-kods` of `generator/defs/latvija-personas-kods/defs/rust.rs` in the Rust
+The reference implementation is section `latvija-personas-kods` of `latvija-personas-kods/defs/rust.rs` in the Rust
 generator, emitted as the crate [`latvija-personas-kods`](https://github.com/publicprojects-io/latvija-personas-kods/tree/main/implementations/rust).

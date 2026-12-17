@@ -1,7 +1,7 @@
 ---
 title: "Format: Social Security Identification Sign (TAJ) (Hungary)"
 identifier: magyarorszag-taj-szam
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

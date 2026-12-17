@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.16)
 
 project(peru_documento_nacional_de_identidad
-  VERSION 0.1.0
+  VERSION 0.1.1
   DESCRIPTION "Validate the National Identity Document (DNI) of Peru"
   HOMEPAGE_URL "https://github.com/publicprojects-io/peru-documento-nacional-de-identidad/tree/main/implementations/cpp"
   LANGUAGES CXX)

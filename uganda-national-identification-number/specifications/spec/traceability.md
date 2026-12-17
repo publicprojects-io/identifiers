@@ -1,7 +1,7 @@
 ---
 title: "Traceability: National Identification Number (NIN) (Uganda)"
 identifier: uganda-national-identification-number
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

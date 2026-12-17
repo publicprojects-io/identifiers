@@ -1,7 +1,7 @@
 ---
 title: "libya-al-raqm-al-watani-with-specifications"
 identifier: libya-al-raqm-al-watani
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

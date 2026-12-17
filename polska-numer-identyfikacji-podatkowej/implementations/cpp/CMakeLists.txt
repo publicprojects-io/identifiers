@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.16)
 
 project(polska_numer_identyfikacji_podatkowej
-  VERSION 0.1.0
+  VERSION 0.1.1
   DESCRIPTION "Validate the Tax Identification Number (NIP) of Poland"
   HOMEPAGE_URL "https://github.com/publicprojects-io/polska-numer-identyfikacji-podatkowej/tree/main/implementations/cpp"
   LANGUAGES CXX)

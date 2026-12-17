@@ -37,7 +37,7 @@ project, or let CMake fetch it and link the target `publicprojects::malta_passpo
 include(FetchContent)
 FetchContent_Declare(malta_passport_number
   GIT_REPOSITORY https://github.com/publicprojects-io/malta-passport-number.git
-  GIT_TAG implementations/cpp/v0.1.0
+  GIT_TAG implementations/cpp/v0.1.1
   SOURCE_SUBDIR implementations/cpp)
 FetchContent_MakeAvailable(malta_passport_number)
 target_link_libraries(your_target PRIVATE publicprojects::malta_passport_number)

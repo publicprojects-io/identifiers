@@ -1,6 +1,6 @@
 .{
     .name = .sakartvelo_piradi_nomeri,
-    .version = "0.1.0",
+    .version = "0.1.1",
     .fingerprint = 0xd83db52cd3a4038b, // Changing this has security and trust implications.
     .minimum_zig_version = "0.17.1",
     .dependencies = .{},

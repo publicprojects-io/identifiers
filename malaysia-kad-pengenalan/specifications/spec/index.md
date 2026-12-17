@@ -1,7 +1,7 @@
 ---
 title: "Specification: MyKad Number (NRIC) (Malaysia)"
 identifier: malaysia-kad-pengenalan
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | MyKad Number (NRIC) — Nombor Kad Pengenalan (MyKad) |
 | Country | Malaysia, ISO 3166 code `MY` |
 | Slug | `malaysia-kad-pengenalan` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`malaysia-kad-pengenalan`](https://github.com/publicprojects-io/malaysia-kad-pengenalan/tree/main/implementations/rust) (Rust) |
 

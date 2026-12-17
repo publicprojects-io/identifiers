@@ -37,7 +37,7 @@ project, or let CMake fetch it and link the target `publicprojects::united_state
 include(FetchContent)
 FetchContent_Declare(united_states_social_security_number
   GIT_REPOSITORY https://github.com/publicprojects-io/united-states-social-security-number.git
-  GIT_TAG implementations/cpp/v0.1.0
+  GIT_TAG implementations/cpp/v0.1.1
   SOURCE_SUBDIR implementations/cpp)
 FetchContent_MakeAvailable(united_states_social_security_number)
 target_link_libraries(your_target PRIVATE publicprojects::united_states_social_security_number)

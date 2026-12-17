@@ -37,7 +37,7 @@ project, or let CMake fetch it and link the target `publicprojects::luxembourg_m
 include(FetchContent)
 FetchContent_Declare(luxembourg_matricule
   GIT_REPOSITORY https://github.com/publicprojects-io/luxembourg-matricule.git
-  GIT_TAG implementations/cpp/v0.1.0
+  GIT_TAG implementations/cpp/v0.1.1
   SOURCE_SUBDIR implementations/cpp)
 FetchContent_MakeAvailable(luxembourg_matricule)
 target_link_libraries(your_target PRIVATE publicprojects::luxembourg_matricule)

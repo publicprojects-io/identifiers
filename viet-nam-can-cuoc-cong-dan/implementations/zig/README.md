@@ -33,7 +33,7 @@ whether it was issued, and to whom.
 Add the package to your `build.zig.zon` under the name `viet_nam_can_cuoc_cong_dan`:
 
 ```sh
-zig fetch --save=viet_nam_can_cuoc_cong_dan https://github.com/publicprojects-io/viet-nam-can-cuoc-cong-dan/releases/download/implementations/zig/v0.1.0/viet-nam-can-cuoc-cong-dan-with-zig-0.1.0.tar.gz
+zig fetch --save=viet_nam_can_cuoc_cong_dan https://github.com/publicprojects-io/viet-nam-can-cuoc-cong-dan/releases/download/implementations/zig/v0.1.1/viet-nam-can-cuoc-cong-dan-with-zig-0.1.1.tar.gz
 ```
 
 Then import its module in `build.zig`:

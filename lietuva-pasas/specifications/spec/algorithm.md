@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: Lithuanian Passport Number (Lithuania)"
 identifier: lietuva-pasas
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -123,5 +123,5 @@ function check_digits(s, lengths):
 
 ## Source
 
-The reference implementation is section `lietuva-pasas` of `generator/defs/lietuva-pasas/defs/rust.rs` in the Rust
+The reference implementation is section `lietuva-pasas` of `lietuva-pasas/defs/rust.rs` in the Rust
 generator, emitted as the crate [`lietuva-pasas`](https://github.com/publicprojects-io/lietuva-pasas/tree/main/implementations/rust).

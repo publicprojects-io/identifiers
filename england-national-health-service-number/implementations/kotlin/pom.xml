@@ -6,7 +6,7 @@
 
   <groupId>io.publicprojects</groupId>
   <artifactId>england-national-health-service-number-with-kotlin</artifactId>
-  <version>0.1.0</version>
+  <version>0.1.1</version>
   <packaging>jar</packaging>
 
   <name>england-national-health-service-number-with-kotlin</name>

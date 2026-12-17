@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: Birth Number / National Identification Number (Czech Republic)"
 identifier: cesko-rodne-cislo
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -199,5 +199,5 @@ function is_calendar_date(year, month, day):
 
 ## Source
 
-The reference implementation is section `cesko-rodne-cislo` of `generator/defs/cesko-rodne-cislo/defs/rust.rs` in the Rust
+The reference implementation is section `cesko-rodne-cislo` of `cesko-rodne-cislo/defs/rust.rs` in the Rust
 generator, emitted as the crate [`cesko-rodne-cislo`](https://github.com/publicprojects-io/cesko-rodne-cislo/tree/main/implementations/rust).

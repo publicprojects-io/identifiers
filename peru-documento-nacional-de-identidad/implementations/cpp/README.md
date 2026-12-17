@@ -37,7 +37,7 @@ project, or let CMake fetch it and link the target `publicprojects::peru_documen
 include(FetchContent)
 FetchContent_Declare(peru_documento_nacional_de_identidad
   GIT_REPOSITORY https://github.com/publicprojects-io/peru-documento-nacional-de-identidad.git
-  GIT_TAG implementations/cpp/v0.1.0
+  GIT_TAG implementations/cpp/v0.1.1
   SOURCE_SUBDIR implementations/cpp)
 FetchContent_MakeAvailable(peru_documento_nacional_de_identidad)
 target_link_libraries(your_target PRIVATE publicprojects::peru_documento_nacional_de_identidad)

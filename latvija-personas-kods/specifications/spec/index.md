@@ -1,7 +1,7 @@
 ---
 title: "Specification: Personal Code (Latvia)"
 identifier: latvija-personas-kods
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | Personal Code — Personas kods |
 | Country | Latvia (Latvija), ISO 3166 code `LV` |
 | Slug | `latvija-personas-kods` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`latvija-personas-kods`](https://github.com/publicprojects-io/latvija-personas-kods/tree/main/implementations/rust) (Rust) |
 

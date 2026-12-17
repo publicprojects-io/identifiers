@@ -1,7 +1,7 @@
 ---
 title: "slovensko-rodne-cislo-with-specifications"
 identifier: slovensko-rodne-cislo
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: Unique Population Registry Code (CURP) (Mexico)"
 identifier: mexico-clave-unica-de-registro-de-poblacion
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -249,5 +249,5 @@ function is_month_day(month, day):
 
 ## Source
 
-The reference implementation is section `mexico-clave-unica-de-registro-de-poblacion` of `generator/defs/mexico-clave-unica-de-registro-de-poblacion/defs/rust.rs` in the Rust
+The reference implementation is section `mexico-clave-unica-de-registro-de-poblacion` of `mexico-clave-unica-de-registro-de-poblacion/defs/rust.rs` in the Rust
 generator, emitted as the crate [`mexico-clave-unica-de-registro-de-poblacion`](https://github.com/publicprojects-io/mexico-clave-unica-de-registro-de-poblacion/tree/main/implementations/rust).

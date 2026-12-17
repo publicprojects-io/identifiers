@@ -1,7 +1,7 @@
 ---
 title: "Test vectors: Civil ID Number (Kuwait)"
 identifier: al-kuwayt-al-raqm-al-madani
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

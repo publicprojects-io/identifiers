@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.16)
 
 project(espana_codigo_de_identificacion_fiscal
-  VERSION 0.1.0
+  VERSION 0.1.1
   DESCRIPTION "Validate the Tax Identification Number of Spain"
   HOMEPAGE_URL "https://github.com/publicprojects-io/espana-codigo-de-identificacion-fiscal/tree/main/implementations/cpp"
   LANGUAGES CXX)

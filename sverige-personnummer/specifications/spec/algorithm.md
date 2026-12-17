@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: Personal Identity Number (Sweden)"
 identifier: sverige-personnummer
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -230,5 +230,5 @@ function is_calendar_date(year, month, day):
 
 ## Source
 
-The reference implementation is section `sverige-personnummer` of `generator/defs/sverige-personnummer/defs/rust.rs` in the Rust
+The reference implementation is section `sverige-personnummer` of `sverige-personnummer/defs/rust.rs` in the Rust
 generator, emitted as the crate [`sverige-personnummer`](https://github.com/publicprojects-io/sverige-personnummer/tree/main/implementations/rust).

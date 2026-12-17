@@ -1,7 +1,7 @@
 ---
 title: "Specification: Social Security Number (SSN) (United States)"
 identifier: united-states-social-security-number
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | Social Security Number (SSN) |
 | Country | United States, ISO 3166 code `US` |
 | Slug | `united-states-social-security-number` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`united-states-social-security-number`](https://github.com/publicprojects-io/united-states-social-security-number/tree/main/implementations/rust) (Rust) |
 

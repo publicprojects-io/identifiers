@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.16)
 
 project(malaysia_kad_pengenalan
-  VERSION 0.1.0
+  VERSION 0.1.1
   DESCRIPTION "Validate the MyKad Number (NRIC) of Malaysia"
   HOMEPAGE_URL "https://github.com/publicprojects-io/malaysia-kad-pengenalan/tree/main/implementations/cpp"
   LANGUAGES CXX)

@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: Taxpayer Registration Card Number (RNOKPP) (Ukraine)"
 identifier: ukrayina-reyestratsiyniy-nomer-oblikovoyi-kartky-platnyka-podatkiv
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -149,5 +149,5 @@ function digits_of(s):
 
 ## Source
 
-The reference implementation is section `ukrayina-reyestratsiyniy-nomer-oblikovoyi-kartky-platnyka-podatkiv` of `generator/defs/ukrayina-rnokpp/defs/rust.rs` in the Rust
+The reference implementation is section `ukrayina-reyestratsiyniy-nomer-oblikovoyi-kartky-platnyka-podatkiv` of `ukrayina-rnokpp/defs/rust.rs` in the Rust
 generator, emitted as the crate [`ukrayina-rnokpp`](https://github.com/publicprojects-io/ukrayina-rnokpp/tree/main/implementations/rust).

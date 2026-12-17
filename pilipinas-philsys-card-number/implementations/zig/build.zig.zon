@@ -1,6 +1,6 @@
 .{
     .name = .pilipinas_philsys_card_number,
-    .version = "0.1.0",
+    .version = "0.1.1",
     .fingerprint = 0x32c1c4a7d9e9ccd3, // Changing this has security and trust implications.
     .minimum_zig_version = "0.17.1",
     .dependencies = .{},

@@ -37,7 +37,7 @@ project, or let CMake fetch it and link the target `publicprojects::espana_tarje
 include(FetchContent)
 FetchContent_Declare(espana_tarjeta_sanitaria_individual
   GIT_REPOSITORY https://github.com/publicprojects-io/espana-tarjeta-sanitaria-individual.git
-  GIT_TAG implementations/cpp/v0.1.0
+  GIT_TAG implementations/cpp/v0.1.1
   SOURCE_SUBDIR implementations/cpp)
 FetchContent_MakeAvailable(espana_tarjeta_sanitaria_individual)
 target_link_libraries(your_target PRIVATE publicprojects::espana_tarjeta_sanitaria_individual)

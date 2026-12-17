@@ -37,7 +37,7 @@ project, or let CMake fetch it and link the target `publicprojects::romania_cod_
 include(FetchContent)
 FetchContent_Declare(romania_cod_numeric_personal
   GIT_REPOSITORY https://github.com/publicprojects-io/romania-cod-numeric-personal.git
-  GIT_TAG implementations/cpp/v0.1.0
+  GIT_TAG implementations/cpp/v0.1.1
   SOURCE_SUBDIR implementations/cpp)
 FetchContent_MakeAvailable(romania_cod_numeric_personal)
 target_link_libraries(your_target PRIVATE publicprojects::romania_cod_numeric_personal)

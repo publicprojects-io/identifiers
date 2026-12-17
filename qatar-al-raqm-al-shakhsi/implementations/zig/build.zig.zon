@@ -1,6 +1,6 @@
 .{
     .name = .qatar_al_raqm_al_shakhsi,
-    .version = "0.1.0",
+    .version = "0.1.1",
     .fingerprint = 0x68ec324f637584e8, // Changing this has security and trust implications.
     .minimum_zig_version = "0.17.1",
     .dependencies = .{},

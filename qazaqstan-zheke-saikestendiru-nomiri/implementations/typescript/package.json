@@ -1,6 +1,6 @@
 {
   "name": "@publicprojects/qazaqstan-zheke-saikestendiru-nomiri-with-typescript",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Validate the Individual Identification Number (IIN) of Kazakhstan: format, embedded date and check digit where published.",
   "keywords": [
     "national-identifier",

@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: Ayushman Bharat Health Account (ABHA) Number (India)"
 identifier: bharat-ayushman-bharat-health-account-number
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -124,5 +124,5 @@ function check_digits(s, lengths):
 
 ## Source
 
-The reference implementation is section `bharat-ayushman-bharat-health-account-number` of `generator/defs/bharat-ayushman-bharat-health-account-number/defs/rust.rs` in the Rust
+The reference implementation is section `bharat-ayushman-bharat-health-account-number` of `bharat-ayushman-bharat-health-account-number/defs/rust.rs` in the Rust
 generator, emitted as the crate [`bharat-ayushman-bharat-health-account-number`](https://github.com/publicprojects-io/bharat-ayushman-bharat-health-account-number/tree/main/implementations/rust).

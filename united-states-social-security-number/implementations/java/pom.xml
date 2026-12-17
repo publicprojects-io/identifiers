@@ -6,7 +6,7 @@
 
   <groupId>io.publicprojects</groupId>
   <artifactId>united-states-social-security-number-with-java</artifactId>
-  <version>0.1.0</version>
+  <version>0.1.1</version>
   <packaging>jar</packaging>
 
   <name>united-states-social-security-number-with-java</name>

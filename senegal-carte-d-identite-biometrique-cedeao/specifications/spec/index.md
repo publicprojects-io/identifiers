@@ -1,7 +1,7 @@
 ---
 title: "Specification: ECOWAS Biometric Identity Card Number (Senegal)"
 identifier: senegal-carte-d-identite-biometrique-cedeao
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | ECOWAS Biometric Identity Card Number — Numéro de la carte d'identité biométrique CEDEAO |
 | Country | Senegal (Sénégal), ISO 3166 code `SN` |
 | Slug | `senegal-carte-d-identite-biometrique-cedeao` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`senegal-carte-d-identite-biometrique-cedeao`](https://github.com/publicprojects-io/senegal-carte-d-identite-biometrique-cedeao/tree/main/implementations/rust) (Rust) |
 

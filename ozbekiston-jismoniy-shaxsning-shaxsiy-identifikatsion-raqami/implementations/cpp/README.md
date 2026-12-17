@@ -37,7 +37,7 @@ project, or let CMake fetch it and link the target `publicprojects::ozbekiston_j
 include(FetchContent)
 FetchContent_Declare(ozbekiston_jismoniy_shaxsning_shaxsiy_identifikatsion_raqami
   GIT_REPOSITORY https://github.com/publicprojects-io/ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami.git
-  GIT_TAG implementations/cpp/v0.1.0
+  GIT_TAG implementations/cpp/v0.1.1
   SOURCE_SUBDIR implementations/cpp)
 FetchContent_MakeAvailable(ozbekiston_jismoniy_shaxsning_shaxsiy_identifikatsion_raqami)
 target_link_libraries(your_target PRIVATE publicprojects::ozbekiston_jismoniy_shaxsning_shaxsiy_identifikatsion_raqami)

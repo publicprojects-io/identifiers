@@ -1,7 +1,7 @@
 ---
 title: "latvija-personas-kods-with-specifications"
 identifier: latvija-personas-kods
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

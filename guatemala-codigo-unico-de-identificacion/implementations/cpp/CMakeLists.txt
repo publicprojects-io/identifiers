@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.16)
 
 project(guatemala_codigo_unico_de_identificacion
-  VERSION 0.1.0
+  VERSION 0.1.1
   DESCRIPTION "Validate the Unique Identification Code (CUI) of Guatemala"
   HOMEPAGE_URL "https://github.com/publicprojects-io/guatemala-codigo-unico-de-identificacion/tree/main/implementations/cpp"
   LANGUAGES CXX)

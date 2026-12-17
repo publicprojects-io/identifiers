@@ -1,7 +1,7 @@
 ---
 title: "ellada-dematerialised-securities-system-with-specifications"
 identifier: ellada-dematerialised-securities-system
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

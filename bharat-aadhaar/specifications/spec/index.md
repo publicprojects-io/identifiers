@@ -1,7 +1,7 @@
 ---
 title: "Specification: Aadhaar (India)"
 identifier: bharat-aadhaar
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | Aadhaar — आधार (Aadhaar) |
 | Country | India (भारत (Bhārat)), ISO 3166 code `IN` |
 | Slug | `bharat-aadhaar` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`bharat-aadhaar`](https://github.com/publicprojects-io/bharat-aadhaar/tree/main/implementations/rust) (Rust) |
 

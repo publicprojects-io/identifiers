@@ -1,6 +1,6 @@
 .{
     .name = .romania_pasaport,
-    .version = "0.1.0",
+    .version = "0.1.1",
     .fingerprint = 0xf91d2439030dc7fb, // Changing this has security and trust implications.
     .minimum_zig_version = "0.17.1",
     .dependencies = .{},

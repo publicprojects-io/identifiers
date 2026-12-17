@@ -37,7 +37,7 @@ project, or let CMake fetch it and link the target `publicprojects::sakartvelo_p
 include(FetchContent)
 FetchContent_Declare(sakartvelo_piradi_nomeri
   GIT_REPOSITORY https://github.com/publicprojects-io/sakartvelo-piradi-nomeri.git
-  GIT_TAG implementations/cpp/v0.1.0
+  GIT_TAG implementations/cpp/v0.1.1
   SOURCE_SUBDIR implementations/cpp)
 FetchContent_MakeAvailable(sakartvelo_piradi_nomeri)
 target_link_libraries(your_target PRIVATE publicprojects::sakartvelo_piradi_nomeri)

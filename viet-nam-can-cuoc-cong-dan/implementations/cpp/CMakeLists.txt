@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.16)
 
 project(viet_nam_can_cuoc_cong_dan
-  VERSION 0.1.0
+  VERSION 0.1.1
   DESCRIPTION "Validate the Citizen Identification Number (CCCD) of Viet Nam"
   HOMEPAGE_URL "https://github.com/publicprojects-io/viet-nam-can-cuoc-cong-dan/tree/main/implementations/cpp"
   LANGUAGES CXX)

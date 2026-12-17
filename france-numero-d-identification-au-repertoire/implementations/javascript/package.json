@@ -1,6 +1,6 @@
 {
   "name": "@publicprojects/france-numero-d-identification-au-repertoire-with-javascript",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Validate the French Social Security Number (NIR) of France: format, embedded date and check digit where published. Vanilla JavaScript, no dependencies.",
   "keywords": [
     "national-identifier",

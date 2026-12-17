@@ -1,7 +1,7 @@
 ---
 title: "Glossary: Personal Code (Latvia)"
 identifier: latvija-personas-kods
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

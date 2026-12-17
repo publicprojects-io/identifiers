@@ -33,7 +33,7 @@ whether it was issued, and to whom.
 Add the package to your `build.zig.zon` under the name `kyrgyzstan_zheke_identifikatsiyalyk_nomer`:
 
 ```sh
-zig fetch --save=kyrgyzstan_zheke_identifikatsiyalyk_nomer https://github.com/publicprojects-io/kyrgyzstan-zheke-identifikatsiyalyk-nomer/releases/download/implementations/zig/v0.1.0/kyrgyzstan-zheke-identifikatsiyalyk-nomer-with-zig-0.1.0.tar.gz
+zig fetch --save=kyrgyzstan_zheke_identifikatsiyalyk_nomer https://github.com/publicprojects-io/kyrgyzstan-zheke-identifikatsiyalyk-nomer/releases/download/implementations/zig/v0.1.1/kyrgyzstan-zheke-identifikatsiyalyk-nomer-with-zig-0.1.1.tar.gz
 ```
 
 Then import its module in `build.zig`:

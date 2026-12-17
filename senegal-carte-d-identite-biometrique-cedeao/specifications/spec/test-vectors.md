@@ -1,7 +1,7 @@
 ---
 title: "Test vectors: ECOWAS Biometric Identity Card Number (Senegal)"
 identifier: senegal-carte-d-identite-biometrique-cedeao
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

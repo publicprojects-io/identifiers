@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: National Registration Identity Card Number (NRIC) / Foreign Identification Number (FIN) (Singapore)"
 identifier: singapore-national-registration-identity-card
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -170,5 +170,5 @@ function weighted_sum(digits, weights):
 
 ## Source
 
-The reference implementation is section `singapore-national-registration-identity-card` of `generator/defs/singapore-national-registration-identity-card/defs/rust.rs` in the Rust
+The reference implementation is section `singapore-national-registration-identity-card` of `singapore-national-registration-identity-card/defs/rust.rs` in the Rust
 generator, emitted as the crate [`singapore-national-registration-identity-card`](https://github.com/publicprojects-io/singapore-national-registration-identity-card/tree/main/implementations/rust).

@@ -1,6 +1,6 @@
 {
   "name": "@publicprojects/kyrgyzstan-zheke-identifikatsiyalyk-nomer-with-typescript",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Validate the Personal Identification Number (PIN) of Kyrgyzstan: format, embedded date and check digit where published.",
   "keywords": [
     "national-identifier",

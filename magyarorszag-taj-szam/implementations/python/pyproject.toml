@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "publicprojects-magyarorszag-taj-szam"
-version = "0.1.0"
+version = "0.1.1"
 description = "Validate the Social Security Identification Sign (TAJ) of Hungary: format, embedded date and check digit where published."
 readme = "README.md"
 requires-python = ">=3.10"

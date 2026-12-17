@@ -28,7 +28,7 @@ HERE = Path(__file__).resolve().parent
 TOOL_ROOT = HERE.parent
 ROOT = Path(os.environ.get("IDENTIFIERS_ROOT") or TOOL_ROOT).resolve()
 LICENSE_SRC = TOOL_ROOT / "LICENSES"
-VERSION = "0.1.0"
+VERSION = "0.1.1"
 # Each crate is published from its own repository, named after the crate.
 # Each identifier is published from its own repository, named after its crate; every language
 # package is a directory of it (implementations/<language>/).

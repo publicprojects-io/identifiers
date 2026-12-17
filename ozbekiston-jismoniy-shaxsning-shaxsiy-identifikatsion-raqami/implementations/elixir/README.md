@@ -35,7 +35,7 @@ Add the package to the dependencies in `mix.exs`:
 ```elixir
 def deps do
   [
-    {:ozbekiston_jismoniy_shaxsning_shaxsiy_identifikatsion_raqami, "~> 0.1.0"}
+    {:ozbekiston_jismoniy_shaxsning_shaxsiy_identifikatsion_raqami, "~> 0.1.1"}
   ]
 end
 ```

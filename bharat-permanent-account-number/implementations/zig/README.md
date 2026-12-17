@@ -33,7 +33,7 @@ whether it was issued, and to whom.
 Add the package to your `build.zig.zon` under the name `bharat_permanent_account_number`:
 
 ```sh
-zig fetch --save=bharat_permanent_account_number https://github.com/publicprojects-io/bharat-permanent-account-number/releases/download/implementations/zig/v0.1.0/bharat-permanent-account-number-with-zig-0.1.0.tar.gz
+zig fetch --save=bharat_permanent_account_number https://github.com/publicprojects-io/bharat-permanent-account-number/releases/download/implementations/zig/v0.1.1/bharat-permanent-account-number-with-zig-0.1.1.tar.gz
 ```
 
 Then import its module in `build.zig`:

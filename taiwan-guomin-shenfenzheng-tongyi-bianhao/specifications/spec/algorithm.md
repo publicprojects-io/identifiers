@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: National Identification Card Number (Taiwan)"
 identifier: taiwan-guomin-shenfenzheng-tongyi-bianhao
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -174,5 +174,5 @@ function weighted_sum(digits, weights):
 
 ## Source
 
-The reference implementation is section `taiwan-guomin-shenfenzheng-tongyi-bianhao` of `generator/defs/taiwan-guomin-shenfenzheng-tongyi-bianhao/defs/rust.rs` in the Rust
+The reference implementation is section `taiwan-guomin-shenfenzheng-tongyi-bianhao` of `taiwan-guomin-shenfenzheng-tongyi-bianhao/defs/rust.rs` in the Rust
 generator, emitted as the crate [`taiwan-guomin-shenfenzheng-tongyi-bianhao`](https://github.com/publicprojects-io/taiwan-guomin-shenfenzheng-tongyi-bianhao/tree/main/implementations/rust).

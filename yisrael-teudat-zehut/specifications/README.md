@@ -1,7 +1,7 @@
 ---
 title: "yisrael-teudat-zehut-with-specifications"
 identifier: yisrael-teudat-zehut
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

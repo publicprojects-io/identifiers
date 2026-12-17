@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: Personal Code (Lithuania)"
 identifier: lietuva-asmens-kodas
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -219,5 +219,5 @@ function is_calendar_date(year, month, day):
 
 ## Source
 
-The reference implementation is section `lietuva-asmens-kodas` of `generator/defs/lietuva-asmens-kodas/defs/rust.rs` in the Rust
+The reference implementation is section `lietuva-asmens-kodas` of `lietuva-asmens-kodas/defs/rust.rs` in the Rust
 generator, emitted as the crate [`lietuva-asmens-kodas`](https://github.com/publicprojects-io/lietuva-asmens-kodas/tree/main/implementations/rust).

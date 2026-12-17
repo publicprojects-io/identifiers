@@ -1,6 +1,6 @@
 {
   "name": "@publicprojects/norge-fodselsnummer-with-typescript",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Validate the Birth Number / 11-digit Personal ID of Norway: format, embedded date and check digit where published.",
   "keywords": [
     "national-identifier",

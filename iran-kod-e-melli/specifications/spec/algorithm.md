@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: National Code (Iran)"
 identifier: iran-kod-e-melli
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -166,5 +166,5 @@ function weighted_sum(digits, weights):
 
 ## Source
 
-The reference implementation is section `iran-kod-e-melli` of `generator/defs/iran-kod-e-melli/defs/rust.rs` in the Rust
+The reference implementation is section `iran-kod-e-melli` of `iran-kod-e-melli/defs/rust.rs` in the Rust
 generator, emitted as the crate [`iran-kod-e-melli`](https://github.com/publicprojects-io/iran-kod-e-melli/tree/main/implementations/rust).

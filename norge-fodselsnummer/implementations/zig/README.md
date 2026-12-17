@@ -33,7 +33,7 @@ whether it was issued, and to whom.
 Add the package to your `build.zig.zon` under the name `norge_fodselsnummer`:
 
 ```sh
-zig fetch --save=norge_fodselsnummer https://github.com/publicprojects-io/norge-fodselsnummer/releases/download/implementations/zig/v0.1.0/norge-fodselsnummer-with-zig-0.1.0.tar.gz
+zig fetch --save=norge_fodselsnummer https://github.com/publicprojects-io/norge-fodselsnummer/releases/download/implementations/zig/v0.1.1/norge-fodselsnummer-with-zig-0.1.1.tar.gz
 ```
 
 Then import its module in `build.zig`:

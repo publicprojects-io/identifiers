@@ -6,7 +6,7 @@
 
   <groupId>io.publicprojects</groupId>
   <artifactId>espana-tarjeta-sanitaria-individual-with-kotlin</artifactId>
-  <version>0.1.0</version>
+  <version>0.1.1</version>
   <packaging>jar</packaging>
 
   <name>espana-tarjeta-sanitaria-individual-with-kotlin</name>

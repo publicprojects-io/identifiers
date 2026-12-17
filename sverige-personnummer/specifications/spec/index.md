@@ -1,7 +1,7 @@
 ---
 title: "Specification: Personal Identity Number (Sweden)"
 identifier: sverige-personnummer
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | Personal Identity Number — Personnummer |
 | Country | Sweden (Sverige), ISO 3166 code `SE` |
 | Slug | `sverige-personnummer` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`sverige-personnummer`](https://github.com/publicprojects-io/sverige-personnummer/tree/main/implementations/rust) (Rust) |
 
