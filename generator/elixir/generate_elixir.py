@@ -31,7 +31,7 @@ NAMESPACE = "PublicProjects"
 
 def load_sections(directory):
     out = {}
-    for path in sorted(Path(directory).glob("*.ex")):
+    for path in rs.def_files("elixir.ex"):
         for section in re.split(r"^# ==== ", path.read_text(encoding="utf-8"), flags=re.M)[1:]:
             name, body = section.split("\n", 1)
             code, _, tests = body.partition("# TESTS\n")
@@ -510,7 +510,8 @@ def mix_exs(c):
   use Mix.Project
 
   @version "{rs.VERSION}"
-  @source_url "https://github.com/publicprojects-io/{c.pkg}"
+  @source_url "{lc.repo_url(c)}"
+  @package_url "{lc.pkg_url(c, "elixir")}"
 
   def project do
     [
@@ -522,7 +523,7 @@ def mix_exs(c):
       name: "{c.pkg}",
       description: {s(desc)},
       source_url: @source_url,
-      homepage_url: @source_url,
+      homepage_url: @package_url,
       package: package(),
       docs: docs()
     ]
@@ -536,7 +537,7 @@ def mix_exs(c):
     [
       licenses: [{licenses}],
       maintainers: [{s(lc.AUTHOR)}],
-      links: %{{"GitHub" => @source_url}},
+      links: %{{"GitHub" => @package_url}},
       files: ~w(lib spec mix.exs .formatter.exs README.md LICENSE.md LICENSES)
     ]
   end
@@ -545,8 +546,8 @@ def mix_exs(c):
     [
       main: "readme",
       extras: ["README.md", "spec/index.md", "LICENSE.md"],
-      source_ref: "v#{{@version}}",
-      source_url: @source_url
+      source_url: @source_url,
+      source_url_pattern: "#{{@source_url}}/blob/implementations/elixir/v#{{@version}}/implementations/elixir/%{{path}}#L%{{line}}"
     ]
   end
 end
@@ -581,7 +582,7 @@ def main():
         lc.write(out / "mix.exs", mix_exs(c))
         lc.write(out / ".formatter.exs", FORMATTER)
         lc.write(out / ".gitignore", GITIGNORE)
-        lc.write(out / ".github" / "workflows" / "ci.yml", lc.ci_workflow("elixir"))
+        lc.write_ci(out, "elixir")
         lc.write(out / "lib" / f"{c.lib}.ex", source(c, defs[name], helpers, order))
         lc.write(out / "test" / "test_helper.exs", "ExUnit.start()\n")
         lc.write(out / "test" / f"{c.lib}_test.exs", tests(c, defs[name]))

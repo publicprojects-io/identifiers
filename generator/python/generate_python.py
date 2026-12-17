@@ -36,7 +36,7 @@ HATCHLING = "hatchling>=1.27"
 
 def load_sections(directory):
     out = {}
-    for path in sorted(Path(directory).glob("*.py")):
+    for path in rs.def_files("python.py"):
         for section in re.split(r"^# ==== ", path.read_text(encoding="utf-8"), flags=re.M)[1:]:
             name, body = section.split("\n", 1)
             code, _, tests = body.partition("# TESTS\n")
@@ -670,7 +670,7 @@ from __future__ import annotations
 
 def pyproject(c):
     i = c.info
-    repo = lc.REPOSITORY.format(name=c.pkg)
+    repo = lc.repo_url(c)
     desc = f"Validate the {i['name_en']} of {i['country_en']}: format, embedded date and check digit where published."
     return f'''[build-system]
 requires = ["{HATCHLING}"]
@@ -698,7 +698,8 @@ dependencies = []
 
 [project.urls]
 Repository = "{repo}"
-Specification = "{repo}/blob/main/spec/index.md"
+Homepage = "{lc.pkg_url(c, "python")}"
+Specification = "{lc.blob_url(c, "python", "spec/index.md")}"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/{module(c)}"]
@@ -765,7 +766,7 @@ def main():
         lc.write(out / "README.md", lc.readme(c, L))
         lc.write(out / "spec" / "index.md", lc.spec(c, L))
         lc.write(out / ".gitignore", GITIGNORE)
-        lc.write(out / ".github" / "workflows" / "ci.yml", lc.ci_workflow("python"))
+        lc.write_ci(out, "python")
         lc.copy_license(out)
         if ruff:
             subprocess.run([ruff, "format", "--no-cache", "--quiet", str(out)], check=True)

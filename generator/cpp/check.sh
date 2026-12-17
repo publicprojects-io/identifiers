@@ -16,10 +16,10 @@ if [ "${1:-}" = "--one" ]; then
         && cmake --build build/cmake \
         && ctest --test-dir build/cmake --output-on-failure) >"$log" 2>&1; then
         status=0
-        printf 'OK %s\n' "$(basename "$pkg")"
+        printf 'OK %s\n' "$pkg"
     else
         status=1
-        printf 'FAIL %s\n%s\n' "$(basename "$pkg")" "$(grep -E -i 'error|fail|want|threw' "$log" | head -25)"
+        printf 'FAIL %s\n%s\n' "$pkg" "$(grep -E -i 'error|fail|want|threw' "$log" | head -25)"
     fi
     rm -f "$log"; rm -rf "$pkg/build"
     exit $status

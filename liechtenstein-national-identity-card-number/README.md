@@ -29,9 +29,9 @@ issued or belongs to a particular person.
 
 ## Specification
 
-- [Language-neutral specification](../specifications/liechtenstein-national-identity-card-number-with-specifications/spec/index.md)
-- [Algorithm (pseudocode)](../specifications/liechtenstein-national-identity-card-number-with-specifications/spec/algorithm.md)
-- [Test vectors (JSON)](../specifications/liechtenstein-national-identity-card-number-with-specifications/test-vectors.json)
+- [Language-neutral specification](specifications/spec/index.md)
+- [Algorithm (pseudocode)](specifications/spec/algorithm.md)
+- [Test vectors (JSON)](specifications/test-vectors.json)
 - [National identity card](https://en.wikipedia.org/wiki/National_identity_card)
 
 ## Implementations
@@ -41,21 +41,30 @@ crate on every input:
 
 | Language | Package | Documentation | Package spec |
 |---|---|---|---|
-| C | [`liechtenstein-national-identity-card-number-c`](liechtenstein-national-identity-card-number-c/) | [README](liechtenstein-national-identity-card-number-c/README.md) | [spec](liechtenstein-national-identity-card-number-c/spec/index.md) |
-| C++ | [`liechtenstein-national-identity-card-number-cpp`](liechtenstein-national-identity-card-number-cpp/) | [README](liechtenstein-national-identity-card-number-cpp/README.md) | [spec](liechtenstein-national-identity-card-number-cpp/spec/index.md) |
-| C# | [`liechtenstein-national-identity-card-number-csharp`](liechtenstein-national-identity-card-number-csharp/) | [README](liechtenstein-national-identity-card-number-csharp/README.md) | [spec](liechtenstein-national-identity-card-number-csharp/spec/index.md) |
-| Elixir | [`liechtenstein-national-identity-card-number-elixir`](liechtenstein-national-identity-card-number-elixir/) | [README](liechtenstein-national-identity-card-number-elixir/README.md) | [spec](liechtenstein-national-identity-card-number-elixir/spec/index.md) |
-| Go | [`liechtenstein-national-identity-card-number-go`](liechtenstein-national-identity-card-number-go/) | [README](liechtenstein-national-identity-card-number-go/README.md) | [spec](liechtenstein-national-identity-card-number-go/spec/index.md) |
-| Java | [`liechtenstein-national-identity-card-number-java`](liechtenstein-national-identity-card-number-java/) | [README](liechtenstein-national-identity-card-number-java/README.md) | [spec](liechtenstein-national-identity-card-number-java/spec/index.md) |
-| JavaScript | [`liechtenstein-national-identity-card-number-javascript`](liechtenstein-national-identity-card-number-javascript/) | [README](liechtenstein-national-identity-card-number-javascript/README.md) | [spec](liechtenstein-national-identity-card-number-javascript/spec/index.md) |
-| Kotlin | [`liechtenstein-national-identity-card-number-kotlin`](liechtenstein-national-identity-card-number-kotlin/) | [README](liechtenstein-national-identity-card-number-kotlin/README.md) | [spec](liechtenstein-national-identity-card-number-kotlin/spec/index.md) |
-| PHP | [`liechtenstein-national-identity-card-number-php`](liechtenstein-national-identity-card-number-php/) | [README](liechtenstein-national-identity-card-number-php/README.md) | [spec](liechtenstein-national-identity-card-number-php/spec/index.md) |
-| Python | [`liechtenstein-national-identity-card-number-python`](liechtenstein-national-identity-card-number-python/) | [README](liechtenstein-national-identity-card-number-python/README.md) | [spec](liechtenstein-national-identity-card-number-python/spec/index.md) |
-| Ruby | [`liechtenstein-national-identity-card-number-ruby`](liechtenstein-national-identity-card-number-ruby/) | [README](liechtenstein-national-identity-card-number-ruby/README.md) | [spec](liechtenstein-national-identity-card-number-ruby/spec/index.md) |
-| Rust | [`liechtenstein-national-identity-card-number-rust`](liechtenstein-national-identity-card-number-rust/) | [README](liechtenstein-national-identity-card-number-rust/README.md) | [spec](liechtenstein-national-identity-card-number-rust/spec/index.md) |
-| Swift | [`liechtenstein-national-identity-card-number-swift`](liechtenstein-national-identity-card-number-swift/) | [README](liechtenstein-national-identity-card-number-swift/README.md) | [spec](liechtenstein-national-identity-card-number-swift/spec/index.md) |
-| TypeScript | [`liechtenstein-national-identity-card-number-typescript`](liechtenstein-national-identity-card-number-typescript/) | [README](liechtenstein-national-identity-card-number-typescript/README.md) | [spec](liechtenstein-national-identity-card-number-typescript/spec/index.md) |
-| Zig | [`liechtenstein-national-identity-card-number-zig`](liechtenstein-national-identity-card-number-zig/) | [README](liechtenstein-national-identity-card-number-zig/README.md) | [spec](liechtenstein-national-identity-card-number-zig/spec/index.md) |
+| C | [`implementations/c/`](implementations/c/) | [README](implementations/c/README.md) | [spec](implementations/c/spec/index.md) |
+| C++ | [`implementations/cpp/`](implementations/cpp/) | [README](implementations/cpp/README.md) | [spec](implementations/cpp/spec/index.md) |
+| C# | [`implementations/csharp/`](implementations/csharp/) | [README](implementations/csharp/README.md) | [spec](implementations/csharp/spec/index.md) |
+| Elixir | [`implementations/elixir/`](implementations/elixir/) | [README](implementations/elixir/README.md) | [spec](implementations/elixir/spec/index.md) |
+| Go | [`implementations/go/`](implementations/go/) | [README](implementations/go/README.md) | [spec](implementations/go/spec/index.md) |
+| Java | [`implementations/java/`](implementations/java/) | [README](implementations/java/README.md) | [spec](implementations/java/spec/index.md) |
+| JavaScript | [`implementations/javascript/`](implementations/javascript/) | [README](implementations/javascript/README.md) | [spec](implementations/javascript/spec/index.md) |
+| Kotlin | [`implementations/kotlin/`](implementations/kotlin/) | [README](implementations/kotlin/README.md) | [spec](implementations/kotlin/spec/index.md) |
+| PHP | [`implementations/php/`](implementations/php/) | [README](implementations/php/README.md) | [spec](implementations/php/spec/index.md) |
+| Python | [`implementations/python/`](implementations/python/) | [README](implementations/python/README.md) | [spec](implementations/python/spec/index.md) |
+| Ruby | [`implementations/ruby/`](implementations/ruby/) | [README](implementations/ruby/README.md) | [spec](implementations/ruby/spec/index.md) |
+| Rust | [`implementations/rust/`](implementations/rust/) | [README](implementations/rust/README.md) | [spec](implementations/rust/spec/index.md) |
+| Swift | [`implementations/swift/`](implementations/swift/) | [README](implementations/swift/README.md) | [spec](implementations/swift/spec/index.md) |
+| TypeScript | [`implementations/typescript/`](implementations/typescript/) | [README](implementations/typescript/README.md) | [spec](implementations/typescript/spec/index.md) |
+| Zig | [`implementations/zig/`](implementations/zig/) | [README](implementations/zig/README.md) | [spec](implementations/zig/spec/index.md) |
+
+## Repository and ownership
+
+This is the repository [`publicprojects-io/liechtenstein-national-identity-card-number`](https://github.com/publicprojects-io/liechtenstein-national-identity-card-number),
+administered by the `publicprojects-io/liechtenstein-national-identity-card-number-maintainers` team. Its hand-written inputs are `identifier.toml` (names,
+description, references and worked vectors) and `defs/` (the validator in each language and the
+specification's algorithm fragment); everything else is generated from them by the shared
+generator in [`publicprojects-io/identifiers`](https://github.com/publicprojects-io/identifiers).
+Change the inputs, regenerate, and every package and the specification change together.
 
 ## Privacy and security
 
@@ -65,4 +74,4 @@ store, or transmit input, and their errors carry no part of the rejected value.
 
 ## License
 
-MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](../LICENSE.md).
+MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](LICENSE.md).

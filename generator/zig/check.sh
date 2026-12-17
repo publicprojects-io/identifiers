@@ -15,10 +15,10 @@ if [ "${1:-}" = "--one" ]; then
         && zig build test --summary none \
         && zig build test -Doptimize=ReleaseSafe --summary none) >"$log" 2>&1; then
         status=0
-        printf 'OK %s\n' "$(basename "$pkg")"
+        printf 'OK %s\n' "$pkg"
     else
         status=1
-        printf 'FAIL %s\n%s\n' "$(basename "$pkg")" "$(grep -E -i 'error|fail|expected|panic|found' "$log" | head -25)"
+        printf 'FAIL %s\n%s\n' "$pkg" "$(grep -E -i 'error|fail|expected|panic|found' "$log" | head -25)"
     fi
     rm -f "$log"; rm -rf "$pkg/zig-out" "$pkg/.zig-cache"
     exit $status

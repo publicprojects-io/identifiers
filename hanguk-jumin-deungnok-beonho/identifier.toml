@@ -1,0 +1,28 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "hanguk-jumin-deungnok-beonho"
+crate = "hanguk-jumin-deungnok-beonho"
+owner_team = "publicprojects-io/hanguk-jumin-deungnok-beonho-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+]
+
+[country]
+name = "한국 (Hanguk)"
+name_en = "South Korea"
+iso = "KR"
+
+[identifier]
+name = "주민등록번호 (Jumin Deungnok Beonho)"
+name_en = "Resident Registration Number (RRN)"
+reference_title = "Resident registration number"
+reference_url = "https://en.wikipedia.org/wiki/Resident_registration_number"
+description = "Thirteen digits, displayed as NNNNNN-NNNNNNN. The first six digits encode date of birth (YYMMDD); the seventh digit encodes sex and birth century; digits eight through eleven encode place of registration; the twelfth is a sequence number; the thirteenth is a Modulus-11 check digit over the preceding twelve. Every resident is enrolled in National Health Insurance (NHIS) against this number."
+where_found = "Printed on the Resident Registration Card (주민등록증) and required for enrolling in National Health Insurance, banking, and most administrative services."
+format = "Thirteen digits, displayed as NNNNNN-NNNNNNN. The first six digits encode date of birth (YYMMDD); the seventh digit encodes sex and birth century; digits eight through eleven encode place of registration; the twelfth is a sequence number; the thirteenth is a Modulus-11 check digit over the preceding twelve."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "no-check"
+detail = "Numbers issued since October 2020 carry no valid check digit, so the old check would flag genuine numbers."

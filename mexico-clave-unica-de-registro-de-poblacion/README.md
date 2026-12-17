@@ -29,9 +29,9 @@ issued or belongs to a particular person.
 
 ## Specification
 
-- [Language-neutral specification](../specifications/mexico-clave-unica-de-registro-de-poblacion-with-specifications/spec/index.md)
-- [Algorithm (pseudocode)](../specifications/mexico-clave-unica-de-registro-de-poblacion-with-specifications/spec/algorithm.md)
-- [Test vectors (JSON)](../specifications/mexico-clave-unica-de-registro-de-poblacion-with-specifications/test-vectors.json)
+- [Language-neutral specification](specifications/spec/index.md)
+- [Algorithm (pseudocode)](specifications/spec/algorithm.md)
+- [Test vectors (JSON)](specifications/test-vectors.json)
 - [Unique Population Registry Code](https://en.wikipedia.org/wiki/Unique_Population_Registry_Code)
 
 ## Implementations
@@ -41,21 +41,30 @@ crate on every input:
 
 | Language | Package | Documentation | Package spec |
 |---|---|---|---|
-| C | [`mexico-clave-unica-de-registro-de-poblacion-c`](mexico-clave-unica-de-registro-de-poblacion-c/) | [README](mexico-clave-unica-de-registro-de-poblacion-c/README.md) | [spec](mexico-clave-unica-de-registro-de-poblacion-c/spec/index.md) |
-| C++ | [`mexico-clave-unica-de-registro-de-poblacion-cpp`](mexico-clave-unica-de-registro-de-poblacion-cpp/) | [README](mexico-clave-unica-de-registro-de-poblacion-cpp/README.md) | [spec](mexico-clave-unica-de-registro-de-poblacion-cpp/spec/index.md) |
-| C# | [`mexico-clave-unica-de-registro-de-poblacion-csharp`](mexico-clave-unica-de-registro-de-poblacion-csharp/) | [README](mexico-clave-unica-de-registro-de-poblacion-csharp/README.md) | [spec](mexico-clave-unica-de-registro-de-poblacion-csharp/spec/index.md) |
-| Elixir | [`mexico-clave-unica-de-registro-de-poblacion-elixir`](mexico-clave-unica-de-registro-de-poblacion-elixir/) | [README](mexico-clave-unica-de-registro-de-poblacion-elixir/README.md) | [spec](mexico-clave-unica-de-registro-de-poblacion-elixir/spec/index.md) |
-| Go | [`mexico-clave-unica-de-registro-de-poblacion-go`](mexico-clave-unica-de-registro-de-poblacion-go/) | [README](mexico-clave-unica-de-registro-de-poblacion-go/README.md) | [spec](mexico-clave-unica-de-registro-de-poblacion-go/spec/index.md) |
-| Java | [`mexico-clave-unica-de-registro-de-poblacion-java`](mexico-clave-unica-de-registro-de-poblacion-java/) | [README](mexico-clave-unica-de-registro-de-poblacion-java/README.md) | [spec](mexico-clave-unica-de-registro-de-poblacion-java/spec/index.md) |
-| JavaScript | [`mexico-clave-unica-de-registro-de-poblacion-javascript`](mexico-clave-unica-de-registro-de-poblacion-javascript/) | [README](mexico-clave-unica-de-registro-de-poblacion-javascript/README.md) | [spec](mexico-clave-unica-de-registro-de-poblacion-javascript/spec/index.md) |
-| Kotlin | [`mexico-clave-unica-de-registro-de-poblacion-kotlin`](mexico-clave-unica-de-registro-de-poblacion-kotlin/) | [README](mexico-clave-unica-de-registro-de-poblacion-kotlin/README.md) | [spec](mexico-clave-unica-de-registro-de-poblacion-kotlin/spec/index.md) |
-| PHP | [`mexico-clave-unica-de-registro-de-poblacion-php`](mexico-clave-unica-de-registro-de-poblacion-php/) | [README](mexico-clave-unica-de-registro-de-poblacion-php/README.md) | [spec](mexico-clave-unica-de-registro-de-poblacion-php/spec/index.md) |
-| Python | [`mexico-clave-unica-de-registro-de-poblacion-python`](mexico-clave-unica-de-registro-de-poblacion-python/) | [README](mexico-clave-unica-de-registro-de-poblacion-python/README.md) | [spec](mexico-clave-unica-de-registro-de-poblacion-python/spec/index.md) |
-| Ruby | [`mexico-clave-unica-de-registro-de-poblacion-ruby`](mexico-clave-unica-de-registro-de-poblacion-ruby/) | [README](mexico-clave-unica-de-registro-de-poblacion-ruby/README.md) | [spec](mexico-clave-unica-de-registro-de-poblacion-ruby/spec/index.md) |
-| Rust | [`mexico-clave-unica-de-registro-de-poblacion-rust`](mexico-clave-unica-de-registro-de-poblacion-rust/) | [README](mexico-clave-unica-de-registro-de-poblacion-rust/README.md) | [spec](mexico-clave-unica-de-registro-de-poblacion-rust/spec/index.md) |
-| Swift | [`mexico-clave-unica-de-registro-de-poblacion-swift`](mexico-clave-unica-de-registro-de-poblacion-swift/) | [README](mexico-clave-unica-de-registro-de-poblacion-swift/README.md) | [spec](mexico-clave-unica-de-registro-de-poblacion-swift/spec/index.md) |
-| TypeScript | [`mexico-clave-unica-de-registro-de-poblacion-typescript`](mexico-clave-unica-de-registro-de-poblacion-typescript/) | [README](mexico-clave-unica-de-registro-de-poblacion-typescript/README.md) | [spec](mexico-clave-unica-de-registro-de-poblacion-typescript/spec/index.md) |
-| Zig | [`mexico-clave-unica-de-registro-de-poblacion-zig`](mexico-clave-unica-de-registro-de-poblacion-zig/) | [README](mexico-clave-unica-de-registro-de-poblacion-zig/README.md) | [spec](mexico-clave-unica-de-registro-de-poblacion-zig/spec/index.md) |
+| C | [`implementations/c/`](implementations/c/) | [README](implementations/c/README.md) | [spec](implementations/c/spec/index.md) |
+| C++ | [`implementations/cpp/`](implementations/cpp/) | [README](implementations/cpp/README.md) | [spec](implementations/cpp/spec/index.md) |
+| C# | [`implementations/csharp/`](implementations/csharp/) | [README](implementations/csharp/README.md) | [spec](implementations/csharp/spec/index.md) |
+| Elixir | [`implementations/elixir/`](implementations/elixir/) | [README](implementations/elixir/README.md) | [spec](implementations/elixir/spec/index.md) |
+| Go | [`implementations/go/`](implementations/go/) | [README](implementations/go/README.md) | [spec](implementations/go/spec/index.md) |
+| Java | [`implementations/java/`](implementations/java/) | [README](implementations/java/README.md) | [spec](implementations/java/spec/index.md) |
+| JavaScript | [`implementations/javascript/`](implementations/javascript/) | [README](implementations/javascript/README.md) | [spec](implementations/javascript/spec/index.md) |
+| Kotlin | [`implementations/kotlin/`](implementations/kotlin/) | [README](implementations/kotlin/README.md) | [spec](implementations/kotlin/spec/index.md) |
+| PHP | [`implementations/php/`](implementations/php/) | [README](implementations/php/README.md) | [spec](implementations/php/spec/index.md) |
+| Python | [`implementations/python/`](implementations/python/) | [README](implementations/python/README.md) | [spec](implementations/python/spec/index.md) |
+| Ruby | [`implementations/ruby/`](implementations/ruby/) | [README](implementations/ruby/README.md) | [spec](implementations/ruby/spec/index.md) |
+| Rust | [`implementations/rust/`](implementations/rust/) | [README](implementations/rust/README.md) | [spec](implementations/rust/spec/index.md) |
+| Swift | [`implementations/swift/`](implementations/swift/) | [README](implementations/swift/README.md) | [spec](implementations/swift/spec/index.md) |
+| TypeScript | [`implementations/typescript/`](implementations/typescript/) | [README](implementations/typescript/README.md) | [spec](implementations/typescript/spec/index.md) |
+| Zig | [`implementations/zig/`](implementations/zig/) | [README](implementations/zig/README.md) | [spec](implementations/zig/spec/index.md) |
+
+## Repository and ownership
+
+This is the repository [`publicprojects-io/mexico-clave-unica-de-registro-de-poblacion`](https://github.com/publicprojects-io/mexico-clave-unica-de-registro-de-poblacion),
+administered by the `publicprojects-io/mexico-clave-unica-de-registro-de-poblacion-maintainers` team. Its hand-written inputs are `identifier.toml` (names,
+description, references and worked vectors) and `defs/` (the validator in each language and the
+specification's algorithm fragment); everything else is generated from them by the shared
+generator in [`publicprojects-io/identifiers`](https://github.com/publicprojects-io/identifiers).
+Change the inputs, regenerate, and every package and the specification change together.
 
 ## Privacy and security
 
@@ -65,4 +74,4 @@ store, or transmit input, and their errors carry no part of the rejected value.
 
 ## License
 
-MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](../LICENSE.md).
+MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](LICENSE.md).

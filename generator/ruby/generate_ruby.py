@@ -27,7 +27,7 @@ RUBY_MIN = "3.0"
 
 def load_sections(directory):
     out = {}
-    for path in sorted(Path(directory).glob("*.rb")):
+    for path in rs.def_files("ruby.rb"):
         for section in re.split(r"^# ==== ", path.read_text(encoding="utf-8"), flags=re.M)[1:]:
             name, body = section.split("\n", 1)
             code, _, tests = body.partition("# TESTS\n")
@@ -681,7 +681,7 @@ end
 
 def gemspec(c):
     i = c.info
-    repo = lc.REPOSITORY.format(name=c.pkg)
+    repo = lc.pkg_url(c, "ruby")
     summary = f"Validate the {i['name_en']} of {i['country_en']}: format, embedded date and check digit where published."
     desc = f"The Ruby twin of the Rust crate {c.crate}: validate the {i['name_en']} of {i['country_en']} ({i['name']}) with the same rules, error kinds and worked examples. No dependencies."
     licenses = ", ".join(rbstr(x) for x in rs.LICENSE.split(" OR "))
@@ -701,7 +701,7 @@ Gem::Specification.new do |spec|
   spec.required_ruby_version = ">= {RUBY_MIN}"
   spec.metadata = {{
     "source_code_uri" => "{repo}",
-    "documentation_uri" => "{repo}/blob/main/spec/index.md",
+    "documentation_uri" => "{lc.blob_url(c, "ruby", "spec/index.md")}",
     "rubygems_mfa_required" => "true"
   }}
   spec.files = Dir.glob(["lib/**/*.rb", "README.md", "LICENSE.md", "LICENSES/**/*", "spec/index.md"], base: __dir__)
@@ -750,7 +750,7 @@ def main():
         lc.write(out / "README.md", lc.readme(c, L))
         lc.write(out / "spec" / "index.md", lc.spec(c, L))
         lc.write(out / ".gitignore", GITIGNORE)
-        lc.write(out / ".github" / "workflows" / "ci.yml", lc.ci_workflow("ruby"))
+        lc.write_ci(out, "ruby")
         lc.copy_license(out)
         count += 1
     print(f"generated {count} Ruby packages")

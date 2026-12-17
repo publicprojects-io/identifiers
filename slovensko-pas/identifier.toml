@@ -1,0 +1,28 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "slovensko-pas"
+crate = "slovensko-pas"
+owner_team = "publicprojects-io/slovensko-pas-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+]
+
+[country]
+name = "Slovensko"
+name_en = "Slovakia"
+iso = "SK"
+
+[identifier]
+name = "Cestovný pas"
+name_en = "National Passport Number"
+reference_title = "Slovak passport"
+reference_url = "https://en.wikipedia.org/wiki/Slovak_passport"
+description = "Nine characters in the format XXNNNNNNN — two block letters followed by seven digits — with a ten-year validity."
+where_found = "Slovak passport (Cestovný pas); citizens who hold two passports simultaneously will only find the document number on the first one."
+format = "9 characters in the format XXNNNNNNN: 2 block letters and 7 digits; valid for 10 years."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "open"
+detail = "no validator yet (tasks.md P43-T3)"

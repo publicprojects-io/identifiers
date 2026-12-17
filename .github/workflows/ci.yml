@@ -20,6 +20,6 @@ jobs:
       - name: Generator self-tests
         run: PYTHONDONTWRITEBYTECODE=1 python3 -I -B generator/test_generators.py
       - name: Specification checks
-        run: generator/specifications/check.sh specifications/*-with-specifications
+        run: generator/specifications/check.sh
       - name: Differential tests (Rust vs TypeScript)
         run: PYTHONDONTWRITEBYTECODE=1 python3 -I -B generator/difftest.py

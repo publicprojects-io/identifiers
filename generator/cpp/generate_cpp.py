@@ -141,7 +141,7 @@ int main() {{
 def lang(c):
     ty = "identifier"
     a = ALIAS
-    repo = lc.REPOSITORY.format(name=c.pkg)
+    repo = lc.repo_url(c)
     return {
         "lang": "C++",
         "fence": "cpp",
@@ -153,7 +153,8 @@ project, or let CMake fetch it and link the target `publicprojects::{c.lib}`:
 include(FetchContent)
 FetchContent_Declare({c.lib}
   GIT_REPOSITORY {repo}.git
-  GIT_TAG v{rs.VERSION})
+  GIT_TAG {lc.release_tag("cpp")}
+  SOURCE_SUBDIR implementations/cpp)
 FetchContent_MakeAvailable({c.lib})
 target_link_libraries(your_target PRIVATE publicprojects::{c.lib})
 ```
@@ -751,7 +752,7 @@ def cmakelists(c):
 project({c.lib}
   VERSION {rs.VERSION}
   DESCRIPTION "{desc}"
-  HOMEPAGE_URL "{lc.REPOSITORY.format(name=c.pkg)}"
+  HOMEPAGE_URL "{lc.pkg_url(c, "cpp")}"
   LANGUAGES CXX)
 
 include(GNUInstallDirs)
@@ -807,7 +808,7 @@ def main():
         lc.write(out / "CMakeLists.txt", cmakelists(c))
         lc.write(out / "Makefile", makefile(c))
         lc.write(out / ".gitignore", "/build/\n")
-        lc.write(out / ".github" / "workflows" / "ci.yml", lc.ci_workflow("cpp"))
+        lc.write_ci(out, "cpp")
         lc.write(out / "README.md", lc.readme(c, L))
         lc.write(out / "spec" / "index.md", lc.spec(c, L))
         lc.copy_license(out)

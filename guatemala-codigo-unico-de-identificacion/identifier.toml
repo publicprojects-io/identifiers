@@ -1,0 +1,28 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "guatemala-codigo-unico-de-identificacion"
+crate = "guatemala-codigo-unico-de-identificacion"
+owner_team = "publicprojects-io/guatemala-codigo-unico-de-identificacion-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+]
+
+[country]
+name = "Guatemala"
+name_en = "Guatemala"
+iso = "GT"
+
+[identifier]
+name = "Código Único de Identificación (CUI)"
+name_en = "Unique Identification Code (CUI)"
+reference_title = "RENAP: ¿Qué es el CUI?"
+reference_url = "https://www.renap.gob.gt/sites/default/files/boletines-publicaciones/inforenap_163_-_08042021_-_que_es_el_cui.pdf"
+description = "Thirteen digits, written 4-5-4 on the DPI card: eight assigned in sequence, one check digit, then two for the department and two for the municipality of birth (RENAP). RENAP does not publish the check-digit formula; open-source validators use weights 2 to 9 over the first eight digits, modulo 11, but that is not confirmed by the registry."
+where_found = "Printed on the front of the Documento Personal de Identificación (DPI) issued by RENAP, and given at birth registration."
+format = "Thirteen digits, written 4-5-4 on the DPI card: eight assigned in sequence, one check digit, then two for the department and two for the municipality of birth (RENAP). RENAP does not publish the check-digit formula; open-source validators use weights 2 to 9 over the first eight digits, modulo 11, but that is not confirmed by the registry."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "open"
+detail = "no validator yet (tasks.md P43-T3)"

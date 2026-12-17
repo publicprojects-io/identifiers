@@ -8,10 +8,10 @@ if [ "${1:-}" = "--one" ]; then
     log=$(mktemp)
     if (cd "$pkg" && test -z "$(gofmt -l .)" && go vet ./... >"$log" 2>&1 && go test ./... >>"$log" 2>&1); then
         status=0
-        printf 'OK %s\n' "$(basename "$pkg")"
+        printf 'OK %s\n' "$pkg"
     else
         status=1
-        printf 'FAIL %s\n%s\n' "$(basename "$pkg")" "$((cd "$pkg" && gofmt -l .); head -25 "$log")"
+        printf 'FAIL %s\n%s\n' "$pkg" "$((cd "$pkg" && gofmt -l .); head -25 "$log")"
     fi
     rm -f "$log"
     exit $status

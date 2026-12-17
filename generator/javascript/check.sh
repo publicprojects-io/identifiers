@@ -33,10 +33,10 @@ if [ "${1:-}" = "--one" ]; then
                }' \
           && node --test --test-reporter=dot) >"$log" 2>&1; then
         status=0
-        printf 'OK %s\n' "$(basename "$pkg")"
+        printf 'OK %s\n' "$pkg"
     else
         status=1
-        printf 'FAIL %s\n%s\n' "$(basename "$pkg")" "$(head -40 "$log")"
+        printf 'FAIL %s\n%s\n' "$pkg" "$(head -40 "$log")"
     fi
     rm -f "$log"
     exit $status

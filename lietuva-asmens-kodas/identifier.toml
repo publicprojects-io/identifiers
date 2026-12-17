@@ -1,0 +1,32 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "lietuva-asmens-kodas"
+crate = "lietuva-asmens-kodas"
+owner_team = "publicprojects-io/lietuva-asmens-kodas-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+    ["39001010841", "ok"],
+    ["39001010590", "ok"],
+    ["3900101000", "length"],
+    ["3900101000x", "characters"],
+]
+
+[country]
+name = "Lietuva"
+name_en = "Lithuania"
+iso = "LT"
+
+[identifier]
+name = "Asmens kodas (AK)"
+name_en = "Personal Code"
+reference_title = "National identification number — Lithuania"
+reference_url = "https://en.wikipedia.org/wiki/National_identification_number#Lithuania"
+description = "Eleven digits in the form GYYMMDDNNNC: G encodes sex and century of birth (3/5 for men born in the 20th/21st century, 4/6 for women born in the 20th/21st century); YYMMDD is the date of birth; NNN is a serial number; and C is a Modulus-11 check digit."
+where_found = "Lithuanian ID card (Asmens tapatybės kortelė), passport, driving licence, residence permit, and most government correspondence."
+format = "11 digits in the format GYYMMDDNNNC: G encodes sex and century (4 or 6 women, 3 or 5 men), YYMMDD is the date of birth, NNN is a serial, C is the check digit."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "validated"
+detail = "validateLietuvaAsmensKodas"

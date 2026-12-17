@@ -29,9 +29,9 @@ issued or belongs to a particular person.
 
 ## Specification
 
-- [Language-neutral specification](../specifications/colombia-cedula-de-ciudadania-with-specifications/spec/index.md)
-- [Algorithm (pseudocode)](../specifications/colombia-cedula-de-ciudadania-with-specifications/spec/algorithm.md)
-- [Test vectors (JSON)](../specifications/colombia-cedula-de-ciudadania-with-specifications/test-vectors.json)
+- [Language-neutral specification](specifications/spec/index.md)
+- [Algorithm (pseudocode)](specifications/spec/algorithm.md)
+- [Test vectors (JSON)](specifications/test-vectors.json)
 - [Colombian identity card](https://en.wikipedia.org/wiki/Colombian_identity_card)
 
 ## Implementations
@@ -41,21 +41,30 @@ crate on every input:
 
 | Language | Package | Documentation | Package spec |
 |---|---|---|---|
-| C | [`colombia-cedula-de-ciudadania-c`](colombia-cedula-de-ciudadania-c/) | [README](colombia-cedula-de-ciudadania-c/README.md) | [spec](colombia-cedula-de-ciudadania-c/spec/index.md) |
-| C++ | [`colombia-cedula-de-ciudadania-cpp`](colombia-cedula-de-ciudadania-cpp/) | [README](colombia-cedula-de-ciudadania-cpp/README.md) | [spec](colombia-cedula-de-ciudadania-cpp/spec/index.md) |
-| C# | [`colombia-cedula-de-ciudadania-csharp`](colombia-cedula-de-ciudadania-csharp/) | [README](colombia-cedula-de-ciudadania-csharp/README.md) | [spec](colombia-cedula-de-ciudadania-csharp/spec/index.md) |
-| Elixir | [`colombia-cedula-de-ciudadania-elixir`](colombia-cedula-de-ciudadania-elixir/) | [README](colombia-cedula-de-ciudadania-elixir/README.md) | [spec](colombia-cedula-de-ciudadania-elixir/spec/index.md) |
-| Go | [`colombia-cedula-de-ciudadania-go`](colombia-cedula-de-ciudadania-go/) | [README](colombia-cedula-de-ciudadania-go/README.md) | [spec](colombia-cedula-de-ciudadania-go/spec/index.md) |
-| Java | [`colombia-cedula-de-ciudadania-java`](colombia-cedula-de-ciudadania-java/) | [README](colombia-cedula-de-ciudadania-java/README.md) | [spec](colombia-cedula-de-ciudadania-java/spec/index.md) |
-| JavaScript | [`colombia-cedula-de-ciudadania-javascript`](colombia-cedula-de-ciudadania-javascript/) | [README](colombia-cedula-de-ciudadania-javascript/README.md) | [spec](colombia-cedula-de-ciudadania-javascript/spec/index.md) |
-| Kotlin | [`colombia-cedula-de-ciudadania-kotlin`](colombia-cedula-de-ciudadania-kotlin/) | [README](colombia-cedula-de-ciudadania-kotlin/README.md) | [spec](colombia-cedula-de-ciudadania-kotlin/spec/index.md) |
-| PHP | [`colombia-cedula-de-ciudadania-php`](colombia-cedula-de-ciudadania-php/) | [README](colombia-cedula-de-ciudadania-php/README.md) | [spec](colombia-cedula-de-ciudadania-php/spec/index.md) |
-| Python | [`colombia-cedula-de-ciudadania-python`](colombia-cedula-de-ciudadania-python/) | [README](colombia-cedula-de-ciudadania-python/README.md) | [spec](colombia-cedula-de-ciudadania-python/spec/index.md) |
-| Ruby | [`colombia-cedula-de-ciudadania-ruby`](colombia-cedula-de-ciudadania-ruby/) | [README](colombia-cedula-de-ciudadania-ruby/README.md) | [spec](colombia-cedula-de-ciudadania-ruby/spec/index.md) |
-| Rust | [`colombia-cedula-de-ciudadania-rust`](colombia-cedula-de-ciudadania-rust/) | [README](colombia-cedula-de-ciudadania-rust/README.md) | [spec](colombia-cedula-de-ciudadania-rust/spec/index.md) |
-| Swift | [`colombia-cedula-de-ciudadania-swift`](colombia-cedula-de-ciudadania-swift/) | [README](colombia-cedula-de-ciudadania-swift/README.md) | [spec](colombia-cedula-de-ciudadania-swift/spec/index.md) |
-| TypeScript | [`colombia-cedula-de-ciudadania-typescript`](colombia-cedula-de-ciudadania-typescript/) | [README](colombia-cedula-de-ciudadania-typescript/README.md) | [spec](colombia-cedula-de-ciudadania-typescript/spec/index.md) |
-| Zig | [`colombia-cedula-de-ciudadania-zig`](colombia-cedula-de-ciudadania-zig/) | [README](colombia-cedula-de-ciudadania-zig/README.md) | [spec](colombia-cedula-de-ciudadania-zig/spec/index.md) |
+| C | [`implementations/c/`](implementations/c/) | [README](implementations/c/README.md) | [spec](implementations/c/spec/index.md) |
+| C++ | [`implementations/cpp/`](implementations/cpp/) | [README](implementations/cpp/README.md) | [spec](implementations/cpp/spec/index.md) |
+| C# | [`implementations/csharp/`](implementations/csharp/) | [README](implementations/csharp/README.md) | [spec](implementations/csharp/spec/index.md) |
+| Elixir | [`implementations/elixir/`](implementations/elixir/) | [README](implementations/elixir/README.md) | [spec](implementations/elixir/spec/index.md) |
+| Go | [`implementations/go/`](implementations/go/) | [README](implementations/go/README.md) | [spec](implementations/go/spec/index.md) |
+| Java | [`implementations/java/`](implementations/java/) | [README](implementations/java/README.md) | [spec](implementations/java/spec/index.md) |
+| JavaScript | [`implementations/javascript/`](implementations/javascript/) | [README](implementations/javascript/README.md) | [spec](implementations/javascript/spec/index.md) |
+| Kotlin | [`implementations/kotlin/`](implementations/kotlin/) | [README](implementations/kotlin/README.md) | [spec](implementations/kotlin/spec/index.md) |
+| PHP | [`implementations/php/`](implementations/php/) | [README](implementations/php/README.md) | [spec](implementations/php/spec/index.md) |
+| Python | [`implementations/python/`](implementations/python/) | [README](implementations/python/README.md) | [spec](implementations/python/spec/index.md) |
+| Ruby | [`implementations/ruby/`](implementations/ruby/) | [README](implementations/ruby/README.md) | [spec](implementations/ruby/spec/index.md) |
+| Rust | [`implementations/rust/`](implementations/rust/) | [README](implementations/rust/README.md) | [spec](implementations/rust/spec/index.md) |
+| Swift | [`implementations/swift/`](implementations/swift/) | [README](implementations/swift/README.md) | [spec](implementations/swift/spec/index.md) |
+| TypeScript | [`implementations/typescript/`](implementations/typescript/) | [README](implementations/typescript/README.md) | [spec](implementations/typescript/spec/index.md) |
+| Zig | [`implementations/zig/`](implementations/zig/) | [README](implementations/zig/README.md) | [spec](implementations/zig/spec/index.md) |
+
+## Repository and ownership
+
+This is the repository [`publicprojects-io/colombia-cedula-de-ciudadania`](https://github.com/publicprojects-io/colombia-cedula-de-ciudadania),
+administered by the `publicprojects-io/colombia-cedula-de-ciudadania-maintainers` team. Its hand-written inputs are `identifier.toml` (names,
+description, references and worked vectors) and `defs/` (the validator in each language and the
+specification's algorithm fragment); everything else is generated from them by the shared
+generator in [`publicprojects-io/identifiers`](https://github.com/publicprojects-io/identifiers).
+Change the inputs, regenerate, and every package and the specification change together.
 
 ## Privacy and security
 
@@ -65,4 +74,4 @@ store, or transmit input, and their errors carry no part of the rejected value.
 
 ## License
 
-MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](../LICENSE.md).
+MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](LICENSE.md).

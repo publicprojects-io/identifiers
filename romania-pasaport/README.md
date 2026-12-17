@@ -29,9 +29,9 @@ issued or belongs to a particular person.
 
 ## Specification
 
-- [Language-neutral specification](../specifications/romania-pasaport-with-specifications/spec/index.md)
-- [Algorithm (pseudocode)](../specifications/romania-pasaport-with-specifications/spec/algorithm.md)
-- [Test vectors (JSON)](../specifications/romania-pasaport-with-specifications/test-vectors.json)
+- [Language-neutral specification](specifications/spec/index.md)
+- [Algorithm (pseudocode)](specifications/spec/algorithm.md)
+- [Test vectors (JSON)](specifications/test-vectors.json)
 - [Romanian passport](https://en.wikipedia.org/wiki/Romanian_passport)
 
 ## Implementations
@@ -41,21 +41,30 @@ crate on every input:
 
 | Language | Package | Documentation | Package spec |
 |---|---|---|---|
-| C | [`romania-pasaport-c`](romania-pasaport-c/) | [README](romania-pasaport-c/README.md) | [spec](romania-pasaport-c/spec/index.md) |
-| C++ | [`romania-pasaport-cpp`](romania-pasaport-cpp/) | [README](romania-pasaport-cpp/README.md) | [spec](romania-pasaport-cpp/spec/index.md) |
-| C# | [`romania-pasaport-csharp`](romania-pasaport-csharp/) | [README](romania-pasaport-csharp/README.md) | [spec](romania-pasaport-csharp/spec/index.md) |
-| Elixir | [`romania-pasaport-elixir`](romania-pasaport-elixir/) | [README](romania-pasaport-elixir/README.md) | [spec](romania-pasaport-elixir/spec/index.md) |
-| Go | [`romania-pasaport-go`](romania-pasaport-go/) | [README](romania-pasaport-go/README.md) | [spec](romania-pasaport-go/spec/index.md) |
-| Java | [`romania-pasaport-java`](romania-pasaport-java/) | [README](romania-pasaport-java/README.md) | [spec](romania-pasaport-java/spec/index.md) |
-| JavaScript | [`romania-pasaport-javascript`](romania-pasaport-javascript/) | [README](romania-pasaport-javascript/README.md) | [spec](romania-pasaport-javascript/spec/index.md) |
-| Kotlin | [`romania-pasaport-kotlin`](romania-pasaport-kotlin/) | [README](romania-pasaport-kotlin/README.md) | [spec](romania-pasaport-kotlin/spec/index.md) |
-| PHP | [`romania-pasaport-php`](romania-pasaport-php/) | [README](romania-pasaport-php/README.md) | [spec](romania-pasaport-php/spec/index.md) |
-| Python | [`romania-pasaport-python`](romania-pasaport-python/) | [README](romania-pasaport-python/README.md) | [spec](romania-pasaport-python/spec/index.md) |
-| Ruby | [`romania-pasaport-ruby`](romania-pasaport-ruby/) | [README](romania-pasaport-ruby/README.md) | [spec](romania-pasaport-ruby/spec/index.md) |
-| Rust | [`romania-pasaport-rust`](romania-pasaport-rust/) | [README](romania-pasaport-rust/README.md) | [spec](romania-pasaport-rust/spec/index.md) |
-| Swift | [`romania-pasaport-swift`](romania-pasaport-swift/) | [README](romania-pasaport-swift/README.md) | [spec](romania-pasaport-swift/spec/index.md) |
-| TypeScript | [`romania-pasaport-typescript`](romania-pasaport-typescript/) | [README](romania-pasaport-typescript/README.md) | [spec](romania-pasaport-typescript/spec/index.md) |
-| Zig | [`romania-pasaport-zig`](romania-pasaport-zig/) | [README](romania-pasaport-zig/README.md) | [spec](romania-pasaport-zig/spec/index.md) |
+| C | [`implementations/c/`](implementations/c/) | [README](implementations/c/README.md) | [spec](implementations/c/spec/index.md) |
+| C++ | [`implementations/cpp/`](implementations/cpp/) | [README](implementations/cpp/README.md) | [spec](implementations/cpp/spec/index.md) |
+| C# | [`implementations/csharp/`](implementations/csharp/) | [README](implementations/csharp/README.md) | [spec](implementations/csharp/spec/index.md) |
+| Elixir | [`implementations/elixir/`](implementations/elixir/) | [README](implementations/elixir/README.md) | [spec](implementations/elixir/spec/index.md) |
+| Go | [`implementations/go/`](implementations/go/) | [README](implementations/go/README.md) | [spec](implementations/go/spec/index.md) |
+| Java | [`implementations/java/`](implementations/java/) | [README](implementations/java/README.md) | [spec](implementations/java/spec/index.md) |
+| JavaScript | [`implementations/javascript/`](implementations/javascript/) | [README](implementations/javascript/README.md) | [spec](implementations/javascript/spec/index.md) |
+| Kotlin | [`implementations/kotlin/`](implementations/kotlin/) | [README](implementations/kotlin/README.md) | [spec](implementations/kotlin/spec/index.md) |
+| PHP | [`implementations/php/`](implementations/php/) | [README](implementations/php/README.md) | [spec](implementations/php/spec/index.md) |
+| Python | [`implementations/python/`](implementations/python/) | [README](implementations/python/README.md) | [spec](implementations/python/spec/index.md) |
+| Ruby | [`implementations/ruby/`](implementations/ruby/) | [README](implementations/ruby/README.md) | [spec](implementations/ruby/spec/index.md) |
+| Rust | [`implementations/rust/`](implementations/rust/) | [README](implementations/rust/README.md) | [spec](implementations/rust/spec/index.md) |
+| Swift | [`implementations/swift/`](implementations/swift/) | [README](implementations/swift/README.md) | [spec](implementations/swift/spec/index.md) |
+| TypeScript | [`implementations/typescript/`](implementations/typescript/) | [README](implementations/typescript/README.md) | [spec](implementations/typescript/spec/index.md) |
+| Zig | [`implementations/zig/`](implementations/zig/) | [README](implementations/zig/README.md) | [spec](implementations/zig/spec/index.md) |
+
+## Repository and ownership
+
+This is the repository [`publicprojects-io/romania-pasaport`](https://github.com/publicprojects-io/romania-pasaport),
+administered by the `publicprojects-io/romania-pasaport-maintainers` team. Its hand-written inputs are `identifier.toml` (names,
+description, references and worked vectors) and `defs/` (the validator in each language and the
+specification's algorithm fragment); everything else is generated from them by the shared
+generator in [`publicprojects-io/identifiers`](https://github.com/publicprojects-io/identifiers).
+Change the inputs, regenerate, and every package and the specification change together.
 
 ## Privacy and security
 
@@ -65,4 +74,4 @@ store, or transmit input, and their errors carry no part of the rejected value.
 
 ## License
 
-MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](../LICENSE.md).
+MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](LICENSE.md).

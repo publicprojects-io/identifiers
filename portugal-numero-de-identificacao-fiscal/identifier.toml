@@ -1,0 +1,32 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "portugal-numero-de-identificacao-fiscal"
+crate = "portugal-numero-de-identificacao-fiscal"
+owner_team = "publicprojects-io/portugal-numero-de-identificacao-fiscal-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+    ["123456789", "ok"],
+    ["123456788", "checksum"],
+    ["12345678", "length"],
+    ["12345678x", "characters"],
+]
+
+[country]
+name = "Portugal"
+name_en = "Portugal"
+iso = "PT"
+
+[identifier]
+name = "Número de Identificação Fiscal (NIF)"
+name_en = "Tax Identification Number (NIF)"
+reference_title = "Personal identification number (Portugal)"
+reference_url = "https://en.wikipedia.org/wiki/Personal_identification_number_(Portugal)"
+description = "Nine digits, the first eight sequential and the ninth a check digit. The leading digit encodes the entity type: 1–3 individuals; 45 non-residents earning Portuguese income subject to withholding; 5 resident legal entities; 6 public administration; 70/74/75 indivisible estates; 71 non-resident entities subject to definitive withholding; 72 investment funds; 77 NIFs allocated by the tax authority; 78 non-residents in the VAT refund scheme; 79 special cases; 8 sole traders (legacy); 90/91 condominiums, irregular societies, undivided inheritances; 98 non-residents without permanent establishment; 99 civil societies without legal personality."
+where_found = "Portuguese Cartão de Cidadão (which carries the NIF alongside the civil identification number), tax invoices, employer/contract documents, and the Portal das Finanças."
+format = "9 digits; the leading digit(s) encode the kind of taxpayer (1-3 personal, 45 non-resident citizen, 5 legal person, etc.)."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "validated"
+detail = "validatePortugalNumeroDeIdentificacaoFiscal"

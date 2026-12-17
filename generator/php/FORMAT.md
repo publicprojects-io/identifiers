@@ -1,7 +1,7 @@
 # PHP validator definitions
 
-`generator/php/defs/*.php` are the PHP twins of `generator/defs/*.rs` (and of the Go port
-`generator/go/defs/*.go`, which has the same byte string model): one section per Rust section,
+`<crate>/defs/php.php` are the PHP twins of `<crate>/defs/rust.rs` (and of the Go port
+`<crate>/defs/go.go`, which has the same byte string model): one section per Rust section,
 same order, same `// ==== name` header. `generate_php.py` takes each package's names,
 documentation, example, compaction note and worked examples from the **Rust** def, so the
 languages cannot drift; from the PHP def it takes only the code and the extra tests. The
@@ -97,9 +97,9 @@ and `composer:2` once to install PHPUnit and PHPStan into `$PHP_TOOLS`, by defau
 `target/php-tools`).
 
 ```sh
-python3 -I generator/php/generate_php.py <def-name>...       # writes <crate>/<crate>-php/
+python3 -I generator/php/generate_php.py <slug-or-crate>...      # writes <crate>/implementations/php/
 generator/php/check.sh $(python3 -I generator/lang_common.py php 1-europe.rs)
-python3 -I generator/difftest_langs.py --lang php --work php-1 <def-name>...
+python3 -I generator/difftest_langs.py --lang php --work php-1 <slug-or-crate>...
 ```
 
 `check.sh` runs, per package: `php -l` on every file, PHPStan (level max, strict rules) on

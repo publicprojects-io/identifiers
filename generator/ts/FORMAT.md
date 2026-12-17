@@ -1,6 +1,6 @@
 # TypeScript validator definitions
 
-`generator/ts/defs/*.ts` are the TypeScript twins of `generator/defs/*.rs`: one section per
+`<crate>/defs/typescript.ts` are the TypeScript twins of `<crate>/defs/rust.rs`: one section per
 Rust section, same order, same `// ==== name` header. `generate_ts.py` takes each package's
 names, documentation, example, compaction note and worked examples from the **Rust** def (so the
 two languages cannot drift); from the TypeScript def it takes only the code and extra tests.

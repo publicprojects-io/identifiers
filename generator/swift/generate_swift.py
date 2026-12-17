@@ -117,7 +117,7 @@ def lang(c):
 
 ```swift
 dependencies: [
-    .package(url: "{REPO.format(name=c.pkg)}", from: "{rs.VERSION}"),
+    .package(url: "{REPO.format(name=c.crate)}", from: "{rs.VERSION}"),
 ],
 targets: [
     .target(name: "MyApp", dependencies: [
@@ -487,8 +487,13 @@ final class ReadmeTests: XCTestCase {{
 '''
 
 
-def package_swift(c):
+def package_swift(c, root=""):
+    """Package.swift of the package; with root set, the identifier repository's root manifest,
+    whose targets point into implementations/swift so SwiftPM can use the repository URL."""
     m = module(c)
+    paths = (f'path: "{root}Sources/{m}"', f'path: "{root}Tests/{m}Tests"') if root else ("", "")
+    target = f'.target(name: "{m}"{", " + paths[0] if root else ""})'
+    test = f'.testTarget(name: "{m}Tests", dependencies: ["{m}"]{", " + paths[1] if root else ""})'
     return f'''// swift-tools-version:{TOOLS_VERSION}
 import PackageDescription
 
@@ -499,8 +504,8 @@ let package = Package(
         .library(name: "{m}", targets: ["{m}"]),
     ],
     targets: [
-        .target(name: "{m}"),
-        .testTarget(name: "{m}Tests", dependencies: ["{m}"]),
+        {target},
+        {test},
     ]
 )
 '''
@@ -516,13 +521,14 @@ def main():
         m = module(c)
         L = lang(c)
         lc.write(out / "Package.swift", package_swift(c))
+        lc.write(lc.identifier_root(out) / "Package.swift", package_swift(c, "implementations/swift/"))
         lc.write(out / "Sources" / m / f"{c.ty}.swift", source(c, defs[name], helpers, order))
         lc.write(out / "Tests" / f"{m}Tests" / f"{c.ty}Tests.swift", tests(c, defs[name]))
         lc.write(out / "Tests" / f"{m}Tests" / "ReadmeTests.swift", readme_tests(c))
         lc.write(out / "README.md", lc.readme(c, L))
         lc.write(out / "spec" / "index.md", lc.spec(c, L))
         lc.write(out / ".gitignore", ".build/\n.swiftpm/\n/Packages/\nPackage.resolved\n*.xcodeproj\nxcuserdata/\n.DS_Store\n")
-        lc.write(out / ".github" / "workflows" / "ci.yml", lc.ci_workflow("swift"))
+        lc.write_ci(out, "swift")
         lc.copy_license(out)
         count += 1
     print(f"generated {count} Swift packages")

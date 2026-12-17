@@ -3,7 +3,7 @@
 
 Each package is the TypeScript twin of the Rust crate of the same identifier: the same rules,
 the same error kinds, the same worked examples. Names, documentation, examples and the
-compaction note come from the Rust definitions (generator/defs/*.rs) through generate.py, so the
+compaction note come from the Rust definitions (each identifier's defs/rust.rs) through generate.py, so the
 two languages cannot drift; only the validator code and any extra tests come from
 generator/ts/defs/*.ts. Packages share no code: each carries its own copy of the helpers it uses.
 
@@ -42,7 +42,7 @@ def ts_str(s):
 def load_ts_defs():
     """TypeScript def sections by def name: {"code": ..., "tests": ...}."""
     out = {}
-    for path in sorted((TS_HERE / "defs").glob("*.ts")):
+    for path in rs.def_files("typescript.ts"):
         for section in re.split(r"^// ==== ", path.read_text(encoding="utf-8"), flags=re.M)[1:]:
             name, body = section.split("\n", 1)
             code, _, tests = body.partition("// TESTS\n")
@@ -53,7 +53,7 @@ def load_ts_defs():
 def rust_def_names():
     """Rust def name for each slug (a shared def such as nhs-number serves several slugs)."""
     names = {}
-    for path in sorted((rs.HERE / "defs").glob("*.rs")):
+    for path in rs.def_files("rust.rs"):
         for section in re.split(r"^// ==== ", path.read_text(encoding="utf-8"), flags=re.M)[1:]:
             name = section.split("\n", 1)[0].strip()
             shared = re.search(r"^// SHARED by (.*(?:\n// (?![A-Z]+:).*)*)", section, flags=re.M)
@@ -595,7 +595,7 @@ Validate the **{i['name_en']}** of **{i['country_en']}**{rs.native_clause(i)} in
 - One function to check a value, one class to carry a checked value.
 - Every error names the rule that failed.
 - Rules and worked examples are written down in a [specification](spec/index.md).
-- The TypeScript twin of the Rust crate [`{c.crate}`](https://github.com/publicprojects-io/{c.crate}-with-rust): same rules, same results.
+- The TypeScript twin of the Rust crate [`{c.crate}`]({rs.tree_url(c.crate, "implementations/rust")}): same rules, same results.
 
 ## Introduction
 
@@ -860,8 +860,8 @@ def package_json(c):
         "version": rs.VERSION,
         "description": f"Validate the {i['name_en']} of {i['country_en']}: format, embedded date and check digit where published.",
         "keywords": ["national-identifier", "identity", "validation", "checksum", i["iso"].lower()],
-        "homepage": REPOSITORY.format(name=c.pkg) + "#readme",
-        "repository": {"type": "git", "url": "git+" + REPOSITORY.format(name=c.pkg) + ".git"},
+        "homepage": rs.tree_url(c.crate, "implementations/typescript") + "#readme",
+        "repository": {"type": "git", "url": "git+" + rs.REPOSITORY.format(crate=c.crate) + ".git", "directory": "implementations/typescript"},
         "license": rs.LICENSE,
         "author": "Joel Parker Henderson <joel@joelparkerhenderson.com>",
         "type": "module",
@@ -935,7 +935,7 @@ def main():
     status = rs.load_status()
     formats = rs.load_formats()
     defs = rs.load_defs()
-    vectors = json.loads((rs.HERE / "vectors.json").read_text(encoding="utf-8"))
+    vectors = rs.load_vectors()
     helpers, order = rs.load_helpers()
     ts_helpers, ts_order = load_ts_helpers()
     ts_defs = load_ts_defs()
@@ -956,7 +956,7 @@ def main():
         c = rs.Ctx(slug, crate, defs[slug], row, formats.get(rs.pascal(slug)), vec, helpers, order)
         c.pkg = f"{crate}-with-typescript"  # the repository name
         c.npm = f"{NPM_SCOPE}/{c.pkg}"  # the npm package name
-        out = ROOT / crate / f"{crate}-typescript"
+        out = rs.package_dir(crate, "typescript")
         for sub in ("src", "test", "spec"):
             (out / sub).mkdir(parents=True, exist_ok=True)
         (out / "package.json").write_text(package_json(c), encoding="utf-8")
@@ -964,7 +964,7 @@ def main():
         (out / "tsconfig.build.json").write_text(TSCONFIG_BUILD, encoding="utf-8")
         (out / ".gitignore").write_text("/node_modules\n/dist\n/pnpm-lock.yaml\n", encoding="utf-8")
         import lang_common as lc
-        lc.write(out / ".github" / "workflows" / "ci.yml", lc.ci_workflow("typescript"))
+        lc.write_ci(out, "typescript")
         (out / "README.md").write_text(readme(c), encoding="utf-8")
         (out / "spec" / "index.md").write_text(spec(c), encoding="utf-8")
         (out / "src" / "index.ts").write_text(index_ts(c, ts_defs[name], ts_helpers, ts_order), encoding="utf-8")

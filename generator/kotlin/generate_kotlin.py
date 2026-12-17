@@ -460,7 +460,8 @@ class ReadmeTest {{
 
 def pom(c):
     i = c.info
-    repo = lc.REPOSITORY.format(name=c.pkg)
+    repo = lc.repo_url(c)
+    home = lc.pkg_url(c, "kotlin")
     return f'''<?xml version="1.0" encoding="UTF-8"?>
 <project xmlns="http://maven.apache.org/POM/4.0.0"
          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
@@ -474,7 +475,7 @@ def pom(c):
 
   <name>{c.pkg}</name>
   <description>{xml(f"Validate the {i['name_en']} of {i['country_en']}: format, embedded date and check digit where published.")}</description>
-  <url>{repo}</url>
+  <url>{home}</url>
 
   <licenses>
 {chr(10).join(f"    <license><name>{n}</name></license>" for n in rs.LICENSE.split(" OR "))}
@@ -488,7 +489,7 @@ def pom(c):
   </developers>
 
   <scm>
-    <url>{repo}</url>
+    <url>{home}</url>
     <connection>scm:git:{repo}.git</connection>
   </scm>
 
@@ -588,7 +589,7 @@ def main():
         lc.write(out / "README.md", lc.readme(c, L))
         lc.write(out / "spec" / "index.md", lc.spec(c, L))
         lc.write(out / ".gitignore", "target/\n")
-        lc.write(out / ".github" / "workflows" / "ci.yml", lc.ci_workflow("kotlin"))
+        lc.write_ci(out, "kotlin")
         lc.copy_license(out)
         count += 1
     print(f"generated {count} Kotlin packages")

@@ -29,9 +29,9 @@ issued or belongs to a particular person.
 
 ## Specification
 
-- [Language-neutral specification](../specifications/australia-individual-healthcare-identifier-with-specifications/spec/index.md)
-- [Algorithm (pseudocode)](../specifications/australia-individual-healthcare-identifier-with-specifications/spec/algorithm.md)
-- [Test vectors (JSON)](../specifications/australia-individual-healthcare-identifier-with-specifications/test-vectors.json)
+- [Language-neutral specification](specifications/spec/index.md)
+- [Algorithm (pseudocode)](specifications/spec/algorithm.md)
+- [Test vectors (JSON)](specifications/test-vectors.json)
 - [My Health Record](https://en.wikipedia.org/wiki/My_Health_Record)
 
 ## Implementations
@@ -41,21 +41,30 @@ crate on every input:
 
 | Language | Package | Documentation | Package spec |
 |---|---|---|---|
-| C | [`australia-individual-healthcare-identifier-c`](australia-individual-healthcare-identifier-c/) | [README](australia-individual-healthcare-identifier-c/README.md) | [spec](australia-individual-healthcare-identifier-c/spec/index.md) |
-| C++ | [`australia-individual-healthcare-identifier-cpp`](australia-individual-healthcare-identifier-cpp/) | [README](australia-individual-healthcare-identifier-cpp/README.md) | [spec](australia-individual-healthcare-identifier-cpp/spec/index.md) |
-| C# | [`australia-individual-healthcare-identifier-csharp`](australia-individual-healthcare-identifier-csharp/) | [README](australia-individual-healthcare-identifier-csharp/README.md) | [spec](australia-individual-healthcare-identifier-csharp/spec/index.md) |
-| Elixir | [`australia-individual-healthcare-identifier-elixir`](australia-individual-healthcare-identifier-elixir/) | [README](australia-individual-healthcare-identifier-elixir/README.md) | [spec](australia-individual-healthcare-identifier-elixir/spec/index.md) |
-| Go | [`australia-individual-healthcare-identifier-go`](australia-individual-healthcare-identifier-go/) | [README](australia-individual-healthcare-identifier-go/README.md) | [spec](australia-individual-healthcare-identifier-go/spec/index.md) |
-| Java | [`australia-individual-healthcare-identifier-java`](australia-individual-healthcare-identifier-java/) | [README](australia-individual-healthcare-identifier-java/README.md) | [spec](australia-individual-healthcare-identifier-java/spec/index.md) |
-| JavaScript | [`australia-individual-healthcare-identifier-javascript`](australia-individual-healthcare-identifier-javascript/) | [README](australia-individual-healthcare-identifier-javascript/README.md) | [spec](australia-individual-healthcare-identifier-javascript/spec/index.md) |
-| Kotlin | [`australia-individual-healthcare-identifier-kotlin`](australia-individual-healthcare-identifier-kotlin/) | [README](australia-individual-healthcare-identifier-kotlin/README.md) | [spec](australia-individual-healthcare-identifier-kotlin/spec/index.md) |
-| PHP | [`australia-individual-healthcare-identifier-php`](australia-individual-healthcare-identifier-php/) | [README](australia-individual-healthcare-identifier-php/README.md) | [spec](australia-individual-healthcare-identifier-php/spec/index.md) |
-| Python | [`australia-individual-healthcare-identifier-python`](australia-individual-healthcare-identifier-python/) | [README](australia-individual-healthcare-identifier-python/README.md) | [spec](australia-individual-healthcare-identifier-python/spec/index.md) |
-| Ruby | [`australia-individual-healthcare-identifier-ruby`](australia-individual-healthcare-identifier-ruby/) | [README](australia-individual-healthcare-identifier-ruby/README.md) | [spec](australia-individual-healthcare-identifier-ruby/spec/index.md) |
-| Rust | [`australia-individual-healthcare-identifier-rust`](australia-individual-healthcare-identifier-rust/) | [README](australia-individual-healthcare-identifier-rust/README.md) | [spec](australia-individual-healthcare-identifier-rust/spec/index.md) |
-| Swift | [`australia-individual-healthcare-identifier-swift`](australia-individual-healthcare-identifier-swift/) | [README](australia-individual-healthcare-identifier-swift/README.md) | [spec](australia-individual-healthcare-identifier-swift/spec/index.md) |
-| TypeScript | [`australia-individual-healthcare-identifier-typescript`](australia-individual-healthcare-identifier-typescript/) | [README](australia-individual-healthcare-identifier-typescript/README.md) | [spec](australia-individual-healthcare-identifier-typescript/spec/index.md) |
-| Zig | [`australia-individual-healthcare-identifier-zig`](australia-individual-healthcare-identifier-zig/) | [README](australia-individual-healthcare-identifier-zig/README.md) | [spec](australia-individual-healthcare-identifier-zig/spec/index.md) |
+| C | [`implementations/c/`](implementations/c/) | [README](implementations/c/README.md) | [spec](implementations/c/spec/index.md) |
+| C++ | [`implementations/cpp/`](implementations/cpp/) | [README](implementations/cpp/README.md) | [spec](implementations/cpp/spec/index.md) |
+| C# | [`implementations/csharp/`](implementations/csharp/) | [README](implementations/csharp/README.md) | [spec](implementations/csharp/spec/index.md) |
+| Elixir | [`implementations/elixir/`](implementations/elixir/) | [README](implementations/elixir/README.md) | [spec](implementations/elixir/spec/index.md) |
+| Go | [`implementations/go/`](implementations/go/) | [README](implementations/go/README.md) | [spec](implementations/go/spec/index.md) |
+| Java | [`implementations/java/`](implementations/java/) | [README](implementations/java/README.md) | [spec](implementations/java/spec/index.md) |
+| JavaScript | [`implementations/javascript/`](implementations/javascript/) | [README](implementations/javascript/README.md) | [spec](implementations/javascript/spec/index.md) |
+| Kotlin | [`implementations/kotlin/`](implementations/kotlin/) | [README](implementations/kotlin/README.md) | [spec](implementations/kotlin/spec/index.md) |
+| PHP | [`implementations/php/`](implementations/php/) | [README](implementations/php/README.md) | [spec](implementations/php/spec/index.md) |
+| Python | [`implementations/python/`](implementations/python/) | [README](implementations/python/README.md) | [spec](implementations/python/spec/index.md) |
+| Ruby | [`implementations/ruby/`](implementations/ruby/) | [README](implementations/ruby/README.md) | [spec](implementations/ruby/spec/index.md) |
+| Rust | [`implementations/rust/`](implementations/rust/) | [README](implementations/rust/README.md) | [spec](implementations/rust/spec/index.md) |
+| Swift | [`implementations/swift/`](implementations/swift/) | [README](implementations/swift/README.md) | [spec](implementations/swift/spec/index.md) |
+| TypeScript | [`implementations/typescript/`](implementations/typescript/) | [README](implementations/typescript/README.md) | [spec](implementations/typescript/spec/index.md) |
+| Zig | [`implementations/zig/`](implementations/zig/) | [README](implementations/zig/README.md) | [spec](implementations/zig/spec/index.md) |
+
+## Repository and ownership
+
+This is the repository [`publicprojects-io/australia-individual-healthcare-identifier`](https://github.com/publicprojects-io/australia-individual-healthcare-identifier),
+administered by the `publicprojects-io/australia-individual-healthcare-identifier-maintainers` team. Its hand-written inputs are `identifier.toml` (names,
+description, references and worked vectors) and `defs/` (the validator in each language and the
+specification's algorithm fragment); everything else is generated from them by the shared
+generator in [`publicprojects-io/identifiers`](https://github.com/publicprojects-io/identifiers).
+Change the inputs, regenerate, and every package and the specification change together.
 
 ## Privacy and security
 
@@ -65,4 +74,4 @@ store, or transmit input, and their errors carry no part of the rejected value.
 
 ## License
 
-MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](../LICENSE.md).
+MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](LICENSE.md).

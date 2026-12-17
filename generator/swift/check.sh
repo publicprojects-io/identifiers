@@ -5,7 +5,7 @@
 set -u
 if [ "${1:-}" = "--one" ]; then
     # Internal: check one package ($3), writing NAME.ok or NAME.fail into the results dir ($2).
-    results=$2; pkg=${3%/}; name=$(basename "$pkg"); log="$results/$name.log"
+    results=$2; pkg=${3%/}; name=$(basename "$(dirname "$(dirname "$pkg")")"); log="$results/$name.log"
     if (cd "$pkg" && swift build --build-tests -Xswiftc -warnings-as-errors >"$log" 2>&1 \
         && swift test --skip-build >>"$log" 2>&1); then
         : >"$results/$name.ok"

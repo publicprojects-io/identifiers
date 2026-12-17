@@ -1,7 +1,7 @@
 # C++ validator definitions
 
-`generator/cpp/defs/*.cpp` are the C++ twins of `generator/defs/*.rs` (and of
-`generator/go/defs/*.go`): one section per Rust section, same order, same `// ==== name` header.
+`<crate>/defs/cpp.cpp` are the C++ twins of `<crate>/defs/rust.rs` (and of
+`<crate>/defs/go.go`): one section per Rust section, same order, same `// ==== name` header.
 `generate_cpp.py` takes each package's names, documentation, example, compaction note and worked
 examples from the **Rust** def, so the languages cannot drift; from the C++ def it takes only the
 code and the extra tests. Each package is a header-only C++17 library,
@@ -98,7 +98,7 @@ void test_rejects_a_wrong_check_digit() {
 ## Workflow
 
 ```sh
-python3 -I generator/cpp/generate_cpp.py <def-name>...       # writes <crate>/<crate>-cpp/
+python3 -I generator/cpp/generate_cpp.py <slug-or-crate>...      # writes <crate>/implementations/cpp/
 generator/cpp/check.sh $(python3 -I generator/lang_common.py cpp 1-europe.rs)
-python3 -I generator/difftest_langs.py --lang cpp --work cpp-1 <def-name>...
+python3 -I generator/difftest_langs.py --lang cpp --work cpp-1 <slug-or-crate>...
 ```

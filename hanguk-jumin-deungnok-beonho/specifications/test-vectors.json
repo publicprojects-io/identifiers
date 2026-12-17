@@ -1,0 +1,61 @@
+{
+  "identifier": "hanguk-jumin-deungnok-beonho",
+  "crate": "hanguk-jumin-deungnok-beonho",
+  "version": "0.1.0",
+  "kinds": {
+    "Characters": "characters that cannot appear in this identifier",
+    "Length": "the wrong number of characters",
+    "Checksum": "the check digit or check letter does not match",
+    "Date": "an embedded date that is not a real calendar date",
+    "Structure": "a structural rule of the scheme is broken"
+  },
+  "vectors": [
+    {
+      "id": "TV-1",
+      "input": "800101-1234567",
+      "expected": "Ok",
+      "compact": "8001011234567"
+    },
+    {
+      "id": "TV-2",
+      "input": "000229-3000000",
+      "expected": "Ok",
+      "compact": "0002293000000"
+    },
+    {
+      "id": "TV-3",
+      "input": "000229-1000000",
+      "expected": "Date",
+      "compact": "0002291000000"
+    },
+    {
+      "id": "TV-4",
+      "input": "800101123456",
+      "expected": "Length",
+      "compact": "800101123456"
+    },
+    {
+      "id": "TV-5",
+      "input": "§00101-1234567",
+      "expected": "Characters",
+      "compact": "§001011234567"
+    }
+  ],
+  "compact_vectors": [
+    {
+      "id": "CV-1",
+      "input": "800101-1234567",
+      "compact": "8001011234567"
+    },
+    {
+      "id": "CV-2",
+      "input": "000229-3000000",
+      "compact": "0002293000000"
+    },
+    {
+      "id": "CV-3",
+      "input": "000229-1000000",
+      "compact": "0002291000000"
+    }
+  ]
+}

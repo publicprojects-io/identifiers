@@ -1,10 +1,10 @@
 # Zig validator definitions
 
-`generator/zig/defs/*.zig` are the Zig twins of `generator/defs/*.rs` (and of the C, C++ and Go
+`<crate>/defs/zig.zig` are the Zig twins of `<crate>/defs/rust.rs` (and of the C, C++ and Go
 defs): one section per Rust section, same order, same `// ==== name` header. `generate_zig.py`
 takes each package's names, documentation, example, compaction note and worked examples from the
 **Rust** def, so the languages cannot drift; from the Zig def it takes only the code and the extra
-tests. Each package is `<crate>/<crate>-zig/` with the library in `src/root.zig` (module and
+tests. Each package is `<crate>/implementations/zig/` with the library in `src/root.zig` (module and
 package name `<lib>`, the crate name with underscores; build.zig.zon cuts names to 32 bytes).
 Toolchain: Zig 0.17.1.
 
@@ -105,7 +105,7 @@ available too. A helper only one section needs is written in that section.
 ## Porting from Rust (byte semantics)
 
 A `[]const u8` is bytes, exactly like Rust's `&str`, so port from the Rust with byte semantics
-(the C++ twin in `generator/cpp/defs/*.cpp` and the Go twin have the same model, one integer type,
+(the C++ twin in `<crate>/defs/cpp.cpp` and the Go twin have the same model, one integer type,
 and are the easiest port sources; but where they differ, the Rust is right). Rust's
 `chars().count()` is a UTF-8 code-point count (`charCount`). Some validators treat non-ASCII
 input specially (for example Mexico CURP, Finland, Hong Kong, Liechtenstein, Costa Rica): follow
@@ -155,9 +155,9 @@ empty input`).
 ## Workflow
 
 ```sh
-python3 -I generator/zig/generate_zig.py <def-name>...       # writes <crate>/<crate>-zig/
+python3 -I generator/zig/generate_zig.py <slug-or-crate>...      # writes <crate>/implementations/zig/
 generator/zig/check.sh $(python3 -I generator/lang_common.py zig 1-europe.rs)
-python3 -I generator/difftest_langs.py --lang zig --work zig-1 <def-name>...
+python3 -I generator/difftest_langs.py --lang zig --work zig-1 <slug-or-crate>...
 ```
 
 `check.sh` runs `zig fmt --check`, then `zig build test` in Debug and ReleaseSafe, with a shared

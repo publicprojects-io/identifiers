@@ -1,0 +1,38 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "tuaisceart-eireann-health-and-care-number"
+crate = "tuaisceart-eireann-health-and-care-number"
+owner_team = "publicprojects-io/tuaisceart-eireann-health-and-care-number-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+    ["943 476 5919", "ok"],
+    ["9434765919", "ok"],
+    ["943 476 5900", "ok"],
+    ["999 999 9999", "ok"],
+    ["943 476 5918", "checksum"],
+    ["943 476 5960", "checksum"],
+    ["943 476 591", "length"],
+    ["943 476 59190", "length"],
+    ["943 476 591X", "characters"],
+    ["", "characters"],
+]
+
+[country]
+name = "Tuaisceart Eireann / Tuaisceart Éireann"
+name_en = "Tuaisceart Eireann"
+iso = "GB-NIR"
+
+[identifier]
+name = "Health and Care (H&C) Number"
+name_en = "Health and Care (H&C) Number"
+reference_title = "Health and Social Care (Tuaisceart Eireann)"
+reference_url = "https://en.wikipedia.org/wiki/Health_and_Social_Care_(Northern_Ireland)"
+description = "Ten-digit identifier in the same 3-3-4 format as the NHS number, whose first nine digits come from a reserved range (320 000 001 to 399 999 999) plus a Modulus-11 check digit, and used across Health and Social Care Tuaisceart Eireann (HSCNI)."
+where_found = "HSCNI medical card, GP correspondence, hospital appointment letters, and prescriptions across Tuaisceart Eireann."
+format = "10 digits in 3-3-4 format with a Modulus-11 check digit, drawn from the HSCNI reserved range."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "validated"
+detail = "validateNhsNumber"

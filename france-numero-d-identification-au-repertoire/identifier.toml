@@ -1,0 +1,31 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "france-numero-d-identification-au-repertoire"
+crate = "france-numero-d-identification-au-repertoire"
+owner_team = "publicprojects-io/france-numero-d-identification-au-repertoire-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+    ["185072C12345600", "characters"],
+    ["1850775123456", "length"],
+    ["1850775123456x1", "characters"],
+]
+
+[country]
+name = "France"
+name_en = "France"
+iso = "FR"
+
+[identifier]
+name = "Numéro d'Identification au Répertoire (NIR)"
+name_en = "French Social Security Number (NIR)"
+reference_title = "Numéro de sécurité sociale en France"
+reference_url = "https://fr.wikipedia.org/wiki/Num%C3%A9ro_de_s%C3%A9curit%C3%A9_sociale_en_France"
+description = "Thirteen-digit \"meaningful\" code plus a two-digit check key, managed by INSEE in the Répertoire National d'Identification des Personnes Physiques (RNIPP). It encodes sex (1 male, 2 female), year and month of birth, INSEE département and commune of birth, and a serial number; commonly called the French social security number."
+where_found = "Carte Vitale health insurance card, payslips, tax forms, the Ameli health portal, France Connect, and pension correspondence."
+format = "15 characters (usually grouped as 1 2 2 2 3 3 2): a 13-character body (sex, birth year and month, department — 2A or 2B for Corsica — commune, and order) followed by a 2-digit Modulus-97 check key."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "validated"
+detail = "validateFranceNir"

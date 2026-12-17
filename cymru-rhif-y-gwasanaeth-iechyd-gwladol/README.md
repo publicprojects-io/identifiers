@@ -29,9 +29,9 @@ issued or belongs to a particular person.
 
 ## Specification
 
-- [Language-neutral specification](../specifications/cymru-rhif-y-gwasanaeth-iechyd-gwladol-with-specifications/spec/index.md)
-- [Algorithm (pseudocode)](../specifications/cymru-rhif-y-gwasanaeth-iechyd-gwladol-with-specifications/spec/algorithm.md)
-- [Test vectors (JSON)](../specifications/cymru-rhif-y-gwasanaeth-iechyd-gwladol-with-specifications/test-vectors.json)
+- [Language-neutral specification](specifications/spec/index.md)
+- [Algorithm (pseudocode)](specifications/spec/algorithm.md)
+- [Test vectors (JSON)](specifications/test-vectors.json)
 - [NHS number](https://en.wikipedia.org/wiki/NHS_number)
 
 ## Implementations
@@ -41,21 +41,30 @@ crate on every input:
 
 | Language | Package | Documentation | Package spec |
 |---|---|---|---|
-| C | [`cymru-rhif-y-gwasanaeth-iechyd-gwladol-c`](cymru-rhif-y-gwasanaeth-iechyd-gwladol-c/) | [README](cymru-rhif-y-gwasanaeth-iechyd-gwladol-c/README.md) | [spec](cymru-rhif-y-gwasanaeth-iechyd-gwladol-c/spec/index.md) |
-| C++ | [`cymru-rhif-y-gwasanaeth-iechyd-gwladol-cpp`](cymru-rhif-y-gwasanaeth-iechyd-gwladol-cpp/) | [README](cymru-rhif-y-gwasanaeth-iechyd-gwladol-cpp/README.md) | [spec](cymru-rhif-y-gwasanaeth-iechyd-gwladol-cpp/spec/index.md) |
-| C# | [`cymru-rhif-y-gwasanaeth-iechyd-gwladol-csharp`](cymru-rhif-y-gwasanaeth-iechyd-gwladol-csharp/) | [README](cymru-rhif-y-gwasanaeth-iechyd-gwladol-csharp/README.md) | [spec](cymru-rhif-y-gwasanaeth-iechyd-gwladol-csharp/spec/index.md) |
-| Elixir | [`cymru-rhif-y-gwasanaeth-iechyd-gwladol-elixir`](cymru-rhif-y-gwasanaeth-iechyd-gwladol-elixir/) | [README](cymru-rhif-y-gwasanaeth-iechyd-gwladol-elixir/README.md) | [spec](cymru-rhif-y-gwasanaeth-iechyd-gwladol-elixir/spec/index.md) |
-| Go | [`cymru-rhif-y-gwasanaeth-iechyd-gwladol-go`](cymru-rhif-y-gwasanaeth-iechyd-gwladol-go/) | [README](cymru-rhif-y-gwasanaeth-iechyd-gwladol-go/README.md) | [spec](cymru-rhif-y-gwasanaeth-iechyd-gwladol-go/spec/index.md) |
-| Java | [`cymru-rhif-y-gwasanaeth-iechyd-gwladol-java`](cymru-rhif-y-gwasanaeth-iechyd-gwladol-java/) | [README](cymru-rhif-y-gwasanaeth-iechyd-gwladol-java/README.md) | [spec](cymru-rhif-y-gwasanaeth-iechyd-gwladol-java/spec/index.md) |
-| JavaScript | [`cymru-rhif-y-gwasanaeth-iechyd-gwladol-javascript`](cymru-rhif-y-gwasanaeth-iechyd-gwladol-javascript/) | [README](cymru-rhif-y-gwasanaeth-iechyd-gwladol-javascript/README.md) | [spec](cymru-rhif-y-gwasanaeth-iechyd-gwladol-javascript/spec/index.md) |
-| Kotlin | [`cymru-rhif-y-gwasanaeth-iechyd-gwladol-kotlin`](cymru-rhif-y-gwasanaeth-iechyd-gwladol-kotlin/) | [README](cymru-rhif-y-gwasanaeth-iechyd-gwladol-kotlin/README.md) | [spec](cymru-rhif-y-gwasanaeth-iechyd-gwladol-kotlin/spec/index.md) |
-| PHP | [`cymru-rhif-y-gwasanaeth-iechyd-gwladol-php`](cymru-rhif-y-gwasanaeth-iechyd-gwladol-php/) | [README](cymru-rhif-y-gwasanaeth-iechyd-gwladol-php/README.md) | [spec](cymru-rhif-y-gwasanaeth-iechyd-gwladol-php/spec/index.md) |
-| Python | [`cymru-rhif-y-gwasanaeth-iechyd-gwladol-python`](cymru-rhif-y-gwasanaeth-iechyd-gwladol-python/) | [README](cymru-rhif-y-gwasanaeth-iechyd-gwladol-python/README.md) | [spec](cymru-rhif-y-gwasanaeth-iechyd-gwladol-python/spec/index.md) |
-| Ruby | [`cymru-rhif-y-gwasanaeth-iechyd-gwladol-ruby`](cymru-rhif-y-gwasanaeth-iechyd-gwladol-ruby/) | [README](cymru-rhif-y-gwasanaeth-iechyd-gwladol-ruby/README.md) | [spec](cymru-rhif-y-gwasanaeth-iechyd-gwladol-ruby/spec/index.md) |
-| Rust | [`cymru-rhif-y-gwasanaeth-iechyd-gwladol-rust`](cymru-rhif-y-gwasanaeth-iechyd-gwladol-rust/) | [README](cymru-rhif-y-gwasanaeth-iechyd-gwladol-rust/README.md) | [spec](cymru-rhif-y-gwasanaeth-iechyd-gwladol-rust/spec/index.md) |
-| Swift | [`cymru-rhif-y-gwasanaeth-iechyd-gwladol-swift`](cymru-rhif-y-gwasanaeth-iechyd-gwladol-swift/) | [README](cymru-rhif-y-gwasanaeth-iechyd-gwladol-swift/README.md) | [spec](cymru-rhif-y-gwasanaeth-iechyd-gwladol-swift/spec/index.md) |
-| TypeScript | [`cymru-rhif-y-gwasanaeth-iechyd-gwladol-typescript`](cymru-rhif-y-gwasanaeth-iechyd-gwladol-typescript/) | [README](cymru-rhif-y-gwasanaeth-iechyd-gwladol-typescript/README.md) | [spec](cymru-rhif-y-gwasanaeth-iechyd-gwladol-typescript/spec/index.md) |
-| Zig | [`cymru-rhif-y-gwasanaeth-iechyd-gwladol-zig`](cymru-rhif-y-gwasanaeth-iechyd-gwladol-zig/) | [README](cymru-rhif-y-gwasanaeth-iechyd-gwladol-zig/README.md) | [spec](cymru-rhif-y-gwasanaeth-iechyd-gwladol-zig/spec/index.md) |
+| C | [`implementations/c/`](implementations/c/) | [README](implementations/c/README.md) | [spec](implementations/c/spec/index.md) |
+| C++ | [`implementations/cpp/`](implementations/cpp/) | [README](implementations/cpp/README.md) | [spec](implementations/cpp/spec/index.md) |
+| C# | [`implementations/csharp/`](implementations/csharp/) | [README](implementations/csharp/README.md) | [spec](implementations/csharp/spec/index.md) |
+| Elixir | [`implementations/elixir/`](implementations/elixir/) | [README](implementations/elixir/README.md) | [spec](implementations/elixir/spec/index.md) |
+| Go | [`implementations/go/`](implementations/go/) | [README](implementations/go/README.md) | [spec](implementations/go/spec/index.md) |
+| Java | [`implementations/java/`](implementations/java/) | [README](implementations/java/README.md) | [spec](implementations/java/spec/index.md) |
+| JavaScript | [`implementations/javascript/`](implementations/javascript/) | [README](implementations/javascript/README.md) | [spec](implementations/javascript/spec/index.md) |
+| Kotlin | [`implementations/kotlin/`](implementations/kotlin/) | [README](implementations/kotlin/README.md) | [spec](implementations/kotlin/spec/index.md) |
+| PHP | [`implementations/php/`](implementations/php/) | [README](implementations/php/README.md) | [spec](implementations/php/spec/index.md) |
+| Python | [`implementations/python/`](implementations/python/) | [README](implementations/python/README.md) | [spec](implementations/python/spec/index.md) |
+| Ruby | [`implementations/ruby/`](implementations/ruby/) | [README](implementations/ruby/README.md) | [spec](implementations/ruby/spec/index.md) |
+| Rust | [`implementations/rust/`](implementations/rust/) | [README](implementations/rust/README.md) | [spec](implementations/rust/spec/index.md) |
+| Swift | [`implementations/swift/`](implementations/swift/) | [README](implementations/swift/README.md) | [spec](implementations/swift/spec/index.md) |
+| TypeScript | [`implementations/typescript/`](implementations/typescript/) | [README](implementations/typescript/README.md) | [spec](implementations/typescript/spec/index.md) |
+| Zig | [`implementations/zig/`](implementations/zig/) | [README](implementations/zig/README.md) | [spec](implementations/zig/spec/index.md) |
+
+## Repository and ownership
+
+This is the repository [`publicprojects-io/cymru-rhif-y-gwasanaeth-iechyd-gwladol`](https://github.com/publicprojects-io/cymru-rhif-y-gwasanaeth-iechyd-gwladol),
+administered by the `publicprojects-io/cymru-rhif-y-gwasanaeth-iechyd-gwladol-maintainers` team. Its hand-written inputs are `identifier.toml` (names,
+description, references and worked vectors) and `defs/` (the validator in each language and the
+specification's algorithm fragment); everything else is generated from them by the shared
+generator in [`publicprojects-io/identifiers`](https://github.com/publicprojects-io/identifiers).
+Change the inputs, regenerate, and every package and the specification change together.
 
 ## Privacy and security
 
@@ -65,4 +74,4 @@ store, or transmit input, and their errors carry no part of the rejected value.
 
 ## License
 
-MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](../LICENSE.md).
+MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](LICENSE.md).

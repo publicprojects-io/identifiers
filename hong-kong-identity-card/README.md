@@ -29,9 +29,9 @@ issued or belongs to a particular person.
 
 ## Specification
 
-- [Language-neutral specification](../specifications/hong-kong-identity-card-with-specifications/spec/index.md)
-- [Algorithm (pseudocode)](../specifications/hong-kong-identity-card-with-specifications/spec/algorithm.md)
-- [Test vectors (JSON)](../specifications/hong-kong-identity-card-with-specifications/test-vectors.json)
+- [Language-neutral specification](specifications/spec/index.md)
+- [Algorithm (pseudocode)](specifications/spec/algorithm.md)
+- [Test vectors (JSON)](specifications/test-vectors.json)
 - [Hong Kong identity card](https://en.wikipedia.org/wiki/Hong_Kong_identity_card)
 
 ## Implementations
@@ -41,21 +41,30 @@ crate on every input:
 
 | Language | Package | Documentation | Package spec |
 |---|---|---|---|
-| C | [`hong-kong-identity-card-c`](hong-kong-identity-card-c/) | [README](hong-kong-identity-card-c/README.md) | [spec](hong-kong-identity-card-c/spec/index.md) |
-| C++ | [`hong-kong-identity-card-cpp`](hong-kong-identity-card-cpp/) | [README](hong-kong-identity-card-cpp/README.md) | [spec](hong-kong-identity-card-cpp/spec/index.md) |
-| C# | [`hong-kong-identity-card-csharp`](hong-kong-identity-card-csharp/) | [README](hong-kong-identity-card-csharp/README.md) | [spec](hong-kong-identity-card-csharp/spec/index.md) |
-| Elixir | [`hong-kong-identity-card-elixir`](hong-kong-identity-card-elixir/) | [README](hong-kong-identity-card-elixir/README.md) | [spec](hong-kong-identity-card-elixir/spec/index.md) |
-| Go | [`hong-kong-identity-card-go`](hong-kong-identity-card-go/) | [README](hong-kong-identity-card-go/README.md) | [spec](hong-kong-identity-card-go/spec/index.md) |
-| Java | [`hong-kong-identity-card-java`](hong-kong-identity-card-java/) | [README](hong-kong-identity-card-java/README.md) | [spec](hong-kong-identity-card-java/spec/index.md) |
-| JavaScript | [`hong-kong-identity-card-javascript`](hong-kong-identity-card-javascript/) | [README](hong-kong-identity-card-javascript/README.md) | [spec](hong-kong-identity-card-javascript/spec/index.md) |
-| Kotlin | [`hong-kong-identity-card-kotlin`](hong-kong-identity-card-kotlin/) | [README](hong-kong-identity-card-kotlin/README.md) | [spec](hong-kong-identity-card-kotlin/spec/index.md) |
-| PHP | [`hong-kong-identity-card-php`](hong-kong-identity-card-php/) | [README](hong-kong-identity-card-php/README.md) | [spec](hong-kong-identity-card-php/spec/index.md) |
-| Python | [`hong-kong-identity-card-python`](hong-kong-identity-card-python/) | [README](hong-kong-identity-card-python/README.md) | [spec](hong-kong-identity-card-python/spec/index.md) |
-| Ruby | [`hong-kong-identity-card-ruby`](hong-kong-identity-card-ruby/) | [README](hong-kong-identity-card-ruby/README.md) | [spec](hong-kong-identity-card-ruby/spec/index.md) |
-| Rust | [`hong-kong-identity-card-rust`](hong-kong-identity-card-rust/) | [README](hong-kong-identity-card-rust/README.md) | [spec](hong-kong-identity-card-rust/spec/index.md) |
-| Swift | [`hong-kong-identity-card-swift`](hong-kong-identity-card-swift/) | [README](hong-kong-identity-card-swift/README.md) | [spec](hong-kong-identity-card-swift/spec/index.md) |
-| TypeScript | [`hong-kong-identity-card-typescript`](hong-kong-identity-card-typescript/) | [README](hong-kong-identity-card-typescript/README.md) | [spec](hong-kong-identity-card-typescript/spec/index.md) |
-| Zig | [`hong-kong-identity-card-zig`](hong-kong-identity-card-zig/) | [README](hong-kong-identity-card-zig/README.md) | [spec](hong-kong-identity-card-zig/spec/index.md) |
+| C | [`implementations/c/`](implementations/c/) | [README](implementations/c/README.md) | [spec](implementations/c/spec/index.md) |
+| C++ | [`implementations/cpp/`](implementations/cpp/) | [README](implementations/cpp/README.md) | [spec](implementations/cpp/spec/index.md) |
+| C# | [`implementations/csharp/`](implementations/csharp/) | [README](implementations/csharp/README.md) | [spec](implementations/csharp/spec/index.md) |
+| Elixir | [`implementations/elixir/`](implementations/elixir/) | [README](implementations/elixir/README.md) | [spec](implementations/elixir/spec/index.md) |
+| Go | [`implementations/go/`](implementations/go/) | [README](implementations/go/README.md) | [spec](implementations/go/spec/index.md) |
+| Java | [`implementations/java/`](implementations/java/) | [README](implementations/java/README.md) | [spec](implementations/java/spec/index.md) |
+| JavaScript | [`implementations/javascript/`](implementations/javascript/) | [README](implementations/javascript/README.md) | [spec](implementations/javascript/spec/index.md) |
+| Kotlin | [`implementations/kotlin/`](implementations/kotlin/) | [README](implementations/kotlin/README.md) | [spec](implementations/kotlin/spec/index.md) |
+| PHP | [`implementations/php/`](implementations/php/) | [README](implementations/php/README.md) | [spec](implementations/php/spec/index.md) |
+| Python | [`implementations/python/`](implementations/python/) | [README](implementations/python/README.md) | [spec](implementations/python/spec/index.md) |
+| Ruby | [`implementations/ruby/`](implementations/ruby/) | [README](implementations/ruby/README.md) | [spec](implementations/ruby/spec/index.md) |
+| Rust | [`implementations/rust/`](implementations/rust/) | [README](implementations/rust/README.md) | [spec](implementations/rust/spec/index.md) |
+| Swift | [`implementations/swift/`](implementations/swift/) | [README](implementations/swift/README.md) | [spec](implementations/swift/spec/index.md) |
+| TypeScript | [`implementations/typescript/`](implementations/typescript/) | [README](implementations/typescript/README.md) | [spec](implementations/typescript/spec/index.md) |
+| Zig | [`implementations/zig/`](implementations/zig/) | [README](implementations/zig/README.md) | [spec](implementations/zig/spec/index.md) |
+
+## Repository and ownership
+
+This is the repository [`publicprojects-io/hong-kong-identity-card`](https://github.com/publicprojects-io/hong-kong-identity-card),
+administered by the `publicprojects-io/hong-kong-identity-card-maintainers` team. Its hand-written inputs are `identifier.toml` (names,
+description, references and worked vectors) and `defs/` (the validator in each language and the
+specification's algorithm fragment); everything else is generated from them by the shared
+generator in [`publicprojects-io/identifiers`](https://github.com/publicprojects-io/identifiers).
+Change the inputs, regenerate, and every package and the specification change together.
 
 ## Privacy and security
 
@@ -65,4 +74,4 @@ store, or transmit input, and their errors carry no part of the rejected value.
 
 ## License
 
-MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](../LICENSE.md).
+MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](LICENSE.md).

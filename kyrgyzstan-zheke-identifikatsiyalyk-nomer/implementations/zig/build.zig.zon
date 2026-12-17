@@ -1,0 +1,16 @@
+.{
+    .name = .kyrgyzstan_zheke_identifikatsiya,
+    .version = "0.1.0",
+    .fingerprint = 0x7d2ae72dd3be05b8, // Changing this has security and trust implications.
+    .minimum_zig_version = "0.17.1",
+    .dependencies = .{},
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        "spec",
+        "README.md",
+        "LICENSE.md",
+        "LICENSES",
+    },
+}

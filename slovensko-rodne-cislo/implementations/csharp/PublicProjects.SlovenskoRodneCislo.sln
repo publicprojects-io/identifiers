@@ -1,0 +1,31 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PublicProjects.SlovenskoRodneCislo", "src\PublicProjects.SlovenskoRodneCislo\PublicProjects.SlovenskoRodneCislo.csproj", "{A3897F18-8960-579E-A21B-A500B8C1626B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PublicProjects.SlovenskoRodneCislo.Tests", "tests\PublicProjects.SlovenskoRodneCislo.Tests\PublicProjects.SlovenskoRodneCislo.Tests.csproj", "{A9DCC1F7-AD1D-5964-835B-5FDA0A553873}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A3897F18-8960-579E-A21B-A500B8C1626B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A3897F18-8960-579E-A21B-A500B8C1626B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A3897F18-8960-579E-A21B-A500B8C1626B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A3897F18-8960-579E-A21B-A500B8C1626B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A9DCC1F7-AD1D-5964-835B-5FDA0A553873}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A9DCC1F7-AD1D-5964-835B-5FDA0A553873}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A9DCC1F7-AD1D-5964-835B-5FDA0A553873}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A9DCC1F7-AD1D-5964-835B-5FDA0A553873}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1F7212B4-81FB-50F0-A05A-D55FAD81F4D9}
+	EndGlobalSection
+EndGlobal

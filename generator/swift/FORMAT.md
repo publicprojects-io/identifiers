@@ -1,7 +1,7 @@
 # Swift validator definitions
 
-`generator/swift/defs/*.swift` are the Swift twins of `generator/defs/*.rs` (and of
-`generator/go/defs/*.go`): one section per Rust section, same order, same `// ==== name` header.
+`<crate>/defs/swift.swift` are the Swift twins of `<crate>/defs/rust.rs` (and of
+`<crate>/defs/go.go`): one section per Rust section, same order, same `// ==== name` header.
 `generate_swift.py` takes each package's names, documentation, example, compaction note and
 worked examples from the **Rust** def, so the languages cannot drift; from the Swift def it takes
 only the code and the extra tests. The section's code is pasted at file scope after the public
@@ -97,9 +97,9 @@ func testRejectsAWrongCheckDigit() {
 ## Workflow
 
 ```sh
-python3 -I generator/swift/generate_swift.py <def-name>...    # writes <crate>/<crate>-swift/
+python3 -I generator/swift/generate_swift.py <slug-or-crate>...   # writes <crate>/implementations/swift/
 generator/swift/check.sh $(python3 -I generator/lang_common.py swift 1-europe.rs)
-python3 -I generator/difftest_langs.py --lang swift --work swift-1 <def-name>...
+python3 -I generator/difftest_langs.py --lang swift --work swift-1 <slug-or-crate>...
 ```
 
 `check.sh` builds with `-warnings-as-errors`, runs `swift test`, removes `.build`, and checks

@@ -29,9 +29,9 @@ issued or belongs to a particular person.
 
 ## Specification
 
-- [Language-neutral specification](../specifications/indonesia-nomor-induk-kependudukan-with-specifications/spec/index.md)
-- [Algorithm (pseudocode)](../specifications/indonesia-nomor-induk-kependudukan-with-specifications/spec/algorithm.md)
-- [Test vectors (JSON)](../specifications/indonesia-nomor-induk-kependudukan-with-specifications/test-vectors.json)
+- [Language-neutral specification](specifications/spec/index.md)
+- [Algorithm (pseudocode)](specifications/spec/algorithm.md)
+- [Test vectors (JSON)](specifications/test-vectors.json)
 - [Nomor Induk Kependudukan](https://en.wikipedia.org/wiki/National_identification_number#Indonesia)
 
 ## Implementations
@@ -41,21 +41,30 @@ crate on every input:
 
 | Language | Package | Documentation | Package spec |
 |---|---|---|---|
-| C | [`indonesia-nomor-induk-kependudukan-c`](indonesia-nomor-induk-kependudukan-c/) | [README](indonesia-nomor-induk-kependudukan-c/README.md) | [spec](indonesia-nomor-induk-kependudukan-c/spec/index.md) |
-| C++ | [`indonesia-nomor-induk-kependudukan-cpp`](indonesia-nomor-induk-kependudukan-cpp/) | [README](indonesia-nomor-induk-kependudukan-cpp/README.md) | [spec](indonesia-nomor-induk-kependudukan-cpp/spec/index.md) |
-| C# | [`indonesia-nomor-induk-kependudukan-csharp`](indonesia-nomor-induk-kependudukan-csharp/) | [README](indonesia-nomor-induk-kependudukan-csharp/README.md) | [spec](indonesia-nomor-induk-kependudukan-csharp/spec/index.md) |
-| Elixir | [`indonesia-nomor-induk-kependudukan-elixir`](indonesia-nomor-induk-kependudukan-elixir/) | [README](indonesia-nomor-induk-kependudukan-elixir/README.md) | [spec](indonesia-nomor-induk-kependudukan-elixir/spec/index.md) |
-| Go | [`indonesia-nomor-induk-kependudukan-go`](indonesia-nomor-induk-kependudukan-go/) | [README](indonesia-nomor-induk-kependudukan-go/README.md) | [spec](indonesia-nomor-induk-kependudukan-go/spec/index.md) |
-| Java | [`indonesia-nomor-induk-kependudukan-java`](indonesia-nomor-induk-kependudukan-java/) | [README](indonesia-nomor-induk-kependudukan-java/README.md) | [spec](indonesia-nomor-induk-kependudukan-java/spec/index.md) |
-| JavaScript | [`indonesia-nomor-induk-kependudukan-javascript`](indonesia-nomor-induk-kependudukan-javascript/) | [README](indonesia-nomor-induk-kependudukan-javascript/README.md) | [spec](indonesia-nomor-induk-kependudukan-javascript/spec/index.md) |
-| Kotlin | [`indonesia-nomor-induk-kependudukan-kotlin`](indonesia-nomor-induk-kependudukan-kotlin/) | [README](indonesia-nomor-induk-kependudukan-kotlin/README.md) | [spec](indonesia-nomor-induk-kependudukan-kotlin/spec/index.md) |
-| PHP | [`indonesia-nomor-induk-kependudukan-php`](indonesia-nomor-induk-kependudukan-php/) | [README](indonesia-nomor-induk-kependudukan-php/README.md) | [spec](indonesia-nomor-induk-kependudukan-php/spec/index.md) |
-| Python | [`indonesia-nomor-induk-kependudukan-python`](indonesia-nomor-induk-kependudukan-python/) | [README](indonesia-nomor-induk-kependudukan-python/README.md) | [spec](indonesia-nomor-induk-kependudukan-python/spec/index.md) |
-| Ruby | [`indonesia-nomor-induk-kependudukan-ruby`](indonesia-nomor-induk-kependudukan-ruby/) | [README](indonesia-nomor-induk-kependudukan-ruby/README.md) | [spec](indonesia-nomor-induk-kependudukan-ruby/spec/index.md) |
-| Rust | [`indonesia-nomor-induk-kependudukan-rust`](indonesia-nomor-induk-kependudukan-rust/) | [README](indonesia-nomor-induk-kependudukan-rust/README.md) | [spec](indonesia-nomor-induk-kependudukan-rust/spec/index.md) |
-| Swift | [`indonesia-nomor-induk-kependudukan-swift`](indonesia-nomor-induk-kependudukan-swift/) | [README](indonesia-nomor-induk-kependudukan-swift/README.md) | [spec](indonesia-nomor-induk-kependudukan-swift/spec/index.md) |
-| TypeScript | [`indonesia-nomor-induk-kependudukan-typescript`](indonesia-nomor-induk-kependudukan-typescript/) | [README](indonesia-nomor-induk-kependudukan-typescript/README.md) | [spec](indonesia-nomor-induk-kependudukan-typescript/spec/index.md) |
-| Zig | [`indonesia-nomor-induk-kependudukan-zig`](indonesia-nomor-induk-kependudukan-zig/) | [README](indonesia-nomor-induk-kependudukan-zig/README.md) | [spec](indonesia-nomor-induk-kependudukan-zig/spec/index.md) |
+| C | [`implementations/c/`](implementations/c/) | [README](implementations/c/README.md) | [spec](implementations/c/spec/index.md) |
+| C++ | [`implementations/cpp/`](implementations/cpp/) | [README](implementations/cpp/README.md) | [spec](implementations/cpp/spec/index.md) |
+| C# | [`implementations/csharp/`](implementations/csharp/) | [README](implementations/csharp/README.md) | [spec](implementations/csharp/spec/index.md) |
+| Elixir | [`implementations/elixir/`](implementations/elixir/) | [README](implementations/elixir/README.md) | [spec](implementations/elixir/spec/index.md) |
+| Go | [`implementations/go/`](implementations/go/) | [README](implementations/go/README.md) | [spec](implementations/go/spec/index.md) |
+| Java | [`implementations/java/`](implementations/java/) | [README](implementations/java/README.md) | [spec](implementations/java/spec/index.md) |
+| JavaScript | [`implementations/javascript/`](implementations/javascript/) | [README](implementations/javascript/README.md) | [spec](implementations/javascript/spec/index.md) |
+| Kotlin | [`implementations/kotlin/`](implementations/kotlin/) | [README](implementations/kotlin/README.md) | [spec](implementations/kotlin/spec/index.md) |
+| PHP | [`implementations/php/`](implementations/php/) | [README](implementations/php/README.md) | [spec](implementations/php/spec/index.md) |
+| Python | [`implementations/python/`](implementations/python/) | [README](implementations/python/README.md) | [spec](implementations/python/spec/index.md) |
+| Ruby | [`implementations/ruby/`](implementations/ruby/) | [README](implementations/ruby/README.md) | [spec](implementations/ruby/spec/index.md) |
+| Rust | [`implementations/rust/`](implementations/rust/) | [README](implementations/rust/README.md) | [spec](implementations/rust/spec/index.md) |
+| Swift | [`implementations/swift/`](implementations/swift/) | [README](implementations/swift/README.md) | [spec](implementations/swift/spec/index.md) |
+| TypeScript | [`implementations/typescript/`](implementations/typescript/) | [README](implementations/typescript/README.md) | [spec](implementations/typescript/spec/index.md) |
+| Zig | [`implementations/zig/`](implementations/zig/) | [README](implementations/zig/README.md) | [spec](implementations/zig/spec/index.md) |
+
+## Repository and ownership
+
+This is the repository [`publicprojects-io/indonesia-nomor-induk-kependudukan`](https://github.com/publicprojects-io/indonesia-nomor-induk-kependudukan),
+administered by the `publicprojects-io/indonesia-nomor-induk-kependudukan-maintainers` team. Its hand-written inputs are `identifier.toml` (names,
+description, references and worked vectors) and `defs/` (the validator in each language and the
+specification's algorithm fragment); everything else is generated from them by the shared
+generator in [`publicprojects-io/identifiers`](https://github.com/publicprojects-io/identifiers).
+Change the inputs, regenerate, and every package and the specification change together.
 
 ## Privacy and security
 
@@ -65,4 +74,4 @@ store, or transmit input, and their errors carry no part of the rejected value.
 
 ## License
 
-MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](../LICENSE.md).
+MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](LICENSE.md).

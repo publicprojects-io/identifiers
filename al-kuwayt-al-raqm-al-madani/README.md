@@ -29,9 +29,9 @@ issued or belongs to a particular person.
 
 ## Specification
 
-- [Language-neutral specification](../specifications/al-kuwayt-al-raqm-al-madani-with-specifications/spec/index.md)
-- [Algorithm (pseudocode)](../specifications/al-kuwayt-al-raqm-al-madani-with-specifications/spec/algorithm.md)
-- [Test vectors (JSON)](../specifications/al-kuwayt-al-raqm-al-madani-with-specifications/test-vectors.json)
+- [Language-neutral specification](specifications/spec/index.md)
+- [Algorithm (pseudocode)](specifications/spec/algorithm.md)
+- [Test vectors (JSON)](specifications/test-vectors.json)
 - [National identification number](https://en.wikipedia.org/wiki/National_identification_number)
 
 ## Implementations
@@ -41,21 +41,30 @@ crate on every input:
 
 | Language | Package | Documentation | Package spec |
 |---|---|---|---|
-| C | [`al-kuwayt-al-raqm-al-madani-c`](al-kuwayt-al-raqm-al-madani-c/) | [README](al-kuwayt-al-raqm-al-madani-c/README.md) | [spec](al-kuwayt-al-raqm-al-madani-c/spec/index.md) |
-| C++ | [`al-kuwayt-al-raqm-al-madani-cpp`](al-kuwayt-al-raqm-al-madani-cpp/) | [README](al-kuwayt-al-raqm-al-madani-cpp/README.md) | [spec](al-kuwayt-al-raqm-al-madani-cpp/spec/index.md) |
-| C# | [`al-kuwayt-al-raqm-al-madani-csharp`](al-kuwayt-al-raqm-al-madani-csharp/) | [README](al-kuwayt-al-raqm-al-madani-csharp/README.md) | [spec](al-kuwayt-al-raqm-al-madani-csharp/spec/index.md) |
-| Elixir | [`al-kuwayt-al-raqm-al-madani-elixir`](al-kuwayt-al-raqm-al-madani-elixir/) | [README](al-kuwayt-al-raqm-al-madani-elixir/README.md) | [spec](al-kuwayt-al-raqm-al-madani-elixir/spec/index.md) |
-| Go | [`al-kuwayt-al-raqm-al-madani-go`](al-kuwayt-al-raqm-al-madani-go/) | [README](al-kuwayt-al-raqm-al-madani-go/README.md) | [spec](al-kuwayt-al-raqm-al-madani-go/spec/index.md) |
-| Java | [`al-kuwayt-al-raqm-al-madani-java`](al-kuwayt-al-raqm-al-madani-java/) | [README](al-kuwayt-al-raqm-al-madani-java/README.md) | [spec](al-kuwayt-al-raqm-al-madani-java/spec/index.md) |
-| JavaScript | [`al-kuwayt-al-raqm-al-madani-javascript`](al-kuwayt-al-raqm-al-madani-javascript/) | [README](al-kuwayt-al-raqm-al-madani-javascript/README.md) | [spec](al-kuwayt-al-raqm-al-madani-javascript/spec/index.md) |
-| Kotlin | [`al-kuwayt-al-raqm-al-madani-kotlin`](al-kuwayt-al-raqm-al-madani-kotlin/) | [README](al-kuwayt-al-raqm-al-madani-kotlin/README.md) | [spec](al-kuwayt-al-raqm-al-madani-kotlin/spec/index.md) |
-| PHP | [`al-kuwayt-al-raqm-al-madani-php`](al-kuwayt-al-raqm-al-madani-php/) | [README](al-kuwayt-al-raqm-al-madani-php/README.md) | [spec](al-kuwayt-al-raqm-al-madani-php/spec/index.md) |
-| Python | [`al-kuwayt-al-raqm-al-madani-python`](al-kuwayt-al-raqm-al-madani-python/) | [README](al-kuwayt-al-raqm-al-madani-python/README.md) | [spec](al-kuwayt-al-raqm-al-madani-python/spec/index.md) |
-| Ruby | [`al-kuwayt-al-raqm-al-madani-ruby`](al-kuwayt-al-raqm-al-madani-ruby/) | [README](al-kuwayt-al-raqm-al-madani-ruby/README.md) | [spec](al-kuwayt-al-raqm-al-madani-ruby/spec/index.md) |
-| Rust | [`al-kuwayt-al-raqm-al-madani-rust`](al-kuwayt-al-raqm-al-madani-rust/) | [README](al-kuwayt-al-raqm-al-madani-rust/README.md) | [spec](al-kuwayt-al-raqm-al-madani-rust/spec/index.md) |
-| Swift | [`al-kuwayt-al-raqm-al-madani-swift`](al-kuwayt-al-raqm-al-madani-swift/) | [README](al-kuwayt-al-raqm-al-madani-swift/README.md) | [spec](al-kuwayt-al-raqm-al-madani-swift/spec/index.md) |
-| TypeScript | [`al-kuwayt-al-raqm-al-madani-typescript`](al-kuwayt-al-raqm-al-madani-typescript/) | [README](al-kuwayt-al-raqm-al-madani-typescript/README.md) | [spec](al-kuwayt-al-raqm-al-madani-typescript/spec/index.md) |
-| Zig | [`al-kuwayt-al-raqm-al-madani-zig`](al-kuwayt-al-raqm-al-madani-zig/) | [README](al-kuwayt-al-raqm-al-madani-zig/README.md) | [spec](al-kuwayt-al-raqm-al-madani-zig/spec/index.md) |
+| C | [`implementations/c/`](implementations/c/) | [README](implementations/c/README.md) | [spec](implementations/c/spec/index.md) |
+| C++ | [`implementations/cpp/`](implementations/cpp/) | [README](implementations/cpp/README.md) | [spec](implementations/cpp/spec/index.md) |
+| C# | [`implementations/csharp/`](implementations/csharp/) | [README](implementations/csharp/README.md) | [spec](implementations/csharp/spec/index.md) |
+| Elixir | [`implementations/elixir/`](implementations/elixir/) | [README](implementations/elixir/README.md) | [spec](implementations/elixir/spec/index.md) |
+| Go | [`implementations/go/`](implementations/go/) | [README](implementations/go/README.md) | [spec](implementations/go/spec/index.md) |
+| Java | [`implementations/java/`](implementations/java/) | [README](implementations/java/README.md) | [spec](implementations/java/spec/index.md) |
+| JavaScript | [`implementations/javascript/`](implementations/javascript/) | [README](implementations/javascript/README.md) | [spec](implementations/javascript/spec/index.md) |
+| Kotlin | [`implementations/kotlin/`](implementations/kotlin/) | [README](implementations/kotlin/README.md) | [spec](implementations/kotlin/spec/index.md) |
+| PHP | [`implementations/php/`](implementations/php/) | [README](implementations/php/README.md) | [spec](implementations/php/spec/index.md) |
+| Python | [`implementations/python/`](implementations/python/) | [README](implementations/python/README.md) | [spec](implementations/python/spec/index.md) |
+| Ruby | [`implementations/ruby/`](implementations/ruby/) | [README](implementations/ruby/README.md) | [spec](implementations/ruby/spec/index.md) |
+| Rust | [`implementations/rust/`](implementations/rust/) | [README](implementations/rust/README.md) | [spec](implementations/rust/spec/index.md) |
+| Swift | [`implementations/swift/`](implementations/swift/) | [README](implementations/swift/README.md) | [spec](implementations/swift/spec/index.md) |
+| TypeScript | [`implementations/typescript/`](implementations/typescript/) | [README](implementations/typescript/README.md) | [spec](implementations/typescript/spec/index.md) |
+| Zig | [`implementations/zig/`](implementations/zig/) | [README](implementations/zig/README.md) | [spec](implementations/zig/spec/index.md) |
+
+## Repository and ownership
+
+This is the repository [`publicprojects-io/al-kuwayt-al-raqm-al-madani`](https://github.com/publicprojects-io/al-kuwayt-al-raqm-al-madani),
+administered by the `publicprojects-io/al-kuwayt-al-raqm-al-madani-maintainers` team. Its hand-written inputs are `identifier.toml` (names,
+description, references and worked vectors) and `defs/` (the validator in each language and the
+specification's algorithm fragment); everything else is generated from them by the shared
+generator in [`publicprojects-io/identifiers`](https://github.com/publicprojects-io/identifiers).
+Change the inputs, regenerate, and every package and the specification change together.
 
 ## Privacy and security
 
@@ -65,4 +74,4 @@ store, or transmit input, and their errors carry no part of the rejected value.
 
 ## License
 
-MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](../LICENSE.md).
+MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](LICENSE.md).

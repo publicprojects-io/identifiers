@@ -1,0 +1,34 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "cesko-rodne-cislo"
+crate = "cesko-rodne-cislo"
+owner_team = "publicprojects-io/cesko-rodne-cislo-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+    ["710319/2745", "ok"],
+    ["535319/123", "ok"],
+    ["710319/2746", "checksum"],
+    ["711319/2745", "date"],
+    ["710319/123", "structure"],
+    ["71031927", "length"],
+]
+
+[country]
+name = "Česko"
+name_en = "Czech Republic"
+iso = "CZ"
+
+[identifier]
+name = "Rodné číslo (RČ)"
+name_en = "Birth Number / National Identification Number"
+reference_title = "National identification number — Czech Republic"
+reference_url = "https://en.wikipedia.org/wiki/National_identification_number#Czech_Republic"
+description = "Nine- or ten-digit number in the form YYXXDD/SSSC: YY is the last two digits of the year of birth; XX is the month of birth (01–12 for men, 51–62 for women, with +70 used when serial numbers run out); DD is the day; SSS is a serial number; and C is a check digit (omitted for people born before 1 January 1954). A ten-digit number must be divisible by 11."
+where_found = "Birth certificate, national ID card (občanský průkaz), driving licence, and health-insurance card."
+format = "nine or ten digits in the format YYXXDD/SSSC where XX=MM for males and MM+50 for females; the ten-digit form ends in a check digit and is usually divisible by 11."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "validated"
+detail = "validateRodneCislo"

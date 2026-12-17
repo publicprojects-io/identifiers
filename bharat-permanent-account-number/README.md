@@ -29,9 +29,9 @@ issued or belongs to a particular person.
 
 ## Specification
 
-- [Language-neutral specification](../specifications/bharat-permanent-account-number-with-specifications/spec/index.md)
-- [Algorithm (pseudocode)](../specifications/bharat-permanent-account-number-with-specifications/spec/algorithm.md)
-- [Test vectors (JSON)](../specifications/bharat-permanent-account-number-with-specifications/test-vectors.json)
+- [Language-neutral specification](specifications/spec/index.md)
+- [Algorithm (pseudocode)](specifications/spec/algorithm.md)
+- [Test vectors (JSON)](specifications/test-vectors.json)
 - [Permanent account number](https://en.wikipedia.org/wiki/Permanent_account_number)
 
 ## Implementations
@@ -41,21 +41,30 @@ crate on every input:
 
 | Language | Package | Documentation | Package spec |
 |---|---|---|---|
-| C | [`bharat-permanent-account-number-c`](bharat-permanent-account-number-c/) | [README](bharat-permanent-account-number-c/README.md) | [spec](bharat-permanent-account-number-c/spec/index.md) |
-| C++ | [`bharat-permanent-account-number-cpp`](bharat-permanent-account-number-cpp/) | [README](bharat-permanent-account-number-cpp/README.md) | [spec](bharat-permanent-account-number-cpp/spec/index.md) |
-| C# | [`bharat-permanent-account-number-csharp`](bharat-permanent-account-number-csharp/) | [README](bharat-permanent-account-number-csharp/README.md) | [spec](bharat-permanent-account-number-csharp/spec/index.md) |
-| Elixir | [`bharat-permanent-account-number-elixir`](bharat-permanent-account-number-elixir/) | [README](bharat-permanent-account-number-elixir/README.md) | [spec](bharat-permanent-account-number-elixir/spec/index.md) |
-| Go | [`bharat-permanent-account-number-go`](bharat-permanent-account-number-go/) | [README](bharat-permanent-account-number-go/README.md) | [spec](bharat-permanent-account-number-go/spec/index.md) |
-| Java | [`bharat-permanent-account-number-java`](bharat-permanent-account-number-java/) | [README](bharat-permanent-account-number-java/README.md) | [spec](bharat-permanent-account-number-java/spec/index.md) |
-| JavaScript | [`bharat-permanent-account-number-javascript`](bharat-permanent-account-number-javascript/) | [README](bharat-permanent-account-number-javascript/README.md) | [spec](bharat-permanent-account-number-javascript/spec/index.md) |
-| Kotlin | [`bharat-permanent-account-number-kotlin`](bharat-permanent-account-number-kotlin/) | [README](bharat-permanent-account-number-kotlin/README.md) | [spec](bharat-permanent-account-number-kotlin/spec/index.md) |
-| PHP | [`bharat-permanent-account-number-php`](bharat-permanent-account-number-php/) | [README](bharat-permanent-account-number-php/README.md) | [spec](bharat-permanent-account-number-php/spec/index.md) |
-| Python | [`bharat-permanent-account-number-python`](bharat-permanent-account-number-python/) | [README](bharat-permanent-account-number-python/README.md) | [spec](bharat-permanent-account-number-python/spec/index.md) |
-| Ruby | [`bharat-permanent-account-number-ruby`](bharat-permanent-account-number-ruby/) | [README](bharat-permanent-account-number-ruby/README.md) | [spec](bharat-permanent-account-number-ruby/spec/index.md) |
-| Rust | [`bharat-permanent-account-number-rust`](bharat-permanent-account-number-rust/) | [README](bharat-permanent-account-number-rust/README.md) | [spec](bharat-permanent-account-number-rust/spec/index.md) |
-| Swift | [`bharat-permanent-account-number-swift`](bharat-permanent-account-number-swift/) | [README](bharat-permanent-account-number-swift/README.md) | [spec](bharat-permanent-account-number-swift/spec/index.md) |
-| TypeScript | [`bharat-permanent-account-number-typescript`](bharat-permanent-account-number-typescript/) | [README](bharat-permanent-account-number-typescript/README.md) | [spec](bharat-permanent-account-number-typescript/spec/index.md) |
-| Zig | [`bharat-permanent-account-number-zig`](bharat-permanent-account-number-zig/) | [README](bharat-permanent-account-number-zig/README.md) | [spec](bharat-permanent-account-number-zig/spec/index.md) |
+| C | [`implementations/c/`](implementations/c/) | [README](implementations/c/README.md) | [spec](implementations/c/spec/index.md) |
+| C++ | [`implementations/cpp/`](implementations/cpp/) | [README](implementations/cpp/README.md) | [spec](implementations/cpp/spec/index.md) |
+| C# | [`implementations/csharp/`](implementations/csharp/) | [README](implementations/csharp/README.md) | [spec](implementations/csharp/spec/index.md) |
+| Elixir | [`implementations/elixir/`](implementations/elixir/) | [README](implementations/elixir/README.md) | [spec](implementations/elixir/spec/index.md) |
+| Go | [`implementations/go/`](implementations/go/) | [README](implementations/go/README.md) | [spec](implementations/go/spec/index.md) |
+| Java | [`implementations/java/`](implementations/java/) | [README](implementations/java/README.md) | [spec](implementations/java/spec/index.md) |
+| JavaScript | [`implementations/javascript/`](implementations/javascript/) | [README](implementations/javascript/README.md) | [spec](implementations/javascript/spec/index.md) |
+| Kotlin | [`implementations/kotlin/`](implementations/kotlin/) | [README](implementations/kotlin/README.md) | [spec](implementations/kotlin/spec/index.md) |
+| PHP | [`implementations/php/`](implementations/php/) | [README](implementations/php/README.md) | [spec](implementations/php/spec/index.md) |
+| Python | [`implementations/python/`](implementations/python/) | [README](implementations/python/README.md) | [spec](implementations/python/spec/index.md) |
+| Ruby | [`implementations/ruby/`](implementations/ruby/) | [README](implementations/ruby/README.md) | [spec](implementations/ruby/spec/index.md) |
+| Rust | [`implementations/rust/`](implementations/rust/) | [README](implementations/rust/README.md) | [spec](implementations/rust/spec/index.md) |
+| Swift | [`implementations/swift/`](implementations/swift/) | [README](implementations/swift/README.md) | [spec](implementations/swift/spec/index.md) |
+| TypeScript | [`implementations/typescript/`](implementations/typescript/) | [README](implementations/typescript/README.md) | [spec](implementations/typescript/spec/index.md) |
+| Zig | [`implementations/zig/`](implementations/zig/) | [README](implementations/zig/README.md) | [spec](implementations/zig/spec/index.md) |
+
+## Repository and ownership
+
+This is the repository [`publicprojects-io/bharat-permanent-account-number`](https://github.com/publicprojects-io/bharat-permanent-account-number),
+administered by the `publicprojects-io/bharat-permanent-account-number-maintainers` team. Its hand-written inputs are `identifier.toml` (names,
+description, references and worked vectors) and `defs/` (the validator in each language and the
+specification's algorithm fragment); everything else is generated from them by the shared
+generator in [`publicprojects-io/identifiers`](https://github.com/publicprojects-io/identifiers).
+Change the inputs, regenerate, and every package and the specification change together.
 
 ## Privacy and security
 
@@ -65,4 +74,4 @@ store, or transmit input, and their errors carry no part of the rejected value.
 
 ## License
 
-MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](../LICENSE.md).
+MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](LICENSE.md).

@@ -1,0 +1,31 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PublicProjects.SakartveloPiradiNomeri", "src\PublicProjects.SakartveloPiradiNomeri\PublicProjects.SakartveloPiradiNomeri.csproj", "{2448895E-F4F5-549B-975B-7E81226EE205}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PublicProjects.SakartveloPiradiNomeri.Tests", "tests\PublicProjects.SakartveloPiradiNomeri.Tests\PublicProjects.SakartveloPiradiNomeri.Tests.csproj", "{C330CC8C-557A-5120-BBBD-494FCC97AF7A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2448895E-F4F5-549B-975B-7E81226EE205}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2448895E-F4F5-549B-975B-7E81226EE205}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2448895E-F4F5-549B-975B-7E81226EE205}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2448895E-F4F5-549B-975B-7E81226EE205}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C330CC8C-557A-5120-BBBD-494FCC97AF7A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C330CC8C-557A-5120-BBBD-494FCC97AF7A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C330CC8C-557A-5120-BBBD-494FCC97AF7A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C330CC8C-557A-5120-BBBD-494FCC97AF7A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {450CC4D4-C0C8-5ADC-A2FB-3F8CF8A00A6A}
+	EndGlobalSection
+EndGlobal

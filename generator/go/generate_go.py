@@ -21,7 +21,7 @@ import lang_common as lc  # noqa: E402
 from lang_common import rs  # noqa: E402
 
 GO_VERSION = "1.22"
-MODULE = "github.com/publicprojects-io/{name}"
+MODULE = "github.com/publicprojects-io/{name}/implementations/go"
 
 
 def s(v):
@@ -87,7 +87,7 @@ def readme_snippet(c, body, output):
     return f'''package main
 
 import (
-{imports}	{c.lib} "{MODULE.format(name=c.pkg)}"
+{imports}	{c.lib} "{MODULE.format(name=c.crate)}"
 )
 
 func main() {{
@@ -99,7 +99,7 @@ func main() {{
 
 def lang(c):
     ty, p = c.ty, c.lib
-    mod = MODULE.format(name=c.pkg)
+    mod = MODULE.format(name=c.crate)
     return {
         "lang": "Go",
         "fence": "go",
@@ -451,13 +451,13 @@ def main():
         c.pkg = f"{c.crate}-with-go"
         out = lc.package_dir(c.crate, "go")
         L = lang(c)
-        lc.write(out / "go.mod", f"module {MODULE.format(name=c.pkg)}\n\ngo {GO_VERSION}\n")
+        lc.write(out / "go.mod", f"module {MODULE.format(name=c.crate)}\n\ngo {GO_VERSION}\n")
         lc.write(out / f"{c.lib}.go", source(c, defs[name], helpers, order))
         lc.write(out / f"{c.lib}_test.go", tests(c, defs[name]))
         lc.write(out / "example_test.go", example_tests(c))
         lc.write(out / "README.md", lc.readme(c, L))
         lc.write(out / "spec" / "index.md", lc.spec(c, L))
-        lc.write(out / ".github" / "workflows" / "ci.yml", lc.ci_workflow("go"))
+        lc.write_ci(out, "go")
         lc.copy_license(out)
         subprocess.run(["gofmt", "-w", str(out)], check=True)
         count += 1

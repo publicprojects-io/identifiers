@@ -29,9 +29,9 @@ issued or belongs to a particular person.
 
 ## Specification
 
-- [Language-neutral specification](../specifications/argentina-codigo-unico-de-identificacion-laboral-with-specifications/spec/index.md)
-- [Algorithm (pseudocode)](../specifications/argentina-codigo-unico-de-identificacion-laboral-with-specifications/spec/algorithm.md)
-- [Test vectors (JSON)](../specifications/argentina-codigo-unico-de-identificacion-laboral-with-specifications/test-vectors.json)
+- [Language-neutral specification](specifications/spec/index.md)
+- [Algorithm (pseudocode)](specifications/spec/algorithm.md)
+- [Test vectors (JSON)](specifications/test-vectors.json)
 - [Código Único de Identificación Laboral](https://en.wikipedia.org/wiki/C%C3%B3digo_%C3%9Anico_de_Identificaci%C3%B3n_Laboral)
 
 ## Implementations
@@ -41,21 +41,30 @@ crate on every input:
 
 | Language | Package | Documentation | Package spec |
 |---|---|---|---|
-| C | [`argentina-codigo-unico-de-identificacion-laboral-c`](argentina-codigo-unico-de-identificacion-laboral-c/) | [README](argentina-codigo-unico-de-identificacion-laboral-c/README.md) | [spec](argentina-codigo-unico-de-identificacion-laboral-c/spec/index.md) |
-| C++ | [`argentina-codigo-unico-de-identificacion-laboral-cpp`](argentina-codigo-unico-de-identificacion-laboral-cpp/) | [README](argentina-codigo-unico-de-identificacion-laboral-cpp/README.md) | [spec](argentina-codigo-unico-de-identificacion-laboral-cpp/spec/index.md) |
-| C# | [`argentina-codigo-unico-de-identificacion-laboral-csharp`](argentina-codigo-unico-de-identificacion-laboral-csharp/) | [README](argentina-codigo-unico-de-identificacion-laboral-csharp/README.md) | [spec](argentina-codigo-unico-de-identificacion-laboral-csharp/spec/index.md) |
-| Elixir | [`argentina-codigo-unico-de-identificacion-laboral-elixir`](argentina-codigo-unico-de-identificacion-laboral-elixir/) | [README](argentina-codigo-unico-de-identificacion-laboral-elixir/README.md) | [spec](argentina-codigo-unico-de-identificacion-laboral-elixir/spec/index.md) |
-| Go | [`argentina-codigo-unico-de-identificacion-laboral-go`](argentina-codigo-unico-de-identificacion-laboral-go/) | [README](argentina-codigo-unico-de-identificacion-laboral-go/README.md) | [spec](argentina-codigo-unico-de-identificacion-laboral-go/spec/index.md) |
-| Java | [`argentina-codigo-unico-de-identificacion-laboral-java`](argentina-codigo-unico-de-identificacion-laboral-java/) | [README](argentina-codigo-unico-de-identificacion-laboral-java/README.md) | [spec](argentina-codigo-unico-de-identificacion-laboral-java/spec/index.md) |
-| JavaScript | [`argentina-codigo-unico-de-identificacion-laboral-javascript`](argentina-codigo-unico-de-identificacion-laboral-javascript/) | [README](argentina-codigo-unico-de-identificacion-laboral-javascript/README.md) | [spec](argentina-codigo-unico-de-identificacion-laboral-javascript/spec/index.md) |
-| Kotlin | [`argentina-codigo-unico-de-identificacion-laboral-kotlin`](argentina-codigo-unico-de-identificacion-laboral-kotlin/) | [README](argentina-codigo-unico-de-identificacion-laboral-kotlin/README.md) | [spec](argentina-codigo-unico-de-identificacion-laboral-kotlin/spec/index.md) |
-| PHP | [`argentina-codigo-unico-de-identificacion-laboral-php`](argentina-codigo-unico-de-identificacion-laboral-php/) | [README](argentina-codigo-unico-de-identificacion-laboral-php/README.md) | [spec](argentina-codigo-unico-de-identificacion-laboral-php/spec/index.md) |
-| Python | [`argentina-codigo-unico-de-identificacion-laboral-python`](argentina-codigo-unico-de-identificacion-laboral-python/) | [README](argentina-codigo-unico-de-identificacion-laboral-python/README.md) | [spec](argentina-codigo-unico-de-identificacion-laboral-python/spec/index.md) |
-| Ruby | [`argentina-codigo-unico-de-identificacion-laboral-ruby`](argentina-codigo-unico-de-identificacion-laboral-ruby/) | [README](argentina-codigo-unico-de-identificacion-laboral-ruby/README.md) | [spec](argentina-codigo-unico-de-identificacion-laboral-ruby/spec/index.md) |
-| Rust | [`argentina-codigo-unico-de-identificacion-laboral-rust`](argentina-codigo-unico-de-identificacion-laboral-rust/) | [README](argentina-codigo-unico-de-identificacion-laboral-rust/README.md) | [spec](argentina-codigo-unico-de-identificacion-laboral-rust/spec/index.md) |
-| Swift | [`argentina-codigo-unico-de-identificacion-laboral-swift`](argentina-codigo-unico-de-identificacion-laboral-swift/) | [README](argentina-codigo-unico-de-identificacion-laboral-swift/README.md) | [spec](argentina-codigo-unico-de-identificacion-laboral-swift/spec/index.md) |
-| TypeScript | [`argentina-codigo-unico-de-identificacion-laboral-typescript`](argentina-codigo-unico-de-identificacion-laboral-typescript/) | [README](argentina-codigo-unico-de-identificacion-laboral-typescript/README.md) | [spec](argentina-codigo-unico-de-identificacion-laboral-typescript/spec/index.md) |
-| Zig | [`argentina-codigo-unico-de-identificacion-laboral-zig`](argentina-codigo-unico-de-identificacion-laboral-zig/) | [README](argentina-codigo-unico-de-identificacion-laboral-zig/README.md) | [spec](argentina-codigo-unico-de-identificacion-laboral-zig/spec/index.md) |
+| C | [`implementations/c/`](implementations/c/) | [README](implementations/c/README.md) | [spec](implementations/c/spec/index.md) |
+| C++ | [`implementations/cpp/`](implementations/cpp/) | [README](implementations/cpp/README.md) | [spec](implementations/cpp/spec/index.md) |
+| C# | [`implementations/csharp/`](implementations/csharp/) | [README](implementations/csharp/README.md) | [spec](implementations/csharp/spec/index.md) |
+| Elixir | [`implementations/elixir/`](implementations/elixir/) | [README](implementations/elixir/README.md) | [spec](implementations/elixir/spec/index.md) |
+| Go | [`implementations/go/`](implementations/go/) | [README](implementations/go/README.md) | [spec](implementations/go/spec/index.md) |
+| Java | [`implementations/java/`](implementations/java/) | [README](implementations/java/README.md) | [spec](implementations/java/spec/index.md) |
+| JavaScript | [`implementations/javascript/`](implementations/javascript/) | [README](implementations/javascript/README.md) | [spec](implementations/javascript/spec/index.md) |
+| Kotlin | [`implementations/kotlin/`](implementations/kotlin/) | [README](implementations/kotlin/README.md) | [spec](implementations/kotlin/spec/index.md) |
+| PHP | [`implementations/php/`](implementations/php/) | [README](implementations/php/README.md) | [spec](implementations/php/spec/index.md) |
+| Python | [`implementations/python/`](implementations/python/) | [README](implementations/python/README.md) | [spec](implementations/python/spec/index.md) |
+| Ruby | [`implementations/ruby/`](implementations/ruby/) | [README](implementations/ruby/README.md) | [spec](implementations/ruby/spec/index.md) |
+| Rust | [`implementations/rust/`](implementations/rust/) | [README](implementations/rust/README.md) | [spec](implementations/rust/spec/index.md) |
+| Swift | [`implementations/swift/`](implementations/swift/) | [README](implementations/swift/README.md) | [spec](implementations/swift/spec/index.md) |
+| TypeScript | [`implementations/typescript/`](implementations/typescript/) | [README](implementations/typescript/README.md) | [spec](implementations/typescript/spec/index.md) |
+| Zig | [`implementations/zig/`](implementations/zig/) | [README](implementations/zig/README.md) | [spec](implementations/zig/spec/index.md) |
+
+## Repository and ownership
+
+This is the repository [`publicprojects-io/argentina-codigo-unico-de-identificacion-laboral`](https://github.com/publicprojects-io/argentina-codigo-unico-de-identificacion-laboral),
+administered by the `publicprojects-io/argentina-codigo-unico-de-identificacion-laboral-maintainers` team. Its hand-written inputs are `identifier.toml` (names,
+description, references and worked vectors) and `defs/` (the validator in each language and the
+specification's algorithm fragment); everything else is generated from them by the shared
+generator in [`publicprojects-io/identifiers`](https://github.com/publicprojects-io/identifiers).
+Change the inputs, regenerate, and every package and the specification change together.
 
 ## Privacy and security
 
@@ -65,4 +74,4 @@ store, or transmit input, and their errors carry no part of the rejected value.
 
 ## License
 
-MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](../LICENSE.md).
+MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](LICENSE.md).

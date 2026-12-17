@@ -1,0 +1,37 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "united-states-social-security-number"
+crate = "united-states-social-security-number"
+owner_team = "publicprojects-io/united-states-social-security-number-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+    ["123-45-6789", "ok"],
+    ["899-99-9999", "ok"],
+    ["000-12-3456", "structure"],
+    ["666-12-3456", "structure"],
+    ["900-12-3456", "structure"],
+    ["123-00-6789", "structure"],
+    ["123-45-0000", "structure"],
+    ["123-45-678", "length"],
+    ["123-45-678x", "characters"],
+]
+
+[country]
+name = "United States"
+name_en = "United States"
+iso = "US"
+
+[identifier]
+name = "Social Security Number (SSN)"
+name_en = "Social Security Number (SSN)"
+reference_title = "Social Security number"
+reference_url = "https://en.wikipedia.org/wiki/Social_Security_number"
+description = "Nine-digit number in XXX-XX-XXXX format issued by the Social Security Administration since 1936 to track workers' earnings; randomised since 2011. Now a de facto national identifier in the United States."
+where_found = "Social Security card, W-2 forms, tax returns (IRS Form 1040), payslips, and the SSA \"my Social Security\" portal."
+format = "9 digits written XXX-XX-XXXX (3-digit area, 2-digit group, 4-digit serial); no published check digit."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "validated"
+detail = "validateUnitedStatesSocialSecurityNumber"

@@ -1,6 +1,0 @@
-*.gem
-/pkg/
-/.yardoc/
-/doc/
-/coverage/
-Gemfile.lock

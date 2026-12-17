@@ -15,10 +15,10 @@ if [ "${1:-}" = "--one" ]; then
     log=$(mktemp)
     if (cd "$pkg" && mvn -q -B verify >"$log" 2>&1); then
         status=0
-        printf 'OK %s\n' "$(basename "$pkg")"
+        printf 'OK %s\n' "$pkg"
     else
         status=1
-        printf 'FAIL %s\n%s\n' "$(basename "$pkg")" "$(grep -E "ERROR|FAIL|expected" "$log" | head -25)"
+        printf 'FAIL %s\n%s\n' "$pkg" "$(grep -E "ERROR|FAIL|expected" "$log" | head -25)"
     fi
     rm -f "$log"; rm -rf "$pkg/target"
     exit $status

@@ -36,7 +36,7 @@ def escape(s):
 def cases_for(only):
     info = rs.load_metadata()
     defs = rs.load_defs()
-    vectors = json.loads((rs.HERE / "vectors.json").read_text(encoding="utf-8"))
+    vectors = rs.load_vectors()
     status = rs.load_status()
     helpers, order = rs.load_helpers()
     rng = random.Random(20261130)
@@ -436,7 +436,7 @@ def run_go(crates):
     work = WORK / "go"
     work.mkdir(parents=True, exist_ok=True)
     present = [c for c in crates if lc.package_dir(c, "go", ROOT).exists()]
-    mods = [(c, f"github.com/publicprojects-io/{c}-with-go", c.replace("-", "_")) for c in present]
+    mods = [(c, f"github.com/publicprojects-io/{c}/implementations/go", c.replace("-", "_")) for c in present]
     imports = "\n".join(f'\t{lib} "{mod}"' for _, mod, lib in mods)
     arms = "\n".join(f'\tcase "{c}":\n\t\treturn kind({lib}.Validate(input)), {lib}.Compact(input)' for c, _, lib in mods)
     (work / "main.go").write_text(GO_MAIN.replace("__IMPORTS__", imports).replace("__ARMS__", arms), encoding="utf-8")

@@ -1,0 +1,75 @@
+{
+  "identifier": "iran-kod-e-melli",
+  "crate": "iran-kod-e-melli",
+  "version": "0.1.0",
+  "kinds": {
+    "Characters": "characters that cannot appear in this identifier",
+    "Length": "the wrong number of characters",
+    "Checksum": "the check digit or check letter does not match",
+    "Date": "an embedded date that is not a real calendar date",
+    "Structure": "a structural rule of the scheme is broken"
+  },
+  "vectors": [
+    {
+      "id": "TV-1",
+      "input": "0499370899",
+      "expected": "Ok",
+      "compact": "0499370899"
+    },
+    {
+      "id": "TV-2",
+      "input": "0499370898",
+      "expected": "Checksum",
+      "compact": "0499370898"
+    },
+    {
+      "id": "TV-3",
+      "input": "1111111111",
+      "expected": "Structure",
+      "compact": "1111111111"
+    },
+    {
+      "id": "TV-4",
+      "input": "049937089",
+      "expected": "Length",
+      "compact": "049937089"
+    },
+    {
+      "id": "TV-5",
+      "input": "049937089x",
+      "expected": "Characters",
+      "compact": "049937089x"
+    },
+    {
+      "id": "TV-6",
+      "input": "0499370090",
+      "expected": "Ok",
+      "compact": "0499370090"
+    },
+    {
+      "id": "TV-7",
+      "input": "0499370041",
+      "expected": "Ok",
+      "compact": "0499370041"
+    },
+    {
+      "id": "TV-8",
+      "input": "0499370890",
+      "expected": "Checksum",
+      "compact": "0499370890"
+    },
+    {
+      "id": "TV-9",
+      "input": "§499370899",
+      "expected": "Characters",
+      "compact": "§499370899"
+    }
+  ],
+  "compact_vectors": [
+    {
+      "id": "CV-1",
+      "input": "0499370899",
+      "compact": "0499370899"
+    }
+  ]
+}

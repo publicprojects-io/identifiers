@@ -1,0 +1,33 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "nederland-burgerservice-nummer"
+crate = "nederland-burgerservice-nummer"
+owner_team = "publicprojects-io/nederland-burgerservice-nummer-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+    ["111222333", "ok"],
+    ["111222334", "checksum"],
+    ["000000000", "checksum"],
+    ["11122233", "length"],
+    ["11122233a", "characters"],
+]
+
+[country]
+name = "Nederland"
+name_en = "Netherlands"
+iso = "NL"
+
+[identifier]
+name = "Burgerservicenummer (BSN)"
+name_en = "Citizen Service Number (BSN)"
+reference_title = "Burgerservicenummer"
+reference_url = "https://en.wikipedia.org/wiki/Burgerservicenummer"
+description = "Nine-digit citizen service number issued through the Personal Records Database (Basisregistratie Personen, BRP); introduced in 2007, validated with a variant of the eleven-test (Luhn-style) algorithm, and required for all dealings with the Dutch government."
+where_found = "Dutch passport, identity card (Nederlandse identiteitskaart), driving licence, payslips, tax correspondence, and the DigiD-protected MijnOverheid portal."
+format = "9-digit number issued via the Personal Records Database (BRP); validated with a variant of the eleven-test (Luhn) algorithm."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "validated"
+detail = "validateNederlandBurgerservicenummer"

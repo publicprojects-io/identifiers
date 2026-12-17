@@ -3,8 +3,10 @@
 
 Writes:
   README.md                 Repository overview, 15-language matrix, workflow, identifier index
-  specifications/README.md  Overview and index of all language-neutral specifications
-  <crate>/README.md         Per-identifier hub linking to all 15 language packages and the spec
+  <crate>/README.md         Per-identifier hub (the README of the identifier's own repository),
+                            linking to its 15 language packages and its specification
+
+With IDENTIFIERS_ROOT set to one identifier's repository, writes only that repository's README.md.
 
 Usage: python3 -I generator/generate_readmes.py
 """
@@ -46,7 +48,7 @@ def load_contexts():
     status = rs.load_status()
     formats = rs.load_formats()
     defs = rs.load_defs()
-    vectors = json.loads((rs.HERE / "vectors.json").read_text(encoding="utf-8"))
+    vectors = rs.load_vectors()
     helpers, order = rs.load_helpers()
     ctxs = []
     for slug in sorted(info):
@@ -63,8 +65,8 @@ def root_readme(ctxs):
     n_langs = len(LANG_META)
     n_check = sum(1 for c in ctxs if c.has_check)
     lang_table = rs.md_table(
-        ["Language", "Directory suffix", "Generator", "Checker", "Differential test"],
-        [[label, f"`-{suffix}`", gen, chk, dt] for suffix, label, gen, chk, dt in LANG_META],
+        ["Language", "Package directory", "Generator", "Checker", "Differential test"],
+        [[label, f"`implementations/{suffix}/`", gen, chk, dt] for suffix, label, gen, chk, dt in LANG_META],
     )
     id_table = rs.md_table(
         ["Identifier", "Country", "Name", "Validation", "Specification"],
@@ -74,7 +76,7 @@ def root_readme(ctxs):
                 rs.country_display(c.info),
                 c.info["name_en"],
                 "check digit" if c.has_check else "format and date only",
-                f"[spec](specifications/{c.crate}-with-specifications/spec/index.md)",
+                f"[spec]({c.crate}/specifications/spec/index.md)",
             ]
             for c in ctxs
         ],
@@ -91,8 +93,11 @@ result for every input — verified by differential testing against the Rust ref
 
 ## Design principles
 
+- **One owner per identifier.** Each identifier directory is the content of that identifier's own
+  repository, `publicprojects-io/<identifier>`: its inputs (`identifier.toml`, `defs/`), its
+  {n_langs} language packages and its specification, administered by its own owner team.
 - **Specification first.** Each identifier has a language-neutral specification in
-  [`specifications/`](specifications/) with RFC 2119 requirements, step-by-step pseudocode,
+  `<identifier>/specifications/` with RFC 2119 requirements, step-by-step pseudocode,
   traceability tables, and machine-readable `test-vectors.json`, plus a tailored `spec/index.md`
   inside every language package.
 - **Uniform, small API.** Every package provides `validate`, `is_valid`, `compact` (separator
@@ -113,18 +118,24 @@ result for every input — verified by differential testing against the Rust ref
 
 ## Repository layout
 
+Each `<identifier>/` directory is exactly what that identifier's own repository holds.
+
 ```text
 .
-├── <identifier>/
-│   ├── README.md                    # Overview and links to all {n_langs} language packages
-│   ├── <identifier>-c/              # Standalone C11 package
-│   ├── <identifier>-cpp/            # Standalone C++17 header-only package
-│   ├── ...                          # One standalone package per language ({n_langs} total)
-│   └── <identifier>-zig/            # Standalone Zig package
-├── specifications/
-│   ├── README.md                    # Index of all {n_ids} language-neutral specifications
-│   └── <identifier>-with-specifications/
-├── generator/                       # Code, spec, test, and README generators and checkers
+├── <identifier>/                    # publicprojects-io/<identifier>, owned by its owner team
+│   ├── identifier.toml              # hand-written: metadata, owner team, worked vectors
+│   ├── defs/                        # hand-written: the validator in each language
+│   │   ├── rust.rs  python.py  …    # one file per language ({n_langs} in all)
+│   │   └── algorithm.md             # the specification's algorithm fragment
+│   ├── README.md                    # generated: overview and links
+│   ├── implementations/             # generated: one standalone package per language
+│   │   ├── c/  cpp/  csharp/  …
+│   │   └── zig/
+│   ├── specifications/              # generated: the language-neutral specification
+│   ├── .github/workflows/           # generated: one CI workflow per package
+│   ├── LICENSE.md
+│   └── LICENSES/
+├── generator/                       # shared generators, helpers, templates and checkers
 ├── LICENSE.md
 └── LICENSES/
 ```
@@ -135,12 +146,12 @@ result for every input — verified by differential testing against the Rust ref
 
 ## Working with this repository
 
-All packages, specifications, and navigation READMEs are generated from the definitions in
-[`generator/`](generator/). See [`generator/README.md`](generator/README.md) for the full
-developer guide.
+All packages, specifications, and navigation READMEs are generated by
+[`generator/`](generator/) from each identifier's `identifier.toml` and `defs/`. See
+[`generator/README.md`](generator/README.md) for the full developer guide.
 
 ```sh
-# Regenerate all 15 languages, specifications, and READMEs (or specific slugs/def-names)
+# Regenerate all 15 languages, specifications, and READMEs (or specific slugs/crates)
 generator/regenerate_all.sh [slug-or-def-name ...]
 
 # Fast verification: generator tests, specifications, and 15-language differential tests
@@ -151,11 +162,11 @@ generator/check_all.sh
 
 # Generator invariant tests and targeted per-language checks
 python3 -I generator/test_generators.py
-generator/check_rust.sh united-states-social-security-number/united-states-social-security-number-rust
-generator/go/check.sh */*-go
-generator/specifications/check.sh specifications/*-with-specifications
+generator/check_rust.sh united-states-social-security-number/implementations/rust
+generator/go/check.sh */implementations/go
+generator/specifications/check.sh
 
-# Sync standalone packages and monorepo README to the Public Projects monorepo
+# Sync every identifier directory and the monorepo README to the Public Projects monorepo
 generator/sync-langs-to-monorepo.sh
 ```
 
@@ -169,77 +180,20 @@ generator/sync-langs-to-monorepo.sh
 """
 
 
-def specifications_readme(ctxs):
-    table = rs.md_table(
-        ["Specification", "Country", "Identifier", "Validation", "Test vectors"],
-        [
-            [
-                f"[`{c.crate}-with-specifications`]({c.crate}-with-specifications/spec/index.md)",
-                rs.country_display(c.info),
-                c.info["name_en"],
-                "check digit" if c.has_check else "format and date only",
-                f"[JSON]({c.crate}-with-specifications/test-vectors.json)",
-            ]
-            for c in ctxs
-        ],
-    )
-    return f"""# National Personal Identifier Specifications
-
-Language-neutral, implementation-ready specifications for all **{len(ctxs)} national personal
-identifiers**.
-
-Each `<identifier>-with-specifications/` directory holds no code. It is the single specification
-contract from which every language implementation is built and verified:
-
-| File | Purpose |
-|---|---|
-| `README.md` | Package overview, implementation guide, and links to all 15 language packages. |
-| `spec/index.md` | Entry point: summary, reading order, and conformance criteria. |
-| `spec/identifier.md` | Country, ISO 3166 code, native name, description, where it is found, and references. |
-| `spec/format.md` | Written format and `compact` normalization rules. |
-| `spec/requirements.md` | Numbered, testable requirements in RFC 2119 language with stable IDs. |
-| `spec/algorithm.md` | Step-by-step validation algorithm in language-neutral pseudocode. |
-| `spec/test-vectors.md` | Worked examples and compact examples in Markdown. |
-| `spec/traceability.md` | Mapping from each requirement ID to the vectors or inspections that verify it. |
-| `spec/glossary.md` | Definitions of terms used across the specification. |
-| `spec/decisions.md` | Architecture decision records (ADRs) for the scheme and family. |
-| `spec/change-workflow.md` | Process for updating the specification and all implementations together. |
-| `test-vectors.json` | Machine-readable test vectors matching `spec/test-vectors.md`. |
-
-## Regenerate and check
-
-```sh
-python3 -I generator/specifications/generate_specifications.py
-generator/specifications/check.sh specifications/*-with-specifications
-```
-
-`check.sh` validates YAML front matter, internal links and anchors, Markdown tables, algorithm
-fragment completeness, consistency between `test-vectors.json` and `spec/test-vectors.md`, and
-verifies every vector against the Rust reference crates.
-
-## Specifications
-
-{table}
-
-## License
-
-{rs.LICENSE.replace(" OR ", ", ")}; see [LICENSE.md](../LICENSE.md).
-"""
-
-
 def identifier_readme(c):
     i = c.info
+    owner = rs.load_identifiers()[c.slug][1].get("owner_team", "")
     impl_rows = []
     for suffix, label, _ in lc.LANGUAGES:
-        pkg_name = f"{c.crate}-{suffix}"
+        pkg = f"implementations/{suffix}"
         impl_rows.append([
             label,
-            f"[`{pkg_name}`]({pkg_name}/)",
-            f"[README]({pkg_name}/README.md)",
-            f"[spec]({pkg_name}/spec/index.md)",
+            f"[`{pkg}/`]({pkg}/)",
+            f"[README]({pkg}/README.md)",
+            f"[spec]({pkg}/spec/index.md)",
         ])
     impl_table = rs.md_table(["Language", "Package", "Documentation", "Package spec"], impl_rows)
-    spec_dir = f"../specifications/{c.crate}-with-specifications"
+    spec_dir = "specifications"
     return f"""# {i['name_en']} ({i['country_en']})
 
 Validate the **{i['name_en']}** of **{i['country_en']}**{rs.native_clause(i, trailing_dash=False)} across
@@ -283,6 +237,15 @@ crate on every input:
 
 {impl_table}
 
+## Repository and ownership
+
+This is the repository [`publicprojects-io/{c.crate}`]({rs.REPOSITORY.format(crate=c.crate)}),
+administered by the `{owner}` team. Its hand-written inputs are `identifier.toml` (names,
+description, references and worked vectors) and `defs/` (the validator in each language and the
+specification's algorithm fragment); everything else is generated from them by the shared
+generator in [`publicprojects-io/identifiers`](https://github.com/publicprojects-io/identifiers).
+Change the inputs, regenerate, and every package and the specification change together.
+
 ## Privacy and security
 
 A national identifier is personal data. Validate it at the point of entry, store it only where
@@ -291,7 +254,7 @@ store, or transmit input, and their errors carry no part of the rejected value.
 
 ## License
 
-{rs.LICENSE.replace(" OR ", ", ")}; see [LICENSE.md](../LICENSE.md).
+{rs.LICENSE.replace(" OR ", ", ")}; see [LICENSE.md](LICENSE.md).
 """
 
 
@@ -302,18 +265,18 @@ def monorepo_readme(ctxs):
     n_pkgs = n_ids * n_langs
     n_specs = n_ids
     n_check = sum(1 for c in ctxs if c.has_check)
-    suffix_rows = [[label, f"`<identifier>-with-{suffix}/`"] for suffix, label, _, _, _ in LANG_META]
-    suffix_rows.append(["Specifications (language-neutral)", "`<identifier>-with-specifications/`"])
+    suffix_rows = [[label, f"`<identifier>/implementations/{suffix}/`"] for suffix, label, _, _, _ in LANG_META]
+    suffix_rows.append(["Specifications (language-neutral)", "`<identifier>/specifications/`"])
     suffix_table = rs.md_table(["Target", "Directory pattern"], suffix_rows)
     lang_links_order = [s for s, _, _, _, _ in LANG_META]
     id_rows = []
     for c in ctxs:
         pkg_links = " · ".join([
-            f"[spec]({c.crate}-with-specifications/spec/index.md)",
-            *[f"[{s}]({c.crate}-with-{s}/)" for s in lang_links_order],
+            f"[spec]({c.crate}/specifications/spec/index.md)",
+            *[f"[{s}]({c.crate}/implementations/{s}/)" for s in lang_links_order],
         ])
         id_rows.append([
-            f"`{c.crate}`",
+            f"[`{c.crate}`]({c.crate}/)",
             rs.country_display(c.info),
             c.info["name_en"],
             "check digit" if c.has_check else "format and date only",
@@ -329,13 +292,14 @@ Public Projects: public open source for the global good.
 This repository hosts standalone validation packages and language-neutral specifications for
 **{n_ids} national personal identifiers** across **{n_langs} programming languages** ({n_pkgs:,}
 language packages plus {n_specs} specification packages — {n_pkgs + n_specs:,} standalone
-directories in all).
+packages in all), one directory per identifier.
 
-All `*-with-*` directories and this index are generated and synced from the
-`publicprojects-io/identifiers` source repository (`generator/sync-langs-to-monorepo.sh`):
+Every identifier directory and this index are synced from the `publicprojects-io/identifiers`
+source repository (`generator/sync-langs-to-monorepo.sh`). Each identifier directory is also its
+own repository, `publicprojects-io/<identifier>`, administered by that identifier's owner team:
 
 - **Specification first.** Each identifier has a language-neutral specification in
-  `<identifier>-with-specifications/` (`spec/index.md`, `spec/requirements.md`,
+  `<identifier>/specifications/` (`spec/index.md`, `spec/requirements.md`,
   `spec/algorithm.md`, `test-vectors.json`) and a tailored `spec/index.md` inside every package.
 - **Standalone with zero runtime dependencies.** Packages share no code with one another; each
   carries its own error type and its own copy of any helper functions it uses.
@@ -375,11 +339,11 @@ def main():
         return
     if args:
         raise SystemExit("Usage: generator/generate_readmes.py [--monorepo-readme PATH]")
-    lc.write(ROOT / "README.md", root_readme(ctxs))
-    lc.write(ROOT / "specifications" / "README.md", specifications_readme(ctxs))
+    if not rs.single_identifier():
+        lc.write(ROOT / "README.md", root_readme(ctxs))
     for c in ctxs:
-        lc.write(ROOT / c.crate / "README.md", identifier_readme(c))
-    print(f"generated root README, specifications README, and {len(ctxs)} identifier READMEs")
+        lc.write(rs.identifier_dir(c.crate) / "README.md", identifier_readme(c))
+    print(f"generated {'' if rs.single_identifier() else 'root README and '}{len(ctxs)} identifier READMEs")
 
 
 if __name__ == "__main__":

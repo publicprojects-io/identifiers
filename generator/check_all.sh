@@ -43,7 +43,7 @@ step "Generator unit tests"
 python3 -I -B "$here/test_generators.py"
 
 step "Language-neutral specifications"
-"$here/specifications/check.sh" specifications/*-with-specifications
+"$here/specifications/check.sh"
 
 step "Differential test: Rust vs TypeScript"
 python3 -I -B "$here/difftest.py"
@@ -94,15 +94,15 @@ if [ -z "${PYTOOLS:-}" ]; then
 fi
 
 step "Rust"
-"$here/check_rust.sh" */*-rust
+"$here/check_rust.sh" */implementations/rust
 
 for lang in c cpp csharp elixir go java kotlin php python ruby swift zig; do
     step "$lang"
-    "$here/$lang/check.sh" */*-"$lang"
+    "$here/$lang/check.sh" */implementations/"$lang"
 done
 
 step "typescript"
-"$here/ts/check.sh" "$TS_TOOLS" */*-typescript
+"$here/ts/check.sh" "$TS_TOOLS" */implementations/typescript
 
 step "javascript"
-JS_TOOLS="$TS_TOOLS" "$here/javascript/check.sh" */*-javascript
+JS_TOOLS="$TS_TOOLS" "$here/javascript/check.sh" */implementations/javascript

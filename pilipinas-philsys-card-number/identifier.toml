@@ -1,0 +1,28 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "pilipinas-philsys-card-number"
+crate = "pilipinas-philsys-card-number"
+owner_team = "publicprojects-io/pilipinas-philsys-card-number-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+]
+
+[country]
+name = "Pilipinas"
+name_en = "Philippines"
+iso = "PH"
+
+[identifier]
+name = "PhilSys Card Number (PCN)"
+name_en = "PhilSys Card Number (PCN)"
+reference_title = "Philippine Identification System"
+reference_url = "https://en.wikipedia.org/wiki/Philippine_Identification_System"
+description = "Sixteen digits, written NNNN-NNNN-NNNN-NNNN, issued by the Philippine Statistics Authority: the public token of the confidential PhilSys Number (PSN). It encodes nothing about the holder and no check digit is published. Republic Act 11055 forbids collecting the twelve-digit PSN; use the PCN."
+where_found = "Printed on the front of the PhilID card and the ePhilID, and encoded in its signed QR code."
+format = "Sixteen digits, written NNNN-NNNN-NNNN-NNNN, issued by the Philippine Statistics Authority: the public token of the confidential PhilSys Number (PSN). It encodes nothing about the holder and no check digit is published. Republic Act 11055 forbids collecting the twelve-digit PSN; use the PCN."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "open"
+detail = "no validator yet (research-candidate-identifiers.md)"

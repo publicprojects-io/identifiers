@@ -1,0 +1,28 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "viet-nam-can-cuoc-cong-dan"
+crate = "viet-nam-can-cuoc-cong-dan"
+owner_team = "publicprojects-io/viet-nam-can-cuoc-cong-dan-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+]
+
+[country]
+name = "Việt Nam"
+name_en = "Viet Nam"
+iso = "VN"
+
+[identifier]
+name = "Số căn cước công dân (CCCD)"
+name_en = "Citizen Identification Number (CCCD)"
+reference_title = "Vietnamese identity card"
+reference_url = "https://en.wikipedia.org/wiki/Vietnamese_identity_card"
+description = "Twelve digits: a three-digit code for the province or country of registration, one digit for gender and century of birth (0 male and 1 female for the 1900s, 2 male and 3 female for the 2000s, and so on in pairs), the last two digits of the year of birth, and six random digits. There is no published check digit."
+where_found = "Printed on the Citizen Identity Card (Căn cước công dân), and used for health insurance, banking, tax and government services."
+format = "Twelve digits: a three-digit code for the province or country of registration, one digit for gender and century of birth (0 male and 1 female for the 1900s, 2 male and 3 female for the 2000s, and so on in pairs), the last two digits of the year of birth, and six random digits. There is no published check digit."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "open"
+detail = "no validator yet (tasks.md P43-T3)"

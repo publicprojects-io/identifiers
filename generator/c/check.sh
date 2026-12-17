@@ -9,7 +9,7 @@ if [ "${1:-}" = "--one" ]; then
     pkg=${2%/}
     cmake_ok=$(command -v cmake >/dev/null 2>&1 && echo 1 || echo 0)
     log=$(mktemp)
-    lib=$(basename "$pkg" | sed 's/-with-c$//; s/-c$//; s/-/_/g')
+    lib=$(basename "$(dirname "$(dirname "$pkg")")" | sed 's/-/_/g')
     ok=1
     # One retry: the host compiler occasionally fails transiently ("daemon compilation did not
     # complete"); a real error fails both times.
@@ -25,10 +25,10 @@ if [ "${1:-}" = "--one" ]; then
     fi
     if [ $ok = 1 ]; then
         status=0
-        printf 'OK %s\n' "$(basename "$pkg")"
+        printf 'OK %s\n' "$pkg"
     else
         status=1
-        printf 'FAIL %s\n%s\n' "$(basename "$pkg")" "$(head -25 "$log")"
+        printf 'FAIL %s\n%s\n' "$pkg" "$(head -25 "$log")"
     fi
     make -C "$pkg" -s clean >/dev/null 2>&1
     rm -f "$log"

@@ -7,11 +7,11 @@ test vectors, traceability, decisions) plus a machine-readable twin of the vecto
 test-vectors.json. There is no code. Names, documentation, formats, error kinds, worked examples
 and compact examples come from the Rust definitions through generate.py and lang_common.py,
 exactly as the language generators take them, so nothing drifts from the Rust crates. The
-algorithm of each def comes from generator/specifications/algorithms/<def-name>.md, written from
+algorithm of each def comes from its identifier's defs/algorithm.md, written from
 the Rust validator and its comments (see FORMAT.md).
 
 Usage: python3 -I generator/specifications/generate_specifications.py [slug-or-def-name ...]
-Output: specifications/<crate>-with-specifications/
+Output: <crate>/specifications/
 """
 
 import json
@@ -29,6 +29,16 @@ import spec_defs as sd  # noqa: E402
 OUT = lc.ROOT / "specifications"
 STATUS = "accepted"
 ORG = "https://github.com/publicprojects-io"
+
+
+def package_url(c, lang):
+    """Web link to one language package in the identifier's repository."""
+    return rs.tree_url(c.crate, f"implementations/{lang}")
+
+
+def rust_url(c):
+    """Web link to the Rust reference crate in the identifier's repository."""
+    return package_url(c, "rust")
 SIBLINGS = [
     ("rust", "Rust"), ("typescript", "TypeScript"), ("csharp", "C#"), ("java", "Java"), ("go", "Go"),
     ("python", "Python"), ("javascript", "JavaScript"), ("elixir", "Elixir"), ("c", "C"), ("cpp", "C++"),
@@ -221,7 +231,7 @@ def requirements(c, f):
         ("REQ-7", "Error kinds", "An implementation MUST define exactly five error kinds, named `Characters`, `Length`, `Checksum`, `Date` and `Structure` (in the language's idiomatic casing), in that order. The short description of each kind (its message or display text) MUST be exactly the text in the table below; the long description SHOULD be as given.", "Inspection", []),
         ("REQ-8", "Errors never echo the input", "An error, message, exception or log line produced by `validate`, `is_valid`, `compact` or parsing MUST NOT contain any part of the input. The error kind and its fixed description are the whole error.", "Test, inspection", bad_tv),
         ("REQ-10", "Rule order", f"The rules MUST be tried in the order of [algorithm.md](algorithm.md), and the first rule broken MUST be the one reported. For this identifier the kinds are first reached in the order {order}.", "Test", bad_tv),
-        ("REQ-11", "Same result as the reference algorithm", f"For every string `x`, `validate(x)` MUST return the same result as the algorithm in [algorithm.md](algorithm.md), and `compact(x)` the same string as its normalization rule. The Rust crate [`{c.crate}`]({ORG}/{c.crate}-with-rust) is the reference implementation of both.", "Test", all_tv),
+        ("REQ-11", "Same result as the reference algorithm", f"For every string `x`, `validate(x)` MUST return the same result as the algorithm in [algorithm.md](algorithm.md), and `compact(x)` the same string as its normalization rule. The Rust crate [`{c.crate}`]({rust_url(c)}) is the reference implementation of both.", "Test", all_tv),
         ("REQ-12", "Totality", "`validate`, `is_valid` and `compact` MUST return a result for every string, including the empty string, strings of any length, and strings containing non-ASCII and multi-byte characters at any position. They MUST NOT throw, panic, crash or loop for any input; a bad value is reported only as an error kind.", "Test", non_ascii_tv or bad_tv),
         ("REQ-13", "Text model", "Character tests MUST be ASCII-only: a digit is `0`-`9` and an upper-case letter is `A`-`Z`; no other Unicode digit or letter qualifies. Lengths and positions MUST be those of [algorithm.md](algorithm.md): counted in bytes of the UTF-8 encoding, which equal characters once a step has established that the value is ASCII. An implementation whose strings are UTF-16 or code points MUST give the same results as one that works on UTF-8 bytes.", "Test", non_ascii_tv or bad_tv),
         ("REQ-14", "Report, never repair", "An implementation MUST NOT trim, pad, re-case, transliterate, reorder or otherwise correct a value beyond `compact`. A value that breaks a rule MUST be reported, never repaired.", "Test", bad_tv),
@@ -249,7 +259,7 @@ def requirements(c, f):
 
 def readme(c, f):
     i = c.info
-    sib = rs.md_table(["Language", "Package"], [[lab, f"[{c.crate}-with-{key}]({ORG}/{c.crate}-with-{key})"] for key, lab in SIBLINGS])
+    sib = rs.md_table(["Language", "Package"], [[lab, f"[implementations/{key}]({package_url(c, key)})"] for key, lab in SIBLINGS])
     docs = rs.md_table(["Document", "Purpose"], [[f"[spec/{p}](spec/{p})", purpose] for p, _, purpose in DOCS])
     return f'''{front(c, f"{c.crate}-with-specifications")}# {c.crate}-with-specifications
 
@@ -334,7 +344,7 @@ def index(c, f):
 | Slug | `{c.slug}` |
 | Version | {rs.VERSION} |
 | Status | {STATUS} |
-| Reference implementation | [`{c.crate}`]({ORG}/{c.crate}-with-rust) (Rust) |
+| Reference implementation | [`{c.crate}`]({rust_url(c)}) (Rust) |
 
 This specification is the contract for every implementation of this identifier's validator, in
 every language. Where an implementation, its documentation or its tests disagree with it, this
@@ -404,7 +414,7 @@ issued, whether it is current, and to whom it belongs.
 - [{c.title}]({c.url})
 - Lily Design System `{c.slug}-input` and `{c.slug}-view` components, whose documented format
   and validator the family follows.
-- The reference implementation, the Rust crate [`{c.crate}`]({ORG}/{c.crate}-with-rust).
+- The reference implementation, the Rust crate [`{c.crate}`]({rust_url(c)}).
 '''
 
 
@@ -521,7 +531,7 @@ def algorithm_doc(c, f, name, fragment):
     return f'''{front(c, f"Algorithm: {name_of(c)}")}# Algorithm: {name_of(c)}
 
 This document defines `validate` and `compact` exactly. It is written from the reference
-implementation, the Rust crate [`{c.crate}`]({ORG}/{c.crate}-with-rust) (validator `{name}`), and
+implementation, the Rust crate [`{c.crate}`]({rust_url(c)}) (validator `{name}`), and
 its comments; an implementation that follows it gives the same result as the Rust crate for every
 input ([REQ-11](requirements.md#req-11)).
 
@@ -557,8 +567,8 @@ implementation.
 {chr(10).join(hl)}
 ## Source
 
-The reference implementation is section `{name}` of `generator/defs/{rust_file}` in the Rust
-generator, emitted as the crate [`{c.crate}`]({ORG}/{c.crate}-with-rust).
+The reference implementation is section `{name}` of `{rust_file}` in the Rust
+generator, emitted as the crate [`{c.crate}`]({rust_url(c)}).
 '''
 
 
@@ -736,8 +746,8 @@ here, and every implementation follows in the same change.
 ## Where the sources are
 
 These documents are generated. Edit the generator, not the generated files: the metadata and
-the validator are in the Rust generator (`generator/defs/*.rs`, `generator/*.tsv`), and the
-algorithm text is in `generator/specifications/algorithms/<def-name>.md`. Regenerate with
+the validator are in the identifier's `identifier.toml` and `defs/rust.rs`, and the algorithm
+text is in its `defs/algorithm.md`. Regenerate with
 `generator/specifications/generate_specifications.py` and check with
 `generator/specifications/check.sh`.
 '''
@@ -762,9 +772,9 @@ def main():
     count = 0
     for c, name in lc.contexts(sections, sys.argv[1:]):
         f = sd.facts(sections[name])
-        frag_path = sd.ALGORITHMS / f"{name}.md"
+        frag_path = sd.fragment_path(name)
         fragment = frag_path.read_text(encoding="utf-8") if frag_path.exists() else None
-        out = OUT / f"{c.crate}-with-specifications"
+        out = lc.package_dir(c.crate, "specifications")
         spec = out / "spec"
         lc.write(out / "README.md", readme(c, f))
         lc.write(spec / "index.md", index(c, f))
@@ -779,7 +789,7 @@ def main():
         lc.write(spec / "change-workflow.md", change_workflow_doc(c, f))
         lc.write(out / "test-vectors.json", vectors_json(c))
         lc.write(out / ".gitignore", GITIGNORE)
-        lc.write(out / ".github" / "workflows" / "ci.yml", lc.ci_workflow("specifications"))
+        lc.write_ci(out, "specifications")
         lc.copy_license(out)
         count += 1
     print(f"generated {count} specification packages")

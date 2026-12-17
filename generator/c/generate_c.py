@@ -931,7 +931,7 @@ def main():
         lc.write(out / "Makefile", makefile(c))
         lc.write(out / "CMakeLists.txt", cmakelists(c))
         lc.write(out / ".gitignore", "build/\n")
-        lc.write(out / ".github" / "workflows" / "ci.yml", lc.ci_workflow("c"))
+        lc.write_ci(out, "c")
         lc.write(out / "README.md", lc.readme(c, L))
         lc.write(out / "spec" / "index.md", lc.spec(c, L))
         lc.copy_license(out)

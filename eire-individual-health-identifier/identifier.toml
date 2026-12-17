@@ -1,0 +1,28 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "eire-individual-health-identifier"
+crate = "eire-individual-health-identifier"
+owner_team = "publicprojects-io/eire-individual-health-identifier-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+]
+
+[country]
+name = "Éire / Eire"
+name_en = "Eire"
+iso = "IE"
+
+[identifier]
+name = "Individual Health Identifier (IHI)"
+name_en = "Individual Health Identifier (IHI)"
+reference_title = "Healthcare in Republic of Eire"
+reference_url = "https://en.wikipedia.org/wiki/Healthcare_in_Republic_of_Ireland"
+description = "Ten-digit lifelong identifier created under the 2014 Health Identifiers Act and operated by the Health Service Executive (HSE) to uniquely identify every person using a health or social care service in Eire."
+where_found = "HSE correspondence, hospital and GP appointment letters, the National Shared Care Record, and patient-facing portals."
+format = "10-digit lifelong identifier issued by the Health Service Executive (HSE); no published check-digit algorithm."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "open"
+detail = "no validator yet (tasks.md P43-T3)"

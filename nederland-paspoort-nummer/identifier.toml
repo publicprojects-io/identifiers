@@ -1,0 +1,28 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "nederland-paspoort-nummer"
+crate = "nederland-paspoort-nummer"
+owner_team = "publicprojects-io/nederland-paspoort-nummer-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+]
+
+[country]
+name = "Nederland"
+name_en = "Netherlands"
+iso = "NL"
+
+[identifier]
+name = "Paspoortnummer"
+name_en = "National Passport Number"
+reference_title = "Dutch passport"
+reference_url = "https://en.wikipedia.org/wiki/Dutch_passport"
+description = "Nine characters: positions 1 and 2 are uppercase letters [A-Z] except O; positions 3–8 are alphanumeric [A-Z][0-9] except O; position 9 is a digit [0-9]."
+where_found = "Dutch passport (Nederlands paspoort), printed on the data page and in the machine-readable zone."
+format = "9 characters: positions 1-2 [A-Z] except 'O', positions 3-8 [A-Z 0-9] except 'O', position 9 [0-9]."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "open"
+detail = "no validator yet (tasks.md P43-T3)"

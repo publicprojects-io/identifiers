@@ -29,9 +29,9 @@ issued or belongs to a particular person.
 
 ## Specification
 
-- [Language-neutral specification](../specifications/united-kingdom-national-insurance-number-with-specifications/spec/index.md)
-- [Algorithm (pseudocode)](../specifications/united-kingdom-national-insurance-number-with-specifications/spec/algorithm.md)
-- [Test vectors (JSON)](../specifications/united-kingdom-national-insurance-number-with-specifications/test-vectors.json)
+- [Language-neutral specification](specifications/spec/index.md)
+- [Algorithm (pseudocode)](specifications/spec/algorithm.md)
+- [Test vectors (JSON)](specifications/test-vectors.json)
 - [National Insurance number](https://en.wikipedia.org/wiki/National_Insurance_number)
 
 ## Implementations
@@ -41,21 +41,30 @@ crate on every input:
 
 | Language | Package | Documentation | Package spec |
 |---|---|---|---|
-| C | [`united-kingdom-national-insurance-number-c`](united-kingdom-national-insurance-number-c/) | [README](united-kingdom-national-insurance-number-c/README.md) | [spec](united-kingdom-national-insurance-number-c/spec/index.md) |
-| C++ | [`united-kingdom-national-insurance-number-cpp`](united-kingdom-national-insurance-number-cpp/) | [README](united-kingdom-national-insurance-number-cpp/README.md) | [spec](united-kingdom-national-insurance-number-cpp/spec/index.md) |
-| C# | [`united-kingdom-national-insurance-number-csharp`](united-kingdom-national-insurance-number-csharp/) | [README](united-kingdom-national-insurance-number-csharp/README.md) | [spec](united-kingdom-national-insurance-number-csharp/spec/index.md) |
-| Elixir | [`united-kingdom-national-insurance-number-elixir`](united-kingdom-national-insurance-number-elixir/) | [README](united-kingdom-national-insurance-number-elixir/README.md) | [spec](united-kingdom-national-insurance-number-elixir/spec/index.md) |
-| Go | [`united-kingdom-national-insurance-number-go`](united-kingdom-national-insurance-number-go/) | [README](united-kingdom-national-insurance-number-go/README.md) | [spec](united-kingdom-national-insurance-number-go/spec/index.md) |
-| Java | [`united-kingdom-national-insurance-number-java`](united-kingdom-national-insurance-number-java/) | [README](united-kingdom-national-insurance-number-java/README.md) | [spec](united-kingdom-national-insurance-number-java/spec/index.md) |
-| JavaScript | [`united-kingdom-national-insurance-number-javascript`](united-kingdom-national-insurance-number-javascript/) | [README](united-kingdom-national-insurance-number-javascript/README.md) | [spec](united-kingdom-national-insurance-number-javascript/spec/index.md) |
-| Kotlin | [`united-kingdom-national-insurance-number-kotlin`](united-kingdom-national-insurance-number-kotlin/) | [README](united-kingdom-national-insurance-number-kotlin/README.md) | [spec](united-kingdom-national-insurance-number-kotlin/spec/index.md) |
-| PHP | [`united-kingdom-national-insurance-number-php`](united-kingdom-national-insurance-number-php/) | [README](united-kingdom-national-insurance-number-php/README.md) | [spec](united-kingdom-national-insurance-number-php/spec/index.md) |
-| Python | [`united-kingdom-national-insurance-number-python`](united-kingdom-national-insurance-number-python/) | [README](united-kingdom-national-insurance-number-python/README.md) | [spec](united-kingdom-national-insurance-number-python/spec/index.md) |
-| Ruby | [`united-kingdom-national-insurance-number-ruby`](united-kingdom-national-insurance-number-ruby/) | [README](united-kingdom-national-insurance-number-ruby/README.md) | [spec](united-kingdom-national-insurance-number-ruby/spec/index.md) |
-| Rust | [`united-kingdom-national-insurance-number-rust`](united-kingdom-national-insurance-number-rust/) | [README](united-kingdom-national-insurance-number-rust/README.md) | [spec](united-kingdom-national-insurance-number-rust/spec/index.md) |
-| Swift | [`united-kingdom-national-insurance-number-swift`](united-kingdom-national-insurance-number-swift/) | [README](united-kingdom-national-insurance-number-swift/README.md) | [spec](united-kingdom-national-insurance-number-swift/spec/index.md) |
-| TypeScript | [`united-kingdom-national-insurance-number-typescript`](united-kingdom-national-insurance-number-typescript/) | [README](united-kingdom-national-insurance-number-typescript/README.md) | [spec](united-kingdom-national-insurance-number-typescript/spec/index.md) |
-| Zig | [`united-kingdom-national-insurance-number-zig`](united-kingdom-national-insurance-number-zig/) | [README](united-kingdom-national-insurance-number-zig/README.md) | [spec](united-kingdom-national-insurance-number-zig/spec/index.md) |
+| C | [`implementations/c/`](implementations/c/) | [README](implementations/c/README.md) | [spec](implementations/c/spec/index.md) |
+| C++ | [`implementations/cpp/`](implementations/cpp/) | [README](implementations/cpp/README.md) | [spec](implementations/cpp/spec/index.md) |
+| C# | [`implementations/csharp/`](implementations/csharp/) | [README](implementations/csharp/README.md) | [spec](implementations/csharp/spec/index.md) |
+| Elixir | [`implementations/elixir/`](implementations/elixir/) | [README](implementations/elixir/README.md) | [spec](implementations/elixir/spec/index.md) |
+| Go | [`implementations/go/`](implementations/go/) | [README](implementations/go/README.md) | [spec](implementations/go/spec/index.md) |
+| Java | [`implementations/java/`](implementations/java/) | [README](implementations/java/README.md) | [spec](implementations/java/spec/index.md) |
+| JavaScript | [`implementations/javascript/`](implementations/javascript/) | [README](implementations/javascript/README.md) | [spec](implementations/javascript/spec/index.md) |
+| Kotlin | [`implementations/kotlin/`](implementations/kotlin/) | [README](implementations/kotlin/README.md) | [spec](implementations/kotlin/spec/index.md) |
+| PHP | [`implementations/php/`](implementations/php/) | [README](implementations/php/README.md) | [spec](implementations/php/spec/index.md) |
+| Python | [`implementations/python/`](implementations/python/) | [README](implementations/python/README.md) | [spec](implementations/python/spec/index.md) |
+| Ruby | [`implementations/ruby/`](implementations/ruby/) | [README](implementations/ruby/README.md) | [spec](implementations/ruby/spec/index.md) |
+| Rust | [`implementations/rust/`](implementations/rust/) | [README](implementations/rust/README.md) | [spec](implementations/rust/spec/index.md) |
+| Swift | [`implementations/swift/`](implementations/swift/) | [README](implementations/swift/README.md) | [spec](implementations/swift/spec/index.md) |
+| TypeScript | [`implementations/typescript/`](implementations/typescript/) | [README](implementations/typescript/README.md) | [spec](implementations/typescript/spec/index.md) |
+| Zig | [`implementations/zig/`](implementations/zig/) | [README](implementations/zig/README.md) | [spec](implementations/zig/spec/index.md) |
+
+## Repository and ownership
+
+This is the repository [`publicprojects-io/united-kingdom-national-insurance-number`](https://github.com/publicprojects-io/united-kingdom-national-insurance-number),
+administered by the `publicprojects-io/united-kingdom-national-insurance-number-maintainers` team. Its hand-written inputs are `identifier.toml` (names,
+description, references and worked vectors) and `defs/` (the validator in each language and the
+specification's algorithm fragment); everything else is generated from them by the shared
+generator in [`publicprojects-io/identifiers`](https://github.com/publicprojects-io/identifiers).
+Change the inputs, regenerate, and every package and the specification change together.
 
 ## Privacy and security
 
@@ -65,4 +74,4 @@ store, or transmit input, and their errors carry no part of the rejected value.
 
 ## License
 
-MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](../LICENSE.md).
+MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](LICENSE.md).

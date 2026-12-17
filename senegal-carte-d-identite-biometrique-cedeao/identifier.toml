@@ -1,0 +1,28 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "senegal-carte-d-identite-biometrique-cedeao"
+crate = "senegal-carte-d-identite-biometrique-cedeao"
+owner_team = "publicprojects-io/senegal-carte-d-identite-biometrique-cedeao-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+]
+
+[country]
+name = "Sénégal"
+name_en = "Senegal"
+iso = "SN"
+
+[identifier]
+name = "Numéro de la carte d'identité biométrique CEDEAO"
+name_en = "ECOWAS Biometric Identity Card Number"
+reference_title = "National identification number"
+reference_url = "https://en.wikipedia.org/wiki/National_identification_number"
+description = "Seventeen digits under Decree 2016-1536: a sex digit (1 male, 2 female), a two-digit region code, the date of birth as YYYYMMDD, five serial digits and a check digit whose algorithm is not published."
+where_found = "Printed on the front of the Senegalese ECOWAS biometric identity card, which is also the voter card."
+format = "Seventeen digits under Decree 2016-1536: a sex digit (1 male, 2 female), a two-digit region code, the date of birth as YYYYMMDD, five serial digits and a check digit whose algorithm is not published."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "open"
+detail = "no validator yet (research-candidate-identifiers.md)"

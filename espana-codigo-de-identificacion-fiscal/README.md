@@ -29,9 +29,9 @@ issued or belongs to a particular person.
 
 ## Specification
 
-- [Language-neutral specification](../specifications/espana-codigo-de-identificacion-fiscal-with-specifications/spec/index.md)
-- [Algorithm (pseudocode)](../specifications/espana-codigo-de-identificacion-fiscal-with-specifications/spec/algorithm.md)
-- [Test vectors (JSON)](../specifications/espana-codigo-de-identificacion-fiscal-with-specifications/test-vectors.json)
+- [Language-neutral specification](specifications/spec/index.md)
+- [Algorithm (pseudocode)](specifications/spec/algorithm.md)
+- [Test vectors (JSON)](specifications/test-vectors.json)
 - [VAT identification number — Spain](https://en.wikipedia.org/wiki/VAT_identification_number#Spain)
 
 ## Implementations
@@ -41,21 +41,30 @@ crate on every input:
 
 | Language | Package | Documentation | Package spec |
 |---|---|---|---|
-| C | [`espana-codigo-de-identificacion-fiscal-c`](espana-codigo-de-identificacion-fiscal-c/) | [README](espana-codigo-de-identificacion-fiscal-c/README.md) | [spec](espana-codigo-de-identificacion-fiscal-c/spec/index.md) |
-| C++ | [`espana-codigo-de-identificacion-fiscal-cpp`](espana-codigo-de-identificacion-fiscal-cpp/) | [README](espana-codigo-de-identificacion-fiscal-cpp/README.md) | [spec](espana-codigo-de-identificacion-fiscal-cpp/spec/index.md) |
-| C# | [`espana-codigo-de-identificacion-fiscal-csharp`](espana-codigo-de-identificacion-fiscal-csharp/) | [README](espana-codigo-de-identificacion-fiscal-csharp/README.md) | [spec](espana-codigo-de-identificacion-fiscal-csharp/spec/index.md) |
-| Elixir | [`espana-codigo-de-identificacion-fiscal-elixir`](espana-codigo-de-identificacion-fiscal-elixir/) | [README](espana-codigo-de-identificacion-fiscal-elixir/README.md) | [spec](espana-codigo-de-identificacion-fiscal-elixir/spec/index.md) |
-| Go | [`espana-codigo-de-identificacion-fiscal-go`](espana-codigo-de-identificacion-fiscal-go/) | [README](espana-codigo-de-identificacion-fiscal-go/README.md) | [spec](espana-codigo-de-identificacion-fiscal-go/spec/index.md) |
-| Java | [`espana-codigo-de-identificacion-fiscal-java`](espana-codigo-de-identificacion-fiscal-java/) | [README](espana-codigo-de-identificacion-fiscal-java/README.md) | [spec](espana-codigo-de-identificacion-fiscal-java/spec/index.md) |
-| JavaScript | [`espana-codigo-de-identificacion-fiscal-javascript`](espana-codigo-de-identificacion-fiscal-javascript/) | [README](espana-codigo-de-identificacion-fiscal-javascript/README.md) | [spec](espana-codigo-de-identificacion-fiscal-javascript/spec/index.md) |
-| Kotlin | [`espana-codigo-de-identificacion-fiscal-kotlin`](espana-codigo-de-identificacion-fiscal-kotlin/) | [README](espana-codigo-de-identificacion-fiscal-kotlin/README.md) | [spec](espana-codigo-de-identificacion-fiscal-kotlin/spec/index.md) |
-| PHP | [`espana-codigo-de-identificacion-fiscal-php`](espana-codigo-de-identificacion-fiscal-php/) | [README](espana-codigo-de-identificacion-fiscal-php/README.md) | [spec](espana-codigo-de-identificacion-fiscal-php/spec/index.md) |
-| Python | [`espana-codigo-de-identificacion-fiscal-python`](espana-codigo-de-identificacion-fiscal-python/) | [README](espana-codigo-de-identificacion-fiscal-python/README.md) | [spec](espana-codigo-de-identificacion-fiscal-python/spec/index.md) |
-| Ruby | [`espana-codigo-de-identificacion-fiscal-ruby`](espana-codigo-de-identificacion-fiscal-ruby/) | [README](espana-codigo-de-identificacion-fiscal-ruby/README.md) | [spec](espana-codigo-de-identificacion-fiscal-ruby/spec/index.md) |
-| Rust | [`espana-codigo-de-identificacion-fiscal-rust`](espana-codigo-de-identificacion-fiscal-rust/) | [README](espana-codigo-de-identificacion-fiscal-rust/README.md) | [spec](espana-codigo-de-identificacion-fiscal-rust/spec/index.md) |
-| Swift | [`espana-codigo-de-identificacion-fiscal-swift`](espana-codigo-de-identificacion-fiscal-swift/) | [README](espana-codigo-de-identificacion-fiscal-swift/README.md) | [spec](espana-codigo-de-identificacion-fiscal-swift/spec/index.md) |
-| TypeScript | [`espana-codigo-de-identificacion-fiscal-typescript`](espana-codigo-de-identificacion-fiscal-typescript/) | [README](espana-codigo-de-identificacion-fiscal-typescript/README.md) | [spec](espana-codigo-de-identificacion-fiscal-typescript/spec/index.md) |
-| Zig | [`espana-codigo-de-identificacion-fiscal-zig`](espana-codigo-de-identificacion-fiscal-zig/) | [README](espana-codigo-de-identificacion-fiscal-zig/README.md) | [spec](espana-codigo-de-identificacion-fiscal-zig/spec/index.md) |
+| C | [`implementations/c/`](implementations/c/) | [README](implementations/c/README.md) | [spec](implementations/c/spec/index.md) |
+| C++ | [`implementations/cpp/`](implementations/cpp/) | [README](implementations/cpp/README.md) | [spec](implementations/cpp/spec/index.md) |
+| C# | [`implementations/csharp/`](implementations/csharp/) | [README](implementations/csharp/README.md) | [spec](implementations/csharp/spec/index.md) |
+| Elixir | [`implementations/elixir/`](implementations/elixir/) | [README](implementations/elixir/README.md) | [spec](implementations/elixir/spec/index.md) |
+| Go | [`implementations/go/`](implementations/go/) | [README](implementations/go/README.md) | [spec](implementations/go/spec/index.md) |
+| Java | [`implementations/java/`](implementations/java/) | [README](implementations/java/README.md) | [spec](implementations/java/spec/index.md) |
+| JavaScript | [`implementations/javascript/`](implementations/javascript/) | [README](implementations/javascript/README.md) | [spec](implementations/javascript/spec/index.md) |
+| Kotlin | [`implementations/kotlin/`](implementations/kotlin/) | [README](implementations/kotlin/README.md) | [spec](implementations/kotlin/spec/index.md) |
+| PHP | [`implementations/php/`](implementations/php/) | [README](implementations/php/README.md) | [spec](implementations/php/spec/index.md) |
+| Python | [`implementations/python/`](implementations/python/) | [README](implementations/python/README.md) | [spec](implementations/python/spec/index.md) |
+| Ruby | [`implementations/ruby/`](implementations/ruby/) | [README](implementations/ruby/README.md) | [spec](implementations/ruby/spec/index.md) |
+| Rust | [`implementations/rust/`](implementations/rust/) | [README](implementations/rust/README.md) | [spec](implementations/rust/spec/index.md) |
+| Swift | [`implementations/swift/`](implementations/swift/) | [README](implementations/swift/README.md) | [spec](implementations/swift/spec/index.md) |
+| TypeScript | [`implementations/typescript/`](implementations/typescript/) | [README](implementations/typescript/README.md) | [spec](implementations/typescript/spec/index.md) |
+| Zig | [`implementations/zig/`](implementations/zig/) | [README](implementations/zig/README.md) | [spec](implementations/zig/spec/index.md) |
+
+## Repository and ownership
+
+This is the repository [`publicprojects-io/espana-codigo-de-identificacion-fiscal`](https://github.com/publicprojects-io/espana-codigo-de-identificacion-fiscal),
+administered by the `publicprojects-io/espana-codigo-de-identificacion-fiscal-maintainers` team. Its hand-written inputs are `identifier.toml` (names,
+description, references and worked vectors) and `defs/` (the validator in each language and the
+specification's algorithm fragment); everything else is generated from them by the shared
+generator in [`publicprojects-io/identifiers`](https://github.com/publicprojects-io/identifiers).
+Change the inputs, regenerate, and every package and the specification change together.
 
 ## Privacy and security
 
@@ -65,4 +74,4 @@ store, or transmit input, and their errors carry no part of the rejected value.
 
 ## License
 
-MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](../LICENSE.md).
+MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](LICENSE.md).

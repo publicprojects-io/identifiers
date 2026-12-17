@@ -150,7 +150,7 @@ const {ALIAS} = @import("{c.lib}");
 
 def lang(c):
     a = ALIAS
-    repo = lc.REPOSITORY.format(name=c.pkg)
+    repo = lc.repo_url(c)
     public_rows = []
     if "luhnCheckPasses" in c.zig_public:
         public_rows.append(["`luhnCheckPasses(value: []const u8) bool`", "Advisory Luhn check; a failure does not make the value invalid."])
@@ -161,7 +161,7 @@ def lang(c):
         "install": f"""Add the package to your `build.zig.zon` under the name `{c.lib}`:
 
 ```sh
-zig fetch --save={c.lib} git+{repo}#v{rs.VERSION}
+zig fetch --save={c.lib} {repo}/releases/download/{lc.release_tag("zig")}/{c.pkg}-{rs.VERSION}.tar.gz
 ```
 
 Then import its module in `build.zig`:
@@ -715,7 +715,7 @@ def main():
         lc.write(out / "build.zig", build_zig(c))
         lc.write(out / "build.zig.zon", build_zon(c))
         lc.write(out / ".gitignore", "/zig-out/\n/.zig-cache/\n")
-        lc.write(out / ".github" / "workflows" / "ci.yml", lc.ci_workflow("zig"))
+        lc.write_ci(out, "zig")
         lc.write(out / "README.md", lc.readme(c, L))
         lc.write(out / "spec" / "index.md", lc.spec(c, L))
         lc.copy_license(out)

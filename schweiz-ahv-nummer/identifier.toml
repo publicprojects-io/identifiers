@@ -1,0 +1,33 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "schweiz-ahv-nummer"
+crate = "schweiz-ahv-nummer"
+owner_team = "publicprojects-io/schweiz-ahv-nummer-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+    ["756.9217.0769.85", "ok"],
+    ["756.9217.0769.84", "checksum"],
+    ["757.9217.0769.85", "structure"],
+    ["756.9217.0769.8", "length"],
+    ["756.9217.0769.8x", "characters"],
+]
+
+[country]
+name = "Schweiz / Suisse / Svizzera"
+name_en = "Switzerland"
+iso = "CH"
+
+[identifier]
+name = "AHV-Nummer / Numéro AVS"
+name_en = "Swiss Social Security Number (AHV/AVS Number)"
+reference_title = "Data codes for Switzerland#Social security number"
+reference_url = "https://en.wikipedia.org/wiki/Data_codes_for_Switzerland"
+description = "Thirteen digits, displayed as 756.NNNN.NNNN.NN, always beginning with the country prefix 756. It is a valid EAN-13 barcode number: the final digit is an EAN-13 check digit computed over the twelve preceding digits (alternating-position weights of 1 and 3). Replaced the old 11-digit AHV card number on 1 July 2008. Used as the key for Switzerland's mandatory universal health-insurance (Krankenversicherung/assurance-maladie) enrolment as well as pensions."
+where_found = "Printed on the Swiss health-insurance card (carte d'assuré / Versichertenkarte), the AHV/AVS card, and payslips."
+format = "Thirteen digits, displayed as 756.NNNN.NNNN.NN, always beginning with the country prefix 756. It is a valid EAN-13 barcode number: the final digit is an EAN-13 check digit computed over the twelve preceding digits (alternating-position weights of 1 and 3). Replaced the old 11-digit AHV card number on 1 July 2008."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "validated"
+detail = "validateSchweizAhvNummer"

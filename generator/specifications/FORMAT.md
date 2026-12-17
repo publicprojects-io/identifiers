@@ -1,18 +1,18 @@
 # Specification packages: layout and algorithm files
 
 `generate_specifications.py` writes one language-neutral, implementation-ready specification per
-national identifier, at `specifications/<crate>-with-specifications/`. There is no code in a
+national identifier, at `<crate>/specifications/`. There is no code in a
 package: it is the contract from which an implementation in any language is written and checked.
 Every document is generated, so it can be regenerated: names, descriptions, formats, error
 kinds, worked examples and compact examples come from the Rust metadata through `generate.py`
 and `lang_common.py` (exactly as the C#, Java and Go generators take them), and the validation
-algorithm of each def comes from a hand-written fragment in `algorithms/<def-name>.md`, written
-from the Rust validator in `generator/defs/*.rs` and its comments.
+algorithm comes from the hand-written fragment `<crate>/defs/algorithm.md`, written from the
+Rust validator in `<crate>/defs/rust.rs` and its comments.
 
 ## Package layout
 
 ```text
-<crate>-with-specifications/
+<crate>/specifications/
 ├── README.md              what the package is, how to implement or check against it, sibling implementations
 ├── LICENSE.md, LICENSES/  the family's licences (lang_common.copy_license)
 ├── .gitignore
@@ -66,9 +66,9 @@ REQ-30 onwards identifier-specific requirements (worked examples, an advisory ch
 `expected` is `"Ok"` or one of the five kind names; `compact` is `compact(input)`. `check.sh`
 verifies every vector against the Rust crate.
 
-## Algorithm files: `algorithms/<def-name>.md`
+## Algorithm files: `<crate>/defs/algorithm.md`
 
-One file per `// ==== <def-name>` section of `generator/defs/*.rs` (111 files). The file is a
+One file per identifier, for the `// ==== <slug>` section of its `defs/rust.rs` (115 files). The file is a
 Markdown fragment (no front matter, no H1) that the generator pastes into `spec/algorithm.md`
 of every package that uses the def. Before it the generator writes the front matter, the title,
 the conventions below, and the normalization rule; after it, the definitions of every shared
@@ -164,16 +164,16 @@ lacks `## Steps` or `## Pseudocode`; does not mention, in backticks, every error
 validator can report; does not mention every shared helper and every private function the Rust
 section calls; lacks `## Custom normalization` when the section has `fn compact`, or
 `## Advisory check` when it has a `pub fn`; or contains TODO. Run
-`python3 -I generator/specifications/check_specifications.py --algorithms [def-name ...]` to lint
+`python3 -I generator/specifications/check_specifications.py --algorithms [slug ...]` to lint
 fragments alone.
 
 ## Generator conventions
 
-- `generate_specifications.py [slug-or-def-name ...]` regenerates all or some packages;
-  `rm -rf specifications && python3 -I generator/specifications/generate_specifications.py`
+- `generate_specifications.py [slug-or-crate ...]` regenerates all or some packages;
+  `rm -rf */specifications && python3 -I generator/specifications/generate_specifications.py`
   prints `generated 115 specification packages`.
 - A def without an algorithm file still generates, with a visible gap the checker reports.
-- `check.sh specifications/*/` validates the Markdown (front matter, internal links and anchors,
+- `check.sh` (every identifier, or the `<crate>/specifications` directories given) validates the Markdown (front matter, internal links and anchors,
   tables, no TODO), lints the algorithm fragments, checks `test-vectors.json` against
   `spec/test-vectors.md`, verifies every vector against the Rust crates with a throwaway runner
   in `target/spec-check` (built with `difftest_langs.run_rust`), and prints

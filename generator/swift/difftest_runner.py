@@ -76,9 +76,17 @@ def pascal(crate):
 
 
 def run(crates, work, root):
-    present = [c for c in crates if (root / c / f"{c}-swift").exists()]
+    present = [c for c in crates if (root / c / "implementations" / "swift").exists()]
     (work / "Sources" / "Runner").mkdir(parents=True, exist_ok=True)
-    deps = "\n".join(f'        .package(path: "{root}/{c}/{c}-swift"),' for c in present)
+    # SwiftPM names a path dependency after its last path component, and every package is in a
+    # directory named "swift"; link each one in under a unique name, <crate>-swift.
+    links = work / "packages"
+    links.mkdir(exist_ok=True)
+    for c in present:
+        link = links / f"{c}-swift"
+        if not link.is_symlink():
+            link.symlink_to(root / c / "implementations" / "swift", target_is_directory=True)
+    deps = "\n".join(f'        .package(path: "{links}/{c}-swift"),' for c in present)
     products = "\n".join(
         f'            .product(name: "PublicProjects{pascal(c)}", package: "{c}-swift"),' for c in present)
     (work / "Package.swift").write_text(f'''// swift-tools-version:5.9
@@ -115,7 +123,7 @@ let package = Package(
         for c in present:
             p = pascal(c)
             m = f"PublicProjects{p}"
-            src = root / c / f"{c}-swift" / "Sources" / m / f"{p}.swift"
+            src = root / c / "implementations" / "swift" / "Sources" / m / f"{p}.swift"
             obj = mod_dir / f"{m}.o"
             subprocess.run([
                 "swiftc", "-O", "-warnings-as-errors", "-parse-as-library", "-emit-module", "-emit-object",

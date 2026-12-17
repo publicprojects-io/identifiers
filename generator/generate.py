@@ -1,11 +1,10 @@
 #!/usr/bin/env python3
 """Generate one self-contained Rust crate per national identifier.
 
-Inputs (all in this directory):
-  national-person-identifiers.tsv  names, descriptions and references (from Lily Design System AGENTS/)
-  national-identifiers.tsv         slug -> TypeScript validator name (from Lily shared/), for test vectors
-  vectors.json                     TypeScript validator name -> [[input, "ok" | reason], ...]
-  formats.txt                      the "Format:" line of each Lily -view component
+Inputs (one directory per identifier, named after its crate; see "Inputs" below):
+  <crate>/identifier.toml          names, description, references, format, owner team, Lily status
+                                   and worked vectors
+  <crate>/defs/rust.rs             the Rust validator: a "// ==== slug" section
   defs/*.rs                        the Rust validator for each identifier, "// ==== slug" sections
   helpers.rs                       private helper snippets, copied into a crate only when used
 
@@ -13,31 +12,39 @@ No crate depends on another: every crate carries its own error type and its own 
 helper it uses.
 
 Usage: python3 -I generator/generate.py [slug-or-def-name ...]   (from the workspace root)
-Output: <crate>/<crate>-rust/
+Output: <crate>/implementations/rust/
 """
 
-import csv
 import json
+import os
 import re
 import shutil
 import subprocess
 import sys
+import tomllib
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-ROOT = HERE.parent
-LICENSE_SRC = ROOT / "LICENSES"
+TOOL_ROOT = HERE.parent
+ROOT = Path(os.environ.get("IDENTIFIERS_ROOT") or TOOL_ROOT).resolve()
+LICENSE_SRC = TOOL_ROOT / "LICENSES"
 VERSION = "0.1.0"
 # Each crate is published from its own repository, named after the crate.
-REPOSITORY = "https://github.com/publicprojects-io/{crate}-with-rust"
+# Each identifier is published from its own repository, named after its crate; every language
+# package is a directory of it (implementations/<language>/).
+REPOSITORY = "https://github.com/publicprojects-io/{crate}"
+
+
+def tree_url(crate, path):
+    """Web link to a directory of an identifier's repository."""
+    return f"{REPOSITORY.format(crate=crate)}/tree/main/{path}"
 RUST_VERSION = "1.100"
 AUTHORS = '["Joel Parker Henderson <joel@joelparkerhenderson.com>"]'
 LICENSE = "MIT OR Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-3.0-only OR OGL-UK-3.0 OR CC-BY-SA-4.0"
 
-# crates.io limits a crate name to 64 characters.
-NAME_OVERRIDES = {
-    "ukrayina-reyestratsiyniy-nomer-oblikovoyi-kartky-platnyka-podatkiv": "ukrayina-rnokpp",
-}
+# crates.io limits a crate name to 64 characters, so a few crates are not named after their slug. The
+# crate name is recorded in each identifier.toml; it is filled in below, once the loaders exist.
+NAME_OVERRIDES = {}
 
 ERRORS = [
     ("Characters", "Characters that cannot appear in this identifier.", "characters that cannot appear in this identifier"),
@@ -63,47 +70,109 @@ def md_link(text):
     return (m.group(1), m.group(2)) if m else (text, "")
 
 
+# ---------------------------------------------------------------------------------------------
+# Inputs. Each identifier lives in its own directory, named after its crate, which is what its own
+# repository will hold: identifier.toml (metadata, owner, worked vectors), defs/<language>.<ext>
+# (the validator in each language) and defs/algorithm.md (the specification fragment). The
+# generated packages go to implementations/<language>/ and specifications/ beside them.
+#
+# ROOT is the workspace being generated: this repository (one directory per identifier) or, with
+# IDENTIFIERS_ROOT set, a single identifier's repository (identifier.toml at its root). The shared
+# licence texts always come from TOOL_ROOT, this repository.
+
+# The def file of each language, by file extension.
+DEF_FILE = {
+    "rs": "rust.rs", "c": "c.c", "cpp": "cpp.cpp", "cs": "csharp.cs", "ex": "elixir.ex", "go": "go.go",
+    "java": "java.java", "js": "javascript.js", "kt": "kotlin.kt", "php": "php.php", "py": "python.py",
+    "rb": "ruby.rb", "swift": "swift.swift", "ts": "typescript.ts", "zig": "zig.zig",
+}
+
+
+def identifier_dirs(root=None):
+    """The directory of every identifier in the workspace, in name order."""
+    root = Path(root or ROOT)
+    if (root / "identifier.toml").is_file():
+        return [root]
+    return sorted(p.parent for p in root.glob("*/identifier.toml"))
+
+
+def single_identifier(root=None):
+    """True when the workspace is one identifier's own repository."""
+    return (Path(root or ROOT) / "identifier.toml").is_file()
+
+
+_IDENTIFIERS = None
+
+
+def load_identifiers():
+    """{slug: (directory, parsed identifier.toml)} for every identifier in the workspace."""
+    global _IDENTIFIERS
+    if _IDENTIFIERS is None:
+        out = {}
+        for d in identifier_dirs():
+            data = tomllib.loads((d / "identifier.toml").read_text(encoding="utf-8"))
+            if not single_identifier() and d.name != data["crate"]:
+                sys.exit(f"{d}: directory name must be the crate name {data['crate']!r}")
+            out[data["slug"]] = (d, data)
+        _IDENTIFIERS = out
+    return _IDENTIFIERS
+
+
+def identifier_dir(crate):
+    """The directory of one identifier, by crate name."""
+    return ROOT if single_identifier() else ROOT / crate
+
+
+def package_dir(crate, lang, root=None):
+    """Directory of one generated package: implementations/<lang>/, or specifications/."""
+    base = Path(root) if root else None
+    base = (base if base and (base / "identifier.toml").is_file() else (base / crate if base else identifier_dir(crate)))
+    if lang == "specifications":
+        return base / "specifications"
+    return base / "implementations" / lang
+
+
+def def_files(name):
+    """The def file called name (such as "rust.rs") of every identifier that has one."""
+    return [d / "defs" / name for d in identifier_dirs() if (d / "defs" / name).is_file()]
+
+
 def load_metadata():
     rows = {}
-    with open(HERE / "national-person-identifiers.tsv", encoding="utf-8") as f:
-        reader = csv.reader(f, delimiter="\t")
-        next(reader)
-        for r in reader:
-            if r:
-                slug, country, country_en, iso, name, name_en, wiki, description, where = r
-                rows[slug] = dict(country=country, country_en=country_en, iso=iso, name=name, name_en=name_en,
-                                  wiki=md_link(wiki), description=description, where=where)
+    for slug, (_, data) in load_identifiers().items():
+        country, ident = data["country"], data["identifier"]
+        rows[slug] = dict(country=country["name"], country_en=country["name_en"], iso=country["iso"],
+                          name=ident["name"], name_en=ident["name_en"],
+                          wiki=(ident["reference_title"], ident["reference_url"]),
+                          description=ident["description"], where=ident["where_found"])
     return rows
 
 
 def load_status():
-    status = {}
-    with open(HERE / "national-identifiers.tsv", encoding="utf-8") as f:
-        for line in f:
-            if line.startswith("#") or line.startswith("slug\t"):
-                continue
-            parts = line.rstrip("\n").split("\t")
-            if len(parts) == 3:
-                status[parts[0]] = parts
-    return status
+    """{slug: [slug, status, detail]} from each identifier's [lily] table."""
+    return {slug: [slug, data.get("lily", {}).get("status", ""), data.get("lily", {}).get("detail", "")]
+            for slug, (_, data) in load_identifiers().items()}
 
 
 def load_formats():
-    formats = {}
-    current = None
-    with open(HERE / "formats.txt", encoding="utf-8") as f:
-        for line in f:
-            line = line.strip()
-            if line.startswith("== "):
-                current = line[3:].removesuffix("View")
-            elif line.startswith("Format:") and current:
-                formats[current] = line.removeprefix("Format:").strip()
-    return formats
+    """{PascalSlug: format line}, for identifiers that have one."""
+    return {pascal(slug): data["identifier"]["format"]
+            for slug, (_, data) in load_identifiers().items() if "format" in data["identifier"]}
+
+
+def load_vectors():
+    """{Lily validator name: [[input, "ok" | reason], ...]}, the old vectors.json shape."""
+    out = {}
+    for slug, (_, data) in load_identifiers().items():
+        detail = data.get("lily", {}).get("detail", "")
+        if detail.startswith("validate") and data.get("vectors"):
+            out[detail] = [list(v) for v in data["vectors"]]
+    return out
 
 
 def load_defs():
     defs = {}
-    for path in sorted((HERE / "defs").glob("*.rs")):
+    for path in def_files("rust.rs"):
         for section in re.split(r"^// ==== ", path.read_text(encoding="utf-8"), flags=re.M)[1:]:
             name, body = section.split("\n", 1)
             name = name.strip()
@@ -136,6 +205,9 @@ def load_defs():
             for slug in meta["shared"]:
                 defs[slug] = meta
     return defs
+
+
+NAME_OVERRIDES.update({slug: data["crate"] for slug, (_, data) in load_identifiers().items() if data["crate"] != slug})
 
 
 def load_helpers():
@@ -1219,7 +1291,7 @@ def main():
     status = load_status()
     formats = load_formats()
     defs = load_defs()
-    vectors = json.loads((HERE / "vectors.json").read_text(encoding="utf-8"))
+    vectors = load_vectors()
     helpers, order = load_helpers()
     missing = sorted(set(info) - set(defs))
     extra = sorted(set(defs) - set(info))
@@ -1235,7 +1307,7 @@ def main():
         ts = status.get(slug, [slug, "", ""])[2]
         vec = vectors.get(ts, []) if ts.startswith("validate") else []
         c = Ctx(slug, crate, defs[slug], row, formats.get(pascal(slug)), vec, helpers, order)
-        out = ROOT / crate / f"{crate}-rust"
+        out = package_dir(crate, "rust")
         (out / "src").mkdir(parents=True, exist_ok=True)
         (out / "spec").mkdir(parents=True, exist_ok=True)
         (out / "Cargo.toml").write_text(cargo_toml(crate, row), encoding="utf-8")
@@ -1248,7 +1320,7 @@ def main():
         if str(HERE) not in sys.path:
             sys.path.insert(0, str(HERE))
         import lang_common as lc
-        lc.write(out / ".github" / "workflows" / "ci.yml", lc.ci_workflow("rust"))
+        lc.write_ci(out, "rust")
         lc.copy_license(out)
         generated.append(str(lib_path))
     if generated and shutil.which("rustfmt"):

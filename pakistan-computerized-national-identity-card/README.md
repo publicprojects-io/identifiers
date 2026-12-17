@@ -29,9 +29,9 @@ issued or belongs to a particular person.
 
 ## Specification
 
-- [Language-neutral specification](../specifications/pakistan-computerized-national-identity-card-with-specifications/spec/index.md)
-- [Algorithm (pseudocode)](../specifications/pakistan-computerized-national-identity-card-with-specifications/spec/algorithm.md)
-- [Test vectors (JSON)](../specifications/pakistan-computerized-national-identity-card-with-specifications/test-vectors.json)
+- [Language-neutral specification](specifications/spec/index.md)
+- [Algorithm (pseudocode)](specifications/spec/algorithm.md)
+- [Test vectors (JSON)](specifications/test-vectors.json)
 - [Computerized National Identity Card](https://en.wikipedia.org/wiki/Computerized_National_Identity_Card)
 
 ## Implementations
@@ -41,21 +41,30 @@ crate on every input:
 
 | Language | Package | Documentation | Package spec |
 |---|---|---|---|
-| C | [`pakistan-computerized-national-identity-card-c`](pakistan-computerized-national-identity-card-c/) | [README](pakistan-computerized-national-identity-card-c/README.md) | [spec](pakistan-computerized-national-identity-card-c/spec/index.md) |
-| C++ | [`pakistan-computerized-national-identity-card-cpp`](pakistan-computerized-national-identity-card-cpp/) | [README](pakistan-computerized-national-identity-card-cpp/README.md) | [spec](pakistan-computerized-national-identity-card-cpp/spec/index.md) |
-| C# | [`pakistan-computerized-national-identity-card-csharp`](pakistan-computerized-national-identity-card-csharp/) | [README](pakistan-computerized-national-identity-card-csharp/README.md) | [spec](pakistan-computerized-national-identity-card-csharp/spec/index.md) |
-| Elixir | [`pakistan-computerized-national-identity-card-elixir`](pakistan-computerized-national-identity-card-elixir/) | [README](pakistan-computerized-national-identity-card-elixir/README.md) | [spec](pakistan-computerized-national-identity-card-elixir/spec/index.md) |
-| Go | [`pakistan-computerized-national-identity-card-go`](pakistan-computerized-national-identity-card-go/) | [README](pakistan-computerized-national-identity-card-go/README.md) | [spec](pakistan-computerized-national-identity-card-go/spec/index.md) |
-| Java | [`pakistan-computerized-national-identity-card-java`](pakistan-computerized-national-identity-card-java/) | [README](pakistan-computerized-national-identity-card-java/README.md) | [spec](pakistan-computerized-national-identity-card-java/spec/index.md) |
-| JavaScript | [`pakistan-computerized-national-identity-card-javascript`](pakistan-computerized-national-identity-card-javascript/) | [README](pakistan-computerized-national-identity-card-javascript/README.md) | [spec](pakistan-computerized-national-identity-card-javascript/spec/index.md) |
-| Kotlin | [`pakistan-computerized-national-identity-card-kotlin`](pakistan-computerized-national-identity-card-kotlin/) | [README](pakistan-computerized-national-identity-card-kotlin/README.md) | [spec](pakistan-computerized-national-identity-card-kotlin/spec/index.md) |
-| PHP | [`pakistan-computerized-national-identity-card-php`](pakistan-computerized-national-identity-card-php/) | [README](pakistan-computerized-national-identity-card-php/README.md) | [spec](pakistan-computerized-national-identity-card-php/spec/index.md) |
-| Python | [`pakistan-computerized-national-identity-card-python`](pakistan-computerized-national-identity-card-python/) | [README](pakistan-computerized-national-identity-card-python/README.md) | [spec](pakistan-computerized-national-identity-card-python/spec/index.md) |
-| Ruby | [`pakistan-computerized-national-identity-card-ruby`](pakistan-computerized-national-identity-card-ruby/) | [README](pakistan-computerized-national-identity-card-ruby/README.md) | [spec](pakistan-computerized-national-identity-card-ruby/spec/index.md) |
-| Rust | [`pakistan-computerized-national-identity-card-rust`](pakistan-computerized-national-identity-card-rust/) | [README](pakistan-computerized-national-identity-card-rust/README.md) | [spec](pakistan-computerized-national-identity-card-rust/spec/index.md) |
-| Swift | [`pakistan-computerized-national-identity-card-swift`](pakistan-computerized-national-identity-card-swift/) | [README](pakistan-computerized-national-identity-card-swift/README.md) | [spec](pakistan-computerized-national-identity-card-swift/spec/index.md) |
-| TypeScript | [`pakistan-computerized-national-identity-card-typescript`](pakistan-computerized-national-identity-card-typescript/) | [README](pakistan-computerized-national-identity-card-typescript/README.md) | [spec](pakistan-computerized-national-identity-card-typescript/spec/index.md) |
-| Zig | [`pakistan-computerized-national-identity-card-zig`](pakistan-computerized-national-identity-card-zig/) | [README](pakistan-computerized-national-identity-card-zig/README.md) | [spec](pakistan-computerized-national-identity-card-zig/spec/index.md) |
+| C | [`implementations/c/`](implementations/c/) | [README](implementations/c/README.md) | [spec](implementations/c/spec/index.md) |
+| C++ | [`implementations/cpp/`](implementations/cpp/) | [README](implementations/cpp/README.md) | [spec](implementations/cpp/spec/index.md) |
+| C# | [`implementations/csharp/`](implementations/csharp/) | [README](implementations/csharp/README.md) | [spec](implementations/csharp/spec/index.md) |
+| Elixir | [`implementations/elixir/`](implementations/elixir/) | [README](implementations/elixir/README.md) | [spec](implementations/elixir/spec/index.md) |
+| Go | [`implementations/go/`](implementations/go/) | [README](implementations/go/README.md) | [spec](implementations/go/spec/index.md) |
+| Java | [`implementations/java/`](implementations/java/) | [README](implementations/java/README.md) | [spec](implementations/java/spec/index.md) |
+| JavaScript | [`implementations/javascript/`](implementations/javascript/) | [README](implementations/javascript/README.md) | [spec](implementations/javascript/spec/index.md) |
+| Kotlin | [`implementations/kotlin/`](implementations/kotlin/) | [README](implementations/kotlin/README.md) | [spec](implementations/kotlin/spec/index.md) |
+| PHP | [`implementations/php/`](implementations/php/) | [README](implementations/php/README.md) | [spec](implementations/php/spec/index.md) |
+| Python | [`implementations/python/`](implementations/python/) | [README](implementations/python/README.md) | [spec](implementations/python/spec/index.md) |
+| Ruby | [`implementations/ruby/`](implementations/ruby/) | [README](implementations/ruby/README.md) | [spec](implementations/ruby/spec/index.md) |
+| Rust | [`implementations/rust/`](implementations/rust/) | [README](implementations/rust/README.md) | [spec](implementations/rust/spec/index.md) |
+| Swift | [`implementations/swift/`](implementations/swift/) | [README](implementations/swift/README.md) | [spec](implementations/swift/spec/index.md) |
+| TypeScript | [`implementations/typescript/`](implementations/typescript/) | [README](implementations/typescript/README.md) | [spec](implementations/typescript/spec/index.md) |
+| Zig | [`implementations/zig/`](implementations/zig/) | [README](implementations/zig/README.md) | [spec](implementations/zig/spec/index.md) |
+
+## Repository and ownership
+
+This is the repository [`publicprojects-io/pakistan-computerized-national-identity-card`](https://github.com/publicprojects-io/pakistan-computerized-national-identity-card),
+administered by the `publicprojects-io/pakistan-computerized-national-identity-card-maintainers` team. Its hand-written inputs are `identifier.toml` (names,
+description, references and worked vectors) and `defs/` (the validator in each language and the
+specification's algorithm fragment); everything else is generated from them by the shared
+generator in [`publicprojects-io/identifiers`](https://github.com/publicprojects-io/identifiers).
+Change the inputs, regenerate, and every package and the specification change together.
 
 ## Privacy and security
 
@@ -65,4 +74,4 @@ store, or transmit input, and their errors carry no part of the rejected value.
 
 ## License
 
-MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](../LICENSE.md).
+MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](LICENSE.md).

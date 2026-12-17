@@ -1,0 +1,28 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "bharat-permanent-account-number"
+crate = "bharat-permanent-account-number"
+owner_team = "publicprojects-io/bharat-permanent-account-number-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+]
+
+[country]
+name = "भारत (Bhārat)"
+name_en = "India"
+iso = "IN"
+
+[identifier]
+name = "Permanent Account Number (PAN)"
+name_en = "Permanent Account Number (PAN)"
+reference_title = "Permanent account number"
+reference_url = "https://en.wikipedia.org/wiki/Permanent_account_number"
+description = "Ten characters, AAAAA9999A, issued by the Income Tax Department: a three-letter series, a letter for the holder's status (P for an individual), the first letter of the surname or name, a four-digit serial from 0001 to 9999 and a check letter whose algorithm is not published."
+where_found = "Printed on the PAN card and e-PAN, and on tax returns, Form 16 and TDS certificates, bank account opening forms and invoices."
+format = "Ten characters, AAAAA9999A, issued by the Income Tax Department: a three-letter series, a letter for the holder's status (P for an individual), the first letter of the surname or name, a four-digit serial from 0001 to 9999 and a check letter whose algorithm is not published."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "open"
+detail = "no validator yet (research-candidate-identifiers.md)"

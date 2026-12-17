@@ -1,7 +1,7 @@
 # Python validator definitions
 
-`generator/python/defs/*.py` are the Python twins of `generator/defs/*.rs` (and of
-`generator/ts/defs/*.ts` and `generator/java/defs/*.java`): one section per Rust section, same
+`<crate>/defs/python.py` are the Python twins of `<crate>/defs/rust.rs` (and of
+`<crate>/defs/typescript.ts` and `<crate>/defs/java.java`): one section per Rust section, same
 order, same header, written with Python comments: `# ==== name`. `generate_python.py` takes each
 package's names, documentation, example, compaction note and worked examples from the **Rust**
 def, so the languages cannot drift; from the Python def it takes only the code and the extra
@@ -104,7 +104,7 @@ def test_rejects_a_wrong_check_digit() -> None:
 Tools: ruff, mypy and pytest on PATH, or `PYTOOLS=<virtualenv>` holding them.
 
 ```sh
-python3 -I generator/python/generate_python.py <def-name>...     # writes <crate>/<crate>-python/
+python3 -I generator/python/generate_python.py <slug-or-crate>...    # writes <crate>/implementations/python/
 generator/python/check.sh $(python3 -I generator/lang_common.py python 1-europe.rs)
-python3 -I generator/difftest_langs.py --lang python --work python-1 <def-name>...
+python3 -I generator/difftest_langs.py --lang python --work python-1 <slug-or-crate>...
 ```

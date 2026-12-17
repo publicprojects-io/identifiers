@@ -1,0 +1,35 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "belgique-numero-de-registre-national"
+crate = "belgique-numero-de-registre-national"
+owner_team = "publicprojects-io/belgique-numero-de-registre-national-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+    ["85.07.30-033.28", "ok"],
+    ["85.07.30-033.29", "checksum"],
+    ["85.19.30-033.28", "date"],
+    ["85.07.32-033.28", "date"],
+    ["85.07.30-000.28", "structure"],
+    ["85.07.30-033.2", "length"],
+    ["85.07.30-033.2x", "characters"],
+]
+
+[country]
+name = "Belgique / België / Belgien"
+name_en = "Belgium"
+iso = "BE"
+
+[identifier]
+name = "Numéro de Registre National / Rijksregisternummer (NRN)"
+name_en = "National Register Number (NRN)"
+reference_title = "National identification number — Belgium"
+reference_url = "https://en.wikipedia.org/wiki/National_identification_number#Belgium"
+description = "Eleven digits where the first six are the date of birth (YYMMDD), the next three are a serial ordering number (odd for men, even for women), and the last two are a Modulus-97 check digit."
+where_found = "Belgian electronic identity card (eID), SIS social-security card, passport, residence permit, and tax/health correspondence."
+format = "11 digits where the first 6 are the date of birth (YYMMDD), the next 3 are an ordering number (uneven for men, even for women) and the last 2 a check digit."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "validated"
+detail = "validateBelgiqueRegistreNational"

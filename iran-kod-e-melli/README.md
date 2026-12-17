@@ -29,9 +29,9 @@ issued or belongs to a particular person.
 
 ## Specification
 
-- [Language-neutral specification](../specifications/iran-kod-e-melli-with-specifications/spec/index.md)
-- [Algorithm (pseudocode)](../specifications/iran-kod-e-melli-with-specifications/spec/algorithm.md)
-- [Test vectors (JSON)](../specifications/iran-kod-e-melli-with-specifications/test-vectors.json)
+- [Language-neutral specification](specifications/spec/index.md)
+- [Algorithm (pseudocode)](specifications/spec/algorithm.md)
+- [Test vectors (JSON)](specifications/test-vectors.json)
 - [Iranian identity card](https://en.wikipedia.org/wiki/Iranian_identity_card)
 
 ## Implementations
@@ -41,21 +41,30 @@ crate on every input:
 
 | Language | Package | Documentation | Package spec |
 |---|---|---|---|
-| C | [`iran-kod-e-melli-c`](iran-kod-e-melli-c/) | [README](iran-kod-e-melli-c/README.md) | [spec](iran-kod-e-melli-c/spec/index.md) |
-| C++ | [`iran-kod-e-melli-cpp`](iran-kod-e-melli-cpp/) | [README](iran-kod-e-melli-cpp/README.md) | [spec](iran-kod-e-melli-cpp/spec/index.md) |
-| C# | [`iran-kod-e-melli-csharp`](iran-kod-e-melli-csharp/) | [README](iran-kod-e-melli-csharp/README.md) | [spec](iran-kod-e-melli-csharp/spec/index.md) |
-| Elixir | [`iran-kod-e-melli-elixir`](iran-kod-e-melli-elixir/) | [README](iran-kod-e-melli-elixir/README.md) | [spec](iran-kod-e-melli-elixir/spec/index.md) |
-| Go | [`iran-kod-e-melli-go`](iran-kod-e-melli-go/) | [README](iran-kod-e-melli-go/README.md) | [spec](iran-kod-e-melli-go/spec/index.md) |
-| Java | [`iran-kod-e-melli-java`](iran-kod-e-melli-java/) | [README](iran-kod-e-melli-java/README.md) | [spec](iran-kod-e-melli-java/spec/index.md) |
-| JavaScript | [`iran-kod-e-melli-javascript`](iran-kod-e-melli-javascript/) | [README](iran-kod-e-melli-javascript/README.md) | [spec](iran-kod-e-melli-javascript/spec/index.md) |
-| Kotlin | [`iran-kod-e-melli-kotlin`](iran-kod-e-melli-kotlin/) | [README](iran-kod-e-melli-kotlin/README.md) | [spec](iran-kod-e-melli-kotlin/spec/index.md) |
-| PHP | [`iran-kod-e-melli-php`](iran-kod-e-melli-php/) | [README](iran-kod-e-melli-php/README.md) | [spec](iran-kod-e-melli-php/spec/index.md) |
-| Python | [`iran-kod-e-melli-python`](iran-kod-e-melli-python/) | [README](iran-kod-e-melli-python/README.md) | [spec](iran-kod-e-melli-python/spec/index.md) |
-| Ruby | [`iran-kod-e-melli-ruby`](iran-kod-e-melli-ruby/) | [README](iran-kod-e-melli-ruby/README.md) | [spec](iran-kod-e-melli-ruby/spec/index.md) |
-| Rust | [`iran-kod-e-melli-rust`](iran-kod-e-melli-rust/) | [README](iran-kod-e-melli-rust/README.md) | [spec](iran-kod-e-melli-rust/spec/index.md) |
-| Swift | [`iran-kod-e-melli-swift`](iran-kod-e-melli-swift/) | [README](iran-kod-e-melli-swift/README.md) | [spec](iran-kod-e-melli-swift/spec/index.md) |
-| TypeScript | [`iran-kod-e-melli-typescript`](iran-kod-e-melli-typescript/) | [README](iran-kod-e-melli-typescript/README.md) | [spec](iran-kod-e-melli-typescript/spec/index.md) |
-| Zig | [`iran-kod-e-melli-zig`](iran-kod-e-melli-zig/) | [README](iran-kod-e-melli-zig/README.md) | [spec](iran-kod-e-melli-zig/spec/index.md) |
+| C | [`implementations/c/`](implementations/c/) | [README](implementations/c/README.md) | [spec](implementations/c/spec/index.md) |
+| C++ | [`implementations/cpp/`](implementations/cpp/) | [README](implementations/cpp/README.md) | [spec](implementations/cpp/spec/index.md) |
+| C# | [`implementations/csharp/`](implementations/csharp/) | [README](implementations/csharp/README.md) | [spec](implementations/csharp/spec/index.md) |
+| Elixir | [`implementations/elixir/`](implementations/elixir/) | [README](implementations/elixir/README.md) | [spec](implementations/elixir/spec/index.md) |
+| Go | [`implementations/go/`](implementations/go/) | [README](implementations/go/README.md) | [spec](implementations/go/spec/index.md) |
+| Java | [`implementations/java/`](implementations/java/) | [README](implementations/java/README.md) | [spec](implementations/java/spec/index.md) |
+| JavaScript | [`implementations/javascript/`](implementations/javascript/) | [README](implementations/javascript/README.md) | [spec](implementations/javascript/spec/index.md) |
+| Kotlin | [`implementations/kotlin/`](implementations/kotlin/) | [README](implementations/kotlin/README.md) | [spec](implementations/kotlin/spec/index.md) |
+| PHP | [`implementations/php/`](implementations/php/) | [README](implementations/php/README.md) | [spec](implementations/php/spec/index.md) |
+| Python | [`implementations/python/`](implementations/python/) | [README](implementations/python/README.md) | [spec](implementations/python/spec/index.md) |
+| Ruby | [`implementations/ruby/`](implementations/ruby/) | [README](implementations/ruby/README.md) | [spec](implementations/ruby/spec/index.md) |
+| Rust | [`implementations/rust/`](implementations/rust/) | [README](implementations/rust/README.md) | [spec](implementations/rust/spec/index.md) |
+| Swift | [`implementations/swift/`](implementations/swift/) | [README](implementations/swift/README.md) | [spec](implementations/swift/spec/index.md) |
+| TypeScript | [`implementations/typescript/`](implementations/typescript/) | [README](implementations/typescript/README.md) | [spec](implementations/typescript/spec/index.md) |
+| Zig | [`implementations/zig/`](implementations/zig/) | [README](implementations/zig/README.md) | [spec](implementations/zig/spec/index.md) |
+
+## Repository and ownership
+
+This is the repository [`publicprojects-io/iran-kod-e-melli`](https://github.com/publicprojects-io/iran-kod-e-melli),
+administered by the `publicprojects-io/iran-kod-e-melli-maintainers` team. Its hand-written inputs are `identifier.toml` (names,
+description, references and worked vectors) and `defs/` (the validator in each language and the
+specification's algorithm fragment); everything else is generated from them by the shared
+generator in [`publicprojects-io/identifiers`](https://github.com/publicprojects-io/identifiers).
+Change the inputs, regenerate, and every package and the specification change together.
 
 ## Privacy and security
 
@@ -65,4 +74,4 @@ store, or transmit input, and their errors carry no part of the rejected value.
 
 ## License
 
-MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](../LICENSE.md).
+MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](LICENSE.md).

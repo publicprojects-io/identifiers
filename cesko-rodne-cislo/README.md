@@ -29,9 +29,9 @@ issued or belongs to a particular person.
 
 ## Specification
 
-- [Language-neutral specification](../specifications/cesko-rodne-cislo-with-specifications/spec/index.md)
-- [Algorithm (pseudocode)](../specifications/cesko-rodne-cislo-with-specifications/spec/algorithm.md)
-- [Test vectors (JSON)](../specifications/cesko-rodne-cislo-with-specifications/test-vectors.json)
+- [Language-neutral specification](specifications/spec/index.md)
+- [Algorithm (pseudocode)](specifications/spec/algorithm.md)
+- [Test vectors (JSON)](specifications/test-vectors.json)
 - [National identification number — Czech Republic](https://en.wikipedia.org/wiki/National_identification_number#Czech_Republic)
 
 ## Implementations
@@ -41,21 +41,30 @@ crate on every input:
 
 | Language | Package | Documentation | Package spec |
 |---|---|---|---|
-| C | [`cesko-rodne-cislo-c`](cesko-rodne-cislo-c/) | [README](cesko-rodne-cislo-c/README.md) | [spec](cesko-rodne-cislo-c/spec/index.md) |
-| C++ | [`cesko-rodne-cislo-cpp`](cesko-rodne-cislo-cpp/) | [README](cesko-rodne-cislo-cpp/README.md) | [spec](cesko-rodne-cislo-cpp/spec/index.md) |
-| C# | [`cesko-rodne-cislo-csharp`](cesko-rodne-cislo-csharp/) | [README](cesko-rodne-cislo-csharp/README.md) | [spec](cesko-rodne-cislo-csharp/spec/index.md) |
-| Elixir | [`cesko-rodne-cislo-elixir`](cesko-rodne-cislo-elixir/) | [README](cesko-rodne-cislo-elixir/README.md) | [spec](cesko-rodne-cislo-elixir/spec/index.md) |
-| Go | [`cesko-rodne-cislo-go`](cesko-rodne-cislo-go/) | [README](cesko-rodne-cislo-go/README.md) | [spec](cesko-rodne-cislo-go/spec/index.md) |
-| Java | [`cesko-rodne-cislo-java`](cesko-rodne-cislo-java/) | [README](cesko-rodne-cislo-java/README.md) | [spec](cesko-rodne-cislo-java/spec/index.md) |
-| JavaScript | [`cesko-rodne-cislo-javascript`](cesko-rodne-cislo-javascript/) | [README](cesko-rodne-cislo-javascript/README.md) | [spec](cesko-rodne-cislo-javascript/spec/index.md) |
-| Kotlin | [`cesko-rodne-cislo-kotlin`](cesko-rodne-cislo-kotlin/) | [README](cesko-rodne-cislo-kotlin/README.md) | [spec](cesko-rodne-cislo-kotlin/spec/index.md) |
-| PHP | [`cesko-rodne-cislo-php`](cesko-rodne-cislo-php/) | [README](cesko-rodne-cislo-php/README.md) | [spec](cesko-rodne-cislo-php/spec/index.md) |
-| Python | [`cesko-rodne-cislo-python`](cesko-rodne-cislo-python/) | [README](cesko-rodne-cislo-python/README.md) | [spec](cesko-rodne-cislo-python/spec/index.md) |
-| Ruby | [`cesko-rodne-cislo-ruby`](cesko-rodne-cislo-ruby/) | [README](cesko-rodne-cislo-ruby/README.md) | [spec](cesko-rodne-cislo-ruby/spec/index.md) |
-| Rust | [`cesko-rodne-cislo-rust`](cesko-rodne-cislo-rust/) | [README](cesko-rodne-cislo-rust/README.md) | [spec](cesko-rodne-cislo-rust/spec/index.md) |
-| Swift | [`cesko-rodne-cislo-swift`](cesko-rodne-cislo-swift/) | [README](cesko-rodne-cislo-swift/README.md) | [spec](cesko-rodne-cislo-swift/spec/index.md) |
-| TypeScript | [`cesko-rodne-cislo-typescript`](cesko-rodne-cislo-typescript/) | [README](cesko-rodne-cislo-typescript/README.md) | [spec](cesko-rodne-cislo-typescript/spec/index.md) |
-| Zig | [`cesko-rodne-cislo-zig`](cesko-rodne-cislo-zig/) | [README](cesko-rodne-cislo-zig/README.md) | [spec](cesko-rodne-cislo-zig/spec/index.md) |
+| C | [`implementations/c/`](implementations/c/) | [README](implementations/c/README.md) | [spec](implementations/c/spec/index.md) |
+| C++ | [`implementations/cpp/`](implementations/cpp/) | [README](implementations/cpp/README.md) | [spec](implementations/cpp/spec/index.md) |
+| C# | [`implementations/csharp/`](implementations/csharp/) | [README](implementations/csharp/README.md) | [spec](implementations/csharp/spec/index.md) |
+| Elixir | [`implementations/elixir/`](implementations/elixir/) | [README](implementations/elixir/README.md) | [spec](implementations/elixir/spec/index.md) |
+| Go | [`implementations/go/`](implementations/go/) | [README](implementations/go/README.md) | [spec](implementations/go/spec/index.md) |
+| Java | [`implementations/java/`](implementations/java/) | [README](implementations/java/README.md) | [spec](implementations/java/spec/index.md) |
+| JavaScript | [`implementations/javascript/`](implementations/javascript/) | [README](implementations/javascript/README.md) | [spec](implementations/javascript/spec/index.md) |
+| Kotlin | [`implementations/kotlin/`](implementations/kotlin/) | [README](implementations/kotlin/README.md) | [spec](implementations/kotlin/spec/index.md) |
+| PHP | [`implementations/php/`](implementations/php/) | [README](implementations/php/README.md) | [spec](implementations/php/spec/index.md) |
+| Python | [`implementations/python/`](implementations/python/) | [README](implementations/python/README.md) | [spec](implementations/python/spec/index.md) |
+| Ruby | [`implementations/ruby/`](implementations/ruby/) | [README](implementations/ruby/README.md) | [spec](implementations/ruby/spec/index.md) |
+| Rust | [`implementations/rust/`](implementations/rust/) | [README](implementations/rust/README.md) | [spec](implementations/rust/spec/index.md) |
+| Swift | [`implementations/swift/`](implementations/swift/) | [README](implementations/swift/README.md) | [spec](implementations/swift/spec/index.md) |
+| TypeScript | [`implementations/typescript/`](implementations/typescript/) | [README](implementations/typescript/README.md) | [spec](implementations/typescript/spec/index.md) |
+| Zig | [`implementations/zig/`](implementations/zig/) | [README](implementations/zig/README.md) | [spec](implementations/zig/spec/index.md) |
+
+## Repository and ownership
+
+This is the repository [`publicprojects-io/cesko-rodne-cislo`](https://github.com/publicprojects-io/cesko-rodne-cislo),
+administered by the `publicprojects-io/cesko-rodne-cislo-maintainers` team. Its hand-written inputs are `identifier.toml` (names,
+description, references and worked vectors) and `defs/` (the validator in each language and the
+specification's algorithm fragment); everything else is generated from them by the shared
+generator in [`publicprojects-io/identifiers`](https://github.com/publicprojects-io/identifiers).
+Change the inputs, regenerate, and every package and the specification change together.
 
 ## Privacy and security
 
@@ -65,4 +74,4 @@ store, or transmit input, and their errors carry no part of the rejected value.
 
 ## License
 
-MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](../LICENSE.md).
+MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](LICENSE.md).

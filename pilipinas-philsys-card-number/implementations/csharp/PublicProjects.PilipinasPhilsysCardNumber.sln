@@ -1,0 +1,31 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PublicProjects.PilipinasPhilsysCardNumber", "src\PublicProjects.PilipinasPhilsysCardNumber\PublicProjects.PilipinasPhilsysCardNumber.csproj", "{134D0C95-A43C-527A-8824-3BE5E9D90DB4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PublicProjects.PilipinasPhilsysCardNumber.Tests", "tests\PublicProjects.PilipinasPhilsysCardNumber.Tests\PublicProjects.PilipinasPhilsysCardNumber.Tests.csproj", "{F3A5C454-E5B0-50B1-A5F7-B80740B12DF8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{134D0C95-A43C-527A-8824-3BE5E9D90DB4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{134D0C95-A43C-527A-8824-3BE5E9D90DB4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{134D0C95-A43C-527A-8824-3BE5E9D90DB4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{134D0C95-A43C-527A-8824-3BE5E9D90DB4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F3A5C454-E5B0-50B1-A5F7-B80740B12DF8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F3A5C454-E5B0-50B1-A5F7-B80740B12DF8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F3A5C454-E5B0-50B1-A5F7-B80740B12DF8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F3A5C454-E5B0-50B1-A5F7-B80740B12DF8}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {31C59B1A-413D-5A30-9116-917CDC1408C5}
+	EndGlobalSection
+EndGlobal

@@ -29,9 +29,9 @@ issued or belongs to a particular person.
 
 ## Specification
 
-- [Language-neutral specification](../specifications/malaysia-kad-pengenalan-with-specifications/spec/index.md)
-- [Algorithm (pseudocode)](../specifications/malaysia-kad-pengenalan-with-specifications/spec/algorithm.md)
-- [Test vectors (JSON)](../specifications/malaysia-kad-pengenalan-with-specifications/test-vectors.json)
+- [Language-neutral specification](specifications/spec/index.md)
+- [Algorithm (pseudocode)](specifications/spec/algorithm.md)
+- [Test vectors (JSON)](specifications/test-vectors.json)
 - [MyKad](https://en.wikipedia.org/wiki/MyKad)
 
 ## Implementations
@@ -41,21 +41,30 @@ crate on every input:
 
 | Language | Package | Documentation | Package spec |
 |---|---|---|---|
-| C | [`malaysia-kad-pengenalan-c`](malaysia-kad-pengenalan-c/) | [README](malaysia-kad-pengenalan-c/README.md) | [spec](malaysia-kad-pengenalan-c/spec/index.md) |
-| C++ | [`malaysia-kad-pengenalan-cpp`](malaysia-kad-pengenalan-cpp/) | [README](malaysia-kad-pengenalan-cpp/README.md) | [spec](malaysia-kad-pengenalan-cpp/spec/index.md) |
-| C# | [`malaysia-kad-pengenalan-csharp`](malaysia-kad-pengenalan-csharp/) | [README](malaysia-kad-pengenalan-csharp/README.md) | [spec](malaysia-kad-pengenalan-csharp/spec/index.md) |
-| Elixir | [`malaysia-kad-pengenalan-elixir`](malaysia-kad-pengenalan-elixir/) | [README](malaysia-kad-pengenalan-elixir/README.md) | [spec](malaysia-kad-pengenalan-elixir/spec/index.md) |
-| Go | [`malaysia-kad-pengenalan-go`](malaysia-kad-pengenalan-go/) | [README](malaysia-kad-pengenalan-go/README.md) | [spec](malaysia-kad-pengenalan-go/spec/index.md) |
-| Java | [`malaysia-kad-pengenalan-java`](malaysia-kad-pengenalan-java/) | [README](malaysia-kad-pengenalan-java/README.md) | [spec](malaysia-kad-pengenalan-java/spec/index.md) |
-| JavaScript | [`malaysia-kad-pengenalan-javascript`](malaysia-kad-pengenalan-javascript/) | [README](malaysia-kad-pengenalan-javascript/README.md) | [spec](malaysia-kad-pengenalan-javascript/spec/index.md) |
-| Kotlin | [`malaysia-kad-pengenalan-kotlin`](malaysia-kad-pengenalan-kotlin/) | [README](malaysia-kad-pengenalan-kotlin/README.md) | [spec](malaysia-kad-pengenalan-kotlin/spec/index.md) |
-| PHP | [`malaysia-kad-pengenalan-php`](malaysia-kad-pengenalan-php/) | [README](malaysia-kad-pengenalan-php/README.md) | [spec](malaysia-kad-pengenalan-php/spec/index.md) |
-| Python | [`malaysia-kad-pengenalan-python`](malaysia-kad-pengenalan-python/) | [README](malaysia-kad-pengenalan-python/README.md) | [spec](malaysia-kad-pengenalan-python/spec/index.md) |
-| Ruby | [`malaysia-kad-pengenalan-ruby`](malaysia-kad-pengenalan-ruby/) | [README](malaysia-kad-pengenalan-ruby/README.md) | [spec](malaysia-kad-pengenalan-ruby/spec/index.md) |
-| Rust | [`malaysia-kad-pengenalan-rust`](malaysia-kad-pengenalan-rust/) | [README](malaysia-kad-pengenalan-rust/README.md) | [spec](malaysia-kad-pengenalan-rust/spec/index.md) |
-| Swift | [`malaysia-kad-pengenalan-swift`](malaysia-kad-pengenalan-swift/) | [README](malaysia-kad-pengenalan-swift/README.md) | [spec](malaysia-kad-pengenalan-swift/spec/index.md) |
-| TypeScript | [`malaysia-kad-pengenalan-typescript`](malaysia-kad-pengenalan-typescript/) | [README](malaysia-kad-pengenalan-typescript/README.md) | [spec](malaysia-kad-pengenalan-typescript/spec/index.md) |
-| Zig | [`malaysia-kad-pengenalan-zig`](malaysia-kad-pengenalan-zig/) | [README](malaysia-kad-pengenalan-zig/README.md) | [spec](malaysia-kad-pengenalan-zig/spec/index.md) |
+| C | [`implementations/c/`](implementations/c/) | [README](implementations/c/README.md) | [spec](implementations/c/spec/index.md) |
+| C++ | [`implementations/cpp/`](implementations/cpp/) | [README](implementations/cpp/README.md) | [spec](implementations/cpp/spec/index.md) |
+| C# | [`implementations/csharp/`](implementations/csharp/) | [README](implementations/csharp/README.md) | [spec](implementations/csharp/spec/index.md) |
+| Elixir | [`implementations/elixir/`](implementations/elixir/) | [README](implementations/elixir/README.md) | [spec](implementations/elixir/spec/index.md) |
+| Go | [`implementations/go/`](implementations/go/) | [README](implementations/go/README.md) | [spec](implementations/go/spec/index.md) |
+| Java | [`implementations/java/`](implementations/java/) | [README](implementations/java/README.md) | [spec](implementations/java/spec/index.md) |
+| JavaScript | [`implementations/javascript/`](implementations/javascript/) | [README](implementations/javascript/README.md) | [spec](implementations/javascript/spec/index.md) |
+| Kotlin | [`implementations/kotlin/`](implementations/kotlin/) | [README](implementations/kotlin/README.md) | [spec](implementations/kotlin/spec/index.md) |
+| PHP | [`implementations/php/`](implementations/php/) | [README](implementations/php/README.md) | [spec](implementations/php/spec/index.md) |
+| Python | [`implementations/python/`](implementations/python/) | [README](implementations/python/README.md) | [spec](implementations/python/spec/index.md) |
+| Ruby | [`implementations/ruby/`](implementations/ruby/) | [README](implementations/ruby/README.md) | [spec](implementations/ruby/spec/index.md) |
+| Rust | [`implementations/rust/`](implementations/rust/) | [README](implementations/rust/README.md) | [spec](implementations/rust/spec/index.md) |
+| Swift | [`implementations/swift/`](implementations/swift/) | [README](implementations/swift/README.md) | [spec](implementations/swift/spec/index.md) |
+| TypeScript | [`implementations/typescript/`](implementations/typescript/) | [README](implementations/typescript/README.md) | [spec](implementations/typescript/spec/index.md) |
+| Zig | [`implementations/zig/`](implementations/zig/) | [README](implementations/zig/README.md) | [spec](implementations/zig/spec/index.md) |
+
+## Repository and ownership
+
+This is the repository [`publicprojects-io/malaysia-kad-pengenalan`](https://github.com/publicprojects-io/malaysia-kad-pengenalan),
+administered by the `publicprojects-io/malaysia-kad-pengenalan-maintainers` team. Its hand-written inputs are `identifier.toml` (names,
+description, references and worked vectors) and `defs/` (the validator in each language and the
+specification's algorithm fragment); everything else is generated from them by the shared
+generator in [`publicprojects-io/identifiers`](https://github.com/publicprojects-io/identifiers).
+Change the inputs, regenerate, and every package and the specification change together.
 
 ## Privacy and security
 
@@ -65,4 +74,4 @@ store, or transmit input, and their errors carry no part of the rejected value.
 
 ## License
 
-MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](../LICENSE.md).
+MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](LICENSE.md).

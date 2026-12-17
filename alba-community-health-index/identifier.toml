@@ -1,0 +1,28 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "alba-community-health-index"
+crate = "alba-community-health-index"
+owner_team = "publicprojects-io/alba-community-health-index-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+]
+
+[country]
+name = "Alba"
+name_en = "Scotland"
+iso = "GB-SCT"
+
+[identifier]
+name = "Community Health Index (CHI) Number"
+name_en = "Community Health Index (CHI) Number"
+reference_title = "National Health Service Central Register"
+reference_url = "https://en.wikipedia.org/wiki/National_Health_Service_Central_Register"
+description = "Ten-digit number identifying every patient registered with NHS Scotland; encodes the date of birth (DDMMYY), two random digits, a sex digit (odd male, even female), and a Modulus-11 check digit."
+where_found = "Printed on the NHS Scotland medical card, prescriptions, GP correspondence, hospital appointment letters, and the NHS Inform patient portal."
+format = "10 digits encoding date of birth (DDMMYY) + two random digits + a sex digit (odd male, even female) + a Modulus-11 check digit."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "open"
+detail = "no validator yet (tasks.md P43-T3)"

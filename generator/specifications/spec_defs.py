@@ -1,9 +1,9 @@
 """What the Rust def sections say, for the specification generator and its checker.
 
-Reads generator/defs/*.rs (through generate.py) and answers, for each def section: the error
+Reads each identifier's defs/rust.rs (through generate.py) and answers, for each def section: the error
 kinds its validator can report, the shared helpers and private functions it calls, and whether
 it defines a custom `compact` or a public advisory function. Also lints the hand-written
-algorithm fragments in generator/specifications/algorithms/ against those facts.
+algorithm fragments (each identifier's defs/algorithm.md) against those facts.
 """
 
 import re
@@ -15,17 +15,16 @@ sys.path.insert(0, str(HERE.parent))
 import lang_common as lc  # noqa: E402
 from lang_common import rs  # noqa: E402
 
-ALGORITHMS = HERE / "algorithms"
 DEFAULT_COMPACT = "fn compact(value: &str) -> String { strip_separators(value) }"
 
 
 def def_sections():
     """{def name: meta} in file order, meta as generate.load_defs gives it, plus 'file'."""
     out = {}
-    for path in sorted((rs.HERE / "defs").glob("*.rs")):
+    for path in rs.def_files("rust.rs"):
         names = re.findall(r"^// ==== (\S+)", path.read_text(encoding="utf-8"), flags=re.M)
         for name in names:
-            out[name] = {"file": path.name}
+            out[name] = {"file": f"{path.parent.parent.name}/defs/{path.name}"}
     defs = rs.load_defs()
     names = lc.ts.rust_def_names()
     for slug, name in names.items():
@@ -49,9 +48,14 @@ def facts(meta):
     }
 
 
+def fragment_path(name):
+    """The algorithm fragment of a def: defs/algorithm.md in its identifier's directory."""
+    return rs.identifier_dir(rs.NAME_OVERRIDES.get(name, name)) / "defs" / "algorithm.md"
+
+
 def lint_fragment(name, meta, text=None):
-    """Problems with algorithms/<name>.md, as a list of strings (empty when it is fine)."""
-    path = ALGORITHMS / f"{name}.md"
+    """Problems with an identifier's defs/algorithm.md, as a list of strings (empty when it is fine)."""
+    path = fragment_path(name)
     if text is None:
         if not path.exists():
             return [f"{name}: no algorithm file {path.relative_to(rs.ROOT)}"]
@@ -103,8 +107,4 @@ def lint_all(only=()):
         if only and name not in only:
             continue
         problems += lint_fragment(name, meta)
-    known = set(sections)
-    for path in sorted(ALGORITHMS.glob("*.md")):
-        if path.stem not in known:
-            problems.append(f"{path.stem}: algorithm file for an unknown def")
     return problems

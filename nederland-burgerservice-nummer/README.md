@@ -29,9 +29,9 @@ issued or belongs to a particular person.
 
 ## Specification
 
-- [Language-neutral specification](../specifications/nederland-burgerservice-nummer-with-specifications/spec/index.md)
-- [Algorithm (pseudocode)](../specifications/nederland-burgerservice-nummer-with-specifications/spec/algorithm.md)
-- [Test vectors (JSON)](../specifications/nederland-burgerservice-nummer-with-specifications/test-vectors.json)
+- [Language-neutral specification](specifications/spec/index.md)
+- [Algorithm (pseudocode)](specifications/spec/algorithm.md)
+- [Test vectors (JSON)](specifications/test-vectors.json)
 - [Burgerservicenummer](https://en.wikipedia.org/wiki/Burgerservicenummer)
 
 ## Implementations
@@ -41,21 +41,30 @@ crate on every input:
 
 | Language | Package | Documentation | Package spec |
 |---|---|---|---|
-| C | [`nederland-burgerservice-nummer-c`](nederland-burgerservice-nummer-c/) | [README](nederland-burgerservice-nummer-c/README.md) | [spec](nederland-burgerservice-nummer-c/spec/index.md) |
-| C++ | [`nederland-burgerservice-nummer-cpp`](nederland-burgerservice-nummer-cpp/) | [README](nederland-burgerservice-nummer-cpp/README.md) | [spec](nederland-burgerservice-nummer-cpp/spec/index.md) |
-| C# | [`nederland-burgerservice-nummer-csharp`](nederland-burgerservice-nummer-csharp/) | [README](nederland-burgerservice-nummer-csharp/README.md) | [spec](nederland-burgerservice-nummer-csharp/spec/index.md) |
-| Elixir | [`nederland-burgerservice-nummer-elixir`](nederland-burgerservice-nummer-elixir/) | [README](nederland-burgerservice-nummer-elixir/README.md) | [spec](nederland-burgerservice-nummer-elixir/spec/index.md) |
-| Go | [`nederland-burgerservice-nummer-go`](nederland-burgerservice-nummer-go/) | [README](nederland-burgerservice-nummer-go/README.md) | [spec](nederland-burgerservice-nummer-go/spec/index.md) |
-| Java | [`nederland-burgerservice-nummer-java`](nederland-burgerservice-nummer-java/) | [README](nederland-burgerservice-nummer-java/README.md) | [spec](nederland-burgerservice-nummer-java/spec/index.md) |
-| JavaScript | [`nederland-burgerservice-nummer-javascript`](nederland-burgerservice-nummer-javascript/) | [README](nederland-burgerservice-nummer-javascript/README.md) | [spec](nederland-burgerservice-nummer-javascript/spec/index.md) |
-| Kotlin | [`nederland-burgerservice-nummer-kotlin`](nederland-burgerservice-nummer-kotlin/) | [README](nederland-burgerservice-nummer-kotlin/README.md) | [spec](nederland-burgerservice-nummer-kotlin/spec/index.md) |
-| PHP | [`nederland-burgerservice-nummer-php`](nederland-burgerservice-nummer-php/) | [README](nederland-burgerservice-nummer-php/README.md) | [spec](nederland-burgerservice-nummer-php/spec/index.md) |
-| Python | [`nederland-burgerservice-nummer-python`](nederland-burgerservice-nummer-python/) | [README](nederland-burgerservice-nummer-python/README.md) | [spec](nederland-burgerservice-nummer-python/spec/index.md) |
-| Ruby | [`nederland-burgerservice-nummer-ruby`](nederland-burgerservice-nummer-ruby/) | [README](nederland-burgerservice-nummer-ruby/README.md) | [spec](nederland-burgerservice-nummer-ruby/spec/index.md) |
-| Rust | [`nederland-burgerservice-nummer-rust`](nederland-burgerservice-nummer-rust/) | [README](nederland-burgerservice-nummer-rust/README.md) | [spec](nederland-burgerservice-nummer-rust/spec/index.md) |
-| Swift | [`nederland-burgerservice-nummer-swift`](nederland-burgerservice-nummer-swift/) | [README](nederland-burgerservice-nummer-swift/README.md) | [spec](nederland-burgerservice-nummer-swift/spec/index.md) |
-| TypeScript | [`nederland-burgerservice-nummer-typescript`](nederland-burgerservice-nummer-typescript/) | [README](nederland-burgerservice-nummer-typescript/README.md) | [spec](nederland-burgerservice-nummer-typescript/spec/index.md) |
-| Zig | [`nederland-burgerservice-nummer-zig`](nederland-burgerservice-nummer-zig/) | [README](nederland-burgerservice-nummer-zig/README.md) | [spec](nederland-burgerservice-nummer-zig/spec/index.md) |
+| C | [`implementations/c/`](implementations/c/) | [README](implementations/c/README.md) | [spec](implementations/c/spec/index.md) |
+| C++ | [`implementations/cpp/`](implementations/cpp/) | [README](implementations/cpp/README.md) | [spec](implementations/cpp/spec/index.md) |
+| C# | [`implementations/csharp/`](implementations/csharp/) | [README](implementations/csharp/README.md) | [spec](implementations/csharp/spec/index.md) |
+| Elixir | [`implementations/elixir/`](implementations/elixir/) | [README](implementations/elixir/README.md) | [spec](implementations/elixir/spec/index.md) |
+| Go | [`implementations/go/`](implementations/go/) | [README](implementations/go/README.md) | [spec](implementations/go/spec/index.md) |
+| Java | [`implementations/java/`](implementations/java/) | [README](implementations/java/README.md) | [spec](implementations/java/spec/index.md) |
+| JavaScript | [`implementations/javascript/`](implementations/javascript/) | [README](implementations/javascript/README.md) | [spec](implementations/javascript/spec/index.md) |
+| Kotlin | [`implementations/kotlin/`](implementations/kotlin/) | [README](implementations/kotlin/README.md) | [spec](implementations/kotlin/spec/index.md) |
+| PHP | [`implementations/php/`](implementations/php/) | [README](implementations/php/README.md) | [spec](implementations/php/spec/index.md) |
+| Python | [`implementations/python/`](implementations/python/) | [README](implementations/python/README.md) | [spec](implementations/python/spec/index.md) |
+| Ruby | [`implementations/ruby/`](implementations/ruby/) | [README](implementations/ruby/README.md) | [spec](implementations/ruby/spec/index.md) |
+| Rust | [`implementations/rust/`](implementations/rust/) | [README](implementations/rust/README.md) | [spec](implementations/rust/spec/index.md) |
+| Swift | [`implementations/swift/`](implementations/swift/) | [README](implementations/swift/README.md) | [spec](implementations/swift/spec/index.md) |
+| TypeScript | [`implementations/typescript/`](implementations/typescript/) | [README](implementations/typescript/README.md) | [spec](implementations/typescript/spec/index.md) |
+| Zig | [`implementations/zig/`](implementations/zig/) | [README](implementations/zig/README.md) | [spec](implementations/zig/spec/index.md) |
+
+## Repository and ownership
+
+This is the repository [`publicprojects-io/nederland-burgerservice-nummer`](https://github.com/publicprojects-io/nederland-burgerservice-nummer),
+administered by the `publicprojects-io/nederland-burgerservice-nummer-maintainers` team. Its hand-written inputs are `identifier.toml` (names,
+description, references and worked vectors) and `defs/` (the validator in each language and the
+specification's algorithm fragment); everything else is generated from them by the shared
+generator in [`publicprojects-io/identifiers`](https://github.com/publicprojects-io/identifiers).
+Change the inputs, regenerate, and every package and the specification change together.
 
 ## Privacy and security
 
@@ -65,4 +74,4 @@ store, or transmit input, and their errors carry no part of the rejected value.
 
 ## License
 
-MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](../LICENSE.md).
+MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](LICENSE.md).

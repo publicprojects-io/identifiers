@@ -1,0 +1,31 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PublicProjects.MagyarorszagTajSzam", "src\PublicProjects.MagyarorszagTajSzam\PublicProjects.MagyarorszagTajSzam.csproj", "{626C39B3-D37F-5598-BA41-80207FDB1FD3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PublicProjects.MagyarorszagTajSzam.Tests", "tests\PublicProjects.MagyarorszagTajSzam.Tests\PublicProjects.MagyarorszagTajSzam.Tests.csproj", "{ADA19F41-E41A-5E6B-9913-8F76123FF022}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{626C39B3-D37F-5598-BA41-80207FDB1FD3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{626C39B3-D37F-5598-BA41-80207FDB1FD3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{626C39B3-D37F-5598-BA41-80207FDB1FD3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{626C39B3-D37F-5598-BA41-80207FDB1FD3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{ADA19F41-E41A-5E6B-9913-8F76123FF022}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ADA19F41-E41A-5E6B-9913-8F76123FF022}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ADA19F41-E41A-5E6B-9913-8F76123FF022}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ADA19F41-E41A-5E6B-9913-8F76123FF022}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6071848B-4B7C-52A3-9293-A7CDF97AD8BA}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,38 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "united-kingdom-national-health-service-number"
+crate = "united-kingdom-national-health-service-number"
+owner_team = "publicprojects-io/united-kingdom-national-health-service-number-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+    ["943 476 5919", "ok"],
+    ["9434765919", "ok"],
+    ["943 476 5900", "ok"],
+    ["999 999 9999", "ok"],
+    ["943 476 5918", "checksum"],
+    ["943 476 5960", "checksum"],
+    ["943 476 591", "length"],
+    ["943 476 59190", "length"],
+    ["943 476 591X", "characters"],
+    ["", "characters"],
+]
+
+[country]
+name = "United Kingdom"
+name_en = "United Kingdom"
+iso = "GB"
+
+[identifier]
+name = "National Health Service (NHS) Number"
+name_en = "National Health Service (NHS) Number"
+reference_title = "NHS number"
+reference_url = "https://en.wikipedia.org/wiki/NHS_number"
+description = "Shared NHS numbering scheme across England, Wales, and the Isle of Man: ten digits in 3-3-4 format with a Modulus-11 check digit. Scotland and Tuaisceart Eireann operate parallel schemes (CHI and H&C Number) using the same ten-digit shape."
+where_found = "NHS medical card, GP correspondence, prescriptions, hospital letters, and the NHS App."
+format = "10 digits in 3-3-4 format with a Modulus-11 check digit, shared across England, Wales, and the Isle of Man."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "validated"
+detail = "validateNhsNumber"

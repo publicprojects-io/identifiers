@@ -63,7 +63,7 @@ def inputs_for(examples, rng, slug=""):
 def main():
     info = rs.load_metadata()
     defs = rs.load_defs()
-    vectors = json.loads((rs.HERE / "vectors.json").read_text(encoding="utf-8"))
+    vectors = rs.load_vectors()
     status = rs.load_status()
     helpers, order = rs.load_helpers()
     only = set(sys.argv[1:])
@@ -74,7 +74,7 @@ def main():
         crate = rs.NAME_OVERRIDES.get(slug, slug)
         if only and slug not in only and crate not in only:
             continue
-        pkg = ROOT / crate / f"{crate}-typescript" / "src" / "index.ts"
+        pkg = rs.package_dir(crate, "typescript") / "src" / "index.ts"
         if not pkg.exists():
             continue
         ts = status.get(slug, [slug, "", ""])[2]
@@ -86,7 +86,7 @@ def main():
 
     WORK.mkdir(parents=True, exist_ok=True)
     (WORK / "src").mkdir(exist_ok=True)
-    deps = "\n".join(f'{c.replace("-", "_")} = {{ package = "{c}", path = "../../{c}/{c}-rust" }}' for c in crates)
+    deps = "\n".join(f'{c.replace("-", "_")} = {{ package = "{c}", path = "{rs.package_dir(c, "rust")}" }}' for c in crates)
     (WORK / "Cargo.toml").write_text(f'''[package]
 name = "difftest"
 version = "0.0.0"
@@ -157,7 +157,7 @@ const escape = (s) => [...s].map((c) => /^[A-Za-z0-9]$/.test(c) ? c : `\\\\u{${c
 const out = [];
 for (const { crate, input } of cases) {
     if (!modules.has(crate)) {
-        modules.set(crate, await import(pathToFileURL(`${root}/${crate}/${crate}-typescript/src/index.ts`).href));
+        modules.set(crate, await import(pathToFileURL(`${root}/${crate}/implementations/typescript/src/index.ts`).href));
     }
     const m = modules.get(crate);
     let result;

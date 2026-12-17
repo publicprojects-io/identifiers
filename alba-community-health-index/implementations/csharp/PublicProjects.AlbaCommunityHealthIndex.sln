@@ -1,0 +1,31 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PublicProjects.AlbaCommunityHealthIndex", "src\PublicProjects.AlbaCommunityHealthIndex\PublicProjects.AlbaCommunityHealthIndex.csproj", "{F09275B2-4CA1-50F4-9E08-856635DC2305}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PublicProjects.AlbaCommunityHealthIndex.Tests", "tests\PublicProjects.AlbaCommunityHealthIndex.Tests\PublicProjects.AlbaCommunityHealthIndex.Tests.csproj", "{3947320D-35FF-5366-BB95-84AFEA91E464}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F09275B2-4CA1-50F4-9E08-856635DC2305}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F09275B2-4CA1-50F4-9E08-856635DC2305}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F09275B2-4CA1-50F4-9E08-856635DC2305}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F09275B2-4CA1-50F4-9E08-856635DC2305}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3947320D-35FF-5366-BB95-84AFEA91E464}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3947320D-35FF-5366-BB95-84AFEA91E464}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3947320D-35FF-5366-BB95-84AFEA91E464}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3947320D-35FF-5366-BB95-84AFEA91E464}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BCEEB572-4910-5DC5-B2FD-5FDD2E8BE39F}
+	EndGlobalSection
+EndGlobal

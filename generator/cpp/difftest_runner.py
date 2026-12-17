@@ -151,7 +151,7 @@ int main() {
 
 def run(crates, work, root):
     work.mkdir(parents=True, exist_ok=True)
-    present = [c for c in crates if (root / c / f"{c}-cpp").exists()]
+    present = [c for c in crates if (root / c / "implementations" / "cpp").exists()]
     libs = [(c, c.replace("-", "_")) for c in present]
     includes = "\n".join(f"#include <publicprojects/{lib}.hpp>" for _, lib in libs)
     arms = "\n".join(
@@ -161,7 +161,7 @@ def run(crates, work, root):
     src.write_text(MAIN.replace("__INCLUDES__", includes).replace("__ARMS__", arms), encoding="utf-8")
     flags = []
     for c in present:
-        flags += ["-I", str(root / c / f"{c}-cpp" / "include")]
+        flags += ["-I", str(root / c / "implementations" / "cpp" / "include")]
     cxx = os.environ.get("CXX", "c++")
     subprocess.run([cxx, "-std=c++17", "-O1", "-w", *flags, str(src), "-o", str(work / "runner")], check=True)
     return present, [str(work / "runner")]

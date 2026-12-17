@@ -1,0 +1,32 @@
+// ==== peru-documento-nacional-de-identidad
+function validateCompact(s) {
+    // Only digits and upper-case letters may appear (the check character can be a letter).
+    if (!isUpperAlnum(s)) return "Characters";
+    // Eight digits alone, or eight digits plus the check character.
+    if (s.length !== 8 && s.length !== 9) return "Length";
+    // The DNI number itself (positions 0-7) must be all digits; a letter there is reported as
+    // Characters because the number part allows only digits.
+    if (!isDigits(s.slice(0, 8))) return "Characters";
+    // Without the optional check character there is nothing more to verify.
+    if (s.length === 8) return null;
+    // r = weighted sum of the eight digits (weights 3 2 7 6 5 4 3 2) modulo 11; it indexes
+    // the two equivalent check tables below.
+    const r = weightedSum(digitsOf(s.slice(0, 8)), [3, 2, 7, 6, 5, 4, 3, 2]) % 11;
+    const check = s[8];
+    // The check may be printed as a digit (table 65432110987) or as a letter (table
+    // KJIHGFEDCBA); both encode the same value, so either match is accepted. Else Checksum.
+    return "65432110987"[r] === check || "KJIHGFEDCBA"[r] === check ? null : "Checksum";
+}
+// TESTS
+test("accepts with or without the check character", () => {
+    // The bare eight-digit number has no check to fail.
+    assert.deepEqual(validate("10117410"), { valid: true });
+    // The letter form of the check character is accepted (G pairs with digit 2).
+    assert.deepEqual(validate("10117410-G"), { valid: true });
+    // A wrong check digit is rejected.
+    assert.deepEqual(validate("10117410-3"), { valid: false, error: "Checksum" });
+});
+
+test("covers worked cases", () => {
+    assert.deepEqual(validate("1011741020"), { valid: false, error: "Length" });
+});

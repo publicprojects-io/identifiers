@@ -1,0 +1,61 @@
+{
+  "identifier": "polska-numer-identyfikacji-podatkowej",
+  "crate": "polska-numer-identyfikacji-podatkowej",
+  "version": "0.1.0",
+  "kinds": {
+    "Characters": "characters that cannot appear in this identifier",
+    "Length": "the wrong number of characters",
+    "Checksum": "the check digit or check letter does not match",
+    "Date": "an embedded date that is not a real calendar date",
+    "Structure": "a structural rule of the scheme is broken"
+  },
+  "vectors": [
+    {
+      "id": "TV-1",
+      "input": "123-456-32-18",
+      "expected": "Ok",
+      "compact": "1234563218"
+    },
+    {
+      "id": "TV-2",
+      "input": "526-025-02-74",
+      "expected": "Ok",
+      "compact": "5260250274"
+    },
+    {
+      "id": "TV-3",
+      "input": "526-025-02",
+      "expected": "Length",
+      "compact": "52602502"
+    },
+    {
+      "id": "TV-4",
+      "input": "0234563218",
+      "expected": "Checksum",
+      "compact": "0234563218"
+    },
+    {
+      "id": "TV-5",
+      "input": "§23-456-32-18",
+      "expected": "Characters",
+      "compact": "§234563218"
+    }
+  ],
+  "compact_vectors": [
+    {
+      "id": "CV-1",
+      "input": "123-456-32-18",
+      "compact": "1234563218"
+    },
+    {
+      "id": "CV-2",
+      "input": "526-025-02-74",
+      "compact": "5260250274"
+    },
+    {
+      "id": "CV-3",
+      "input": "526-025-02",
+      "compact": "52602502"
+    }
+  ]
+}

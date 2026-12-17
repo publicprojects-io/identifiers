@@ -1,0 +1,31 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PublicProjects.MexicoClaveUnicaDeRegistroDePoblacion", "src\PublicProjects.MexicoClaveUnicaDeRegistroDePoblacion\PublicProjects.MexicoClaveUnicaDeRegistroDePoblacion.csproj", "{6BF6E624-6A86-54F7-9888-44E1F5385F32}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PublicProjects.MexicoClaveUnicaDeRegistroDePoblacion.Tests", "tests\PublicProjects.MexicoClaveUnicaDeRegistroDePoblacion.Tests\PublicProjects.MexicoClaveUnicaDeRegistroDePoblacion.Tests.csproj", "{0642C109-42F7-5AE0-AB77-B4903F40C22B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6BF6E624-6A86-54F7-9888-44E1F5385F32}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6BF6E624-6A86-54F7-9888-44E1F5385F32}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6BF6E624-6A86-54F7-9888-44E1F5385F32}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6BF6E624-6A86-54F7-9888-44E1F5385F32}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0642C109-42F7-5AE0-AB77-B4903F40C22B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0642C109-42F7-5AE0-AB77-B4903F40C22B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0642C109-42F7-5AE0-AB77-B4903F40C22B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0642C109-42F7-5AE0-AB77-B4903F40C22B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B21AFBBB-0E0E-57A0-A327-3E3BC090EBCA}
+	EndGlobalSection
+EndGlobal

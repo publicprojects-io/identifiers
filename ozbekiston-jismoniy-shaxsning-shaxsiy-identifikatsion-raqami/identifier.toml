@@ -1,0 +1,28 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami"
+crate = "ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami"
+owner_team = "publicprojects-io/ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+]
+
+[country]
+name = "Oʻzbekiston"
+name_en = "Uzbekistan"
+iso = "UZ"
+
+[identifier]
+name = "Jismoniy shaxsning shaxsiy identifikatsion raqami (JShShIR)"
+name_en = "Personal Identification Number of an Individual (PINFL)"
+reference_title = "Kun.uz: Where to find your PINFL"
+reference_url = "https://kun.uz/en/news/2026/01/26/how-to-find-your-pinfl"
+description = "Fourteen digits in five groups (Cabinet of Ministers Resolution No. 177 of 2022): a first digit from 1 to 6 for sex and century of birth, then groups for the date of birth and the issuing district, a three-digit sequence and a final check digit. The check-digit formula is not published, so check the length, the digits and the first digit's range."
+where_found = "Printed on the back of the ID card and in the machine-readable zone of the passport, and used as the personal tax number."
+format = "Fourteen digits in five groups (Cabinet of Ministers Resolution No. 177 of 2022): a first digit from 1 to 6 for sex and century of birth, then groups for the date of birth and the issuing district, a three-digit sequence and a final check digit. The check-digit formula is not published, so check the length, the digits and the first digit's range."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "open"
+detail = "no validator yet (tasks.md P43-T3)"

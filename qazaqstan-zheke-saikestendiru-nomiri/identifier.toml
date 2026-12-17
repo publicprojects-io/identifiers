@@ -1,0 +1,31 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "qazaqstan-zheke-saikestendiru-nomiri"
+crate = "qazaqstan-zheke-saikestendiru-nomiri"
+owner_team = "publicprojects-io/qazaqstan-zheke-saikestendiru-nomiri-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+    ["850101701234", "structure"],
+    ["851301501234", "date"],
+    ["8501015012", "length"],
+]
+
+[country]
+name = "Қазақстан (Qazaqstan)"
+name_en = "Kazakhstan"
+iso = "KZ"
+
+[identifier]
+name = "Жеке сәйкестендіру нөмірі, ЖСН (Jeke säikestendıru nömırı)"
+name_en = "Individual Identification Number (IIN)"
+reference_title = "OECD: Kazakhstan TIN"
+reference_url = "https://www.oecd.org/tax/automatic-exchange/crs-implementation-and-assistance/tax-identification-numbers/Kazakhstan-TIN.pdf"
+description = "Twelve digits: the date of birth as YYMMDD, a digit for century and sex, a four-digit serial and a check digit. The check digit is the sum of the first eleven digits times the weights 1 to 11, modulo 11; if that is 10, repeat with the weights 3, 4, 5, 6, 7, 8, 9, 10, 11, 1, 2, and if it is 10 again the number is not issued."
+where_found = "Printed on the identity card and passport, and used as the personal tax number and in every eGov service."
+format = "Twelve digits: the date of birth as YYMMDD, a digit for century and sex, a four-digit serial and a check digit. The check digit is the sum of the first eleven digits times the weights 1 to 11, modulo 11; if that is 10, repeat with the weights 3, 4, 5, 6, 7, 8, 9, 10, 11, 1, 2, and if it is 10 again the number is not issued."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "validated"
+detail = "validateQazaqstanZhekeSaikestendiruNomiri"

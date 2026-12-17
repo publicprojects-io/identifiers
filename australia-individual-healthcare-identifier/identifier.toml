@@ -1,0 +1,28 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "australia-individual-healthcare-identifier"
+crate = "australia-individual-healthcare-identifier"
+owner_team = "publicprojects-io/australia-individual-healthcare-identifier-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+]
+
+[country]
+name = "Australia"
+name_en = "Australia"
+iso = "AU"
+
+[identifier]
+name = "Individual Healthcare Identifier (IHI)"
+name_en = "Individual Healthcare Identifier (IHI)"
+reference_title = "My Health Record"
+reference_url = "https://en.wikipedia.org/wiki/My_Health_Record"
+description = "Unique 16-digit number assigned by the Healthcare Identifiers Service to each person receiving healthcare in Australia, used to link records in My Health Record and other national digital health services."
+where_found = "Medicare online account, the My Health Record portal, hospital admission paperwork, and clinical correspondence."
+format = "16 digits assigned by the Healthcare Identifiers Service."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "validated"
+detail = "validateAustraliaIndividualHealthcareIdentifier"

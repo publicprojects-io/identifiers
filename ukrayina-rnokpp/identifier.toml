@@ -1,0 +1,28 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "ukrayina-reyestratsiyniy-nomer-oblikovoyi-kartky-platnyka-podatkiv"
+crate = "ukrayina-rnokpp"
+owner_team = "publicprojects-io/ukrayina-rnokpp-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+]
+
+[country]
+name = "Україна (Ukrayina)"
+name_en = "Ukraine"
+iso = "UA"
+
+[identifier]
+name = "Реєстраційний номер облікової картки платника податків (РНОКПП)"
+name_en = "Taxpayer Registration Card Number (RNOKPP)"
+reference_title = "Taxpayer Identification Number#Ukraine"
+reference_url = "https://en.wikipedia.org/wiki/Taxpayer_Identification_Number"
+description = "Ten digits. The first five encode date of birth as the number of days elapsed since 1 January 1900; the next four are a registration sequence number, whose own last digit's parity encodes sex (odd male, even female); the tenth digit is a check digit computed with a weighted-sum algorithm over the first nine digits."
+where_found = "Printed on the Taxpayer Registration Card (Картка платника податків) and required for employment, banking, and Ukraine's mandatory state social (including health) insurance records."
+format = "Ten digits. The first five encode date of birth as the number of days elapsed since 1 January 1900; the next four are a registration sequence number, whose own last digit's parity encodes sex (odd male, even female); the tenth digit is a check digit computed with a weighted-sum algorithm over the first nine digits."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "validated"
+detail = "validateUkrayinaReyestratsiyniyNomerOblikovoyiKartkyPlatnykaPodatkiv"

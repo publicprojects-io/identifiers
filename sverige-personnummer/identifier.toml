@@ -1,0 +1,36 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "sverige-personnummer"
+crate = "sverige-personnummer"
+owner_team = "publicprojects-io/sverige-personnummer-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+    ["811228-9874", "ok"],
+    ["19811228-9874", "ok"],
+    ["198112289874", "ok"],
+    ["198102909874", "date"],
+    ["811228-9875", "checksum"],
+    ["19810230-9874", "date"],
+    ["811228-987", "length"],
+    ["81122x-9874", "characters"],
+]
+
+[country]
+name = "Sverige"
+name_en = "Sweden"
+iso = "SE"
+
+[identifier]
+name = "Personnummer"
+name_en = "Personal Identity Number"
+reference_title = "Personal identity number (Sweden)"
+reference_url = "https://en.wikipedia.org/wiki/Personal_identity_number_(Sweden)"
+description = "National identification number issued by Skatteverket since 1947, twelve digits CCYYMMDDZZZQ in automated data (or ten digits when the century is implicit). CCYYMMDD is the date of birth, ZZZ is the individual serial number whose third digit is odd for males and even for females, and Q is a Luhn check digit."
+where_found = "Passports, national ID cards, driving licences, health-care cards, payslips, and tax correspondence; held by the Swedish Tax Agency (Skatteverket)."
+format = "12 digits in the format CCYYMMDDZZZQ: CCYYMMDD is the date of birth, ZZZ a serial (odd male, even female), and Q a Luhn check digit."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "validated"
+detail = "validateSverigePersonnummer"

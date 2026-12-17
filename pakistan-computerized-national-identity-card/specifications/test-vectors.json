@@ -1,0 +1,45 @@
+{
+  "identifier": "pakistan-computerized-national-identity-card",
+  "crate": "pakistan-computerized-national-identity-card",
+  "version": "0.1.0",
+  "kinds": {
+    "Characters": "characters that cannot appear in this identifier",
+    "Length": "the wrong number of characters",
+    "Checksum": "the check digit or check letter does not match",
+    "Date": "an embedded date that is not a real calendar date",
+    "Structure": "a structural rule of the scheme is broken"
+  },
+  "vectors": [
+    {
+      "id": "TV-1",
+      "input": "35202-1234567-1",
+      "expected": "Ok",
+      "compact": "3520212345671"
+    },
+    {
+      "id": "TV-2",
+      "input": "352021234567",
+      "expected": "Length",
+      "compact": "352021234567"
+    },
+    {
+      "id": "TV-3",
+      "input": "0520212345671",
+      "expected": "Structure",
+      "compact": "0520212345671"
+    },
+    {
+      "id": "TV-4",
+      "input": "§5202-1234567-1",
+      "expected": "Characters",
+      "compact": "§520212345671"
+    }
+  ],
+  "compact_vectors": [
+    {
+      "id": "CV-1",
+      "input": "35202-1234567-1",
+      "compact": "3520212345671"
+    }
+  ]
+}

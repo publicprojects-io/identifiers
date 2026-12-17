@@ -1,0 +1,30 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "polska-numer-identyfikacji-podatkowej"
+crate = "polska-numer-identyfikacji-podatkowej"
+owner_team = "publicprojects-io/polska-numer-identyfikacji-podatkowej-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+    ["526-025-02-74", "ok"],
+    ["526-025-02", "length"],
+]
+
+[country]
+name = "Polska"
+name_en = "Poland"
+iso = "PL"
+
+[identifier]
+name = "Numer Identyfikacji Podatkowej (NIP)"
+name_en = "Tax Identification Number (NIP)"
+reference_title = "National identification number — Poland"
+reference_url = "https://en.wikipedia.org/wiki/National_identification_number#Poland"
+description = "Ten numeric digits with a Modulus-11 weighted check digit, used by investment firms and the tax administration to identify a person or organisation for tax purposes."
+where_found = "NIP confirmation document, tax forms (PIT, including the PIT-8 issued by investment firms), invoices, and contracts."
+format = "10 numeric digits used for tax identification."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "validated"
+detail = "validatePolskaNumerIdentyfikacjiPodatkowej"

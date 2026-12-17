@@ -1,0 +1,28 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "pakistan-computerized-national-identity-card"
+crate = "pakistan-computerized-national-identity-card"
+owner_team = "publicprojects-io/pakistan-computerized-national-identity-card-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+]
+
+[country]
+name = "پاکستان (Pākistān)"
+name_en = "Pakistan"
+iso = "PK"
+
+[identifier]
+name = "قومی شناختی کارڈ نمبر (Qaumī Shanākhtī Card Number)"
+name_en = "Computerized National Identity Card Number (CNIC)"
+reference_title = "Computerized National Identity Card"
+reference_url = "https://en.wikipedia.org/wiki/Computerized_National_Identity_Card"
+description = "Thirteen digits, written 12345-1234567-1: a five-digit locality code (province, division, district and tehsil), a seven-digit family number, and a final digit that is odd for a male and even for a female. There is no check digit."
+where_found = "Printed on the Computerized National Identity Card (CNIC) issued by NADRA, and asked for by hospitals, banks, schools and government services."
+format = "Thirteen digits, written 12345-1234567-1: a five-digit locality code (province, division, district and tehsil), a seven-digit family number, and a final digit that is odd for a male and even for a female. There is no check digit."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "open"
+detail = "no validator yet (tasks.md P43-T3)"

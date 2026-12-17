@@ -1,0 +1,33 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "malaysia-kad-pengenalan"
+crate = "malaysia-kad-pengenalan"
+owner_team = "publicprojects-io/malaysia-kad-pengenalan-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+    ["800101-14-5678", "ok"],
+    ["801301-14-5678", "date"],
+    ["800431-14-5678", "date"],
+    ["800101-14-567", "length"],
+    ["800101-14-567x", "characters"],
+]
+
+[country]
+name = "Malaysia"
+name_en = "Malaysia"
+iso = "MY"
+
+[identifier]
+name = "Nombor Kad Pengenalan (MyKad)"
+name_en = "MyKad Number (NRIC)"
+reference_title = "MyKad"
+reference_url = "https://en.wikipedia.org/wiki/MyKad"
+description = "Twelve digits, usually written YYMMDD-PB-NNNG: the date of birth (year, month, day), a two-digit code for the place of birth (a state or a country), and a four-digit serial whose last digit is odd for a male and even for a female. There is no check digit."
+where_found = "Printed on the MyKad identity card, and asked for by hospitals, banks, schools, employers and government services."
+format = "Twelve digits, usually written YYMMDD-PB-NNNG: the date of birth (year, month, day), a two-digit code for the place of birth (a state or a country), and a four-digit serial whose last digit is odd for a male and even for a female. There is no check digit."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "validated"
+detail = "validateMalaysiaKadPengenalan"

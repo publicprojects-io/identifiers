@@ -63,7 +63,7 @@ def run(crates, work, root):
     work.mkdir(parents=True, exist_ok=True)
     present, packages = [], {}
     for c in crates:
-        pkg = Path(root) / c / f"{c}-python"
+        pkg = Path(root) / c / "implementations" / "python"
         if pkg.exists():
             present.append(c)
             packages[c] = (str(pkg / "src"), "publicprojects_" + c.replace("-", "_"))

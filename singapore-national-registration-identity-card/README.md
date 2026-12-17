@@ -29,9 +29,9 @@ issued or belongs to a particular person.
 
 ## Specification
 
-- [Language-neutral specification](../specifications/singapore-national-registration-identity-card-with-specifications/spec/index.md)
-- [Algorithm (pseudocode)](../specifications/singapore-national-registration-identity-card-with-specifications/spec/algorithm.md)
-- [Test vectors (JSON)](../specifications/singapore-national-registration-identity-card-with-specifications/test-vectors.json)
+- [Language-neutral specification](specifications/spec/index.md)
+- [Algorithm (pseudocode)](specifications/spec/algorithm.md)
+- [Test vectors (JSON)](specifications/test-vectors.json)
 - [National Registration Identity Card](https://en.wikipedia.org/wiki/National_Registration_Identity_Card)
 
 ## Implementations
@@ -41,21 +41,30 @@ crate on every input:
 
 | Language | Package | Documentation | Package spec |
 |---|---|---|---|
-| C | [`singapore-national-registration-identity-card-c`](singapore-national-registration-identity-card-c/) | [README](singapore-national-registration-identity-card-c/README.md) | [spec](singapore-national-registration-identity-card-c/spec/index.md) |
-| C++ | [`singapore-national-registration-identity-card-cpp`](singapore-national-registration-identity-card-cpp/) | [README](singapore-national-registration-identity-card-cpp/README.md) | [spec](singapore-national-registration-identity-card-cpp/spec/index.md) |
-| C# | [`singapore-national-registration-identity-card-csharp`](singapore-national-registration-identity-card-csharp/) | [README](singapore-national-registration-identity-card-csharp/README.md) | [spec](singapore-national-registration-identity-card-csharp/spec/index.md) |
-| Elixir | [`singapore-national-registration-identity-card-elixir`](singapore-national-registration-identity-card-elixir/) | [README](singapore-national-registration-identity-card-elixir/README.md) | [spec](singapore-national-registration-identity-card-elixir/spec/index.md) |
-| Go | [`singapore-national-registration-identity-card-go`](singapore-national-registration-identity-card-go/) | [README](singapore-national-registration-identity-card-go/README.md) | [spec](singapore-national-registration-identity-card-go/spec/index.md) |
-| Java | [`singapore-national-registration-identity-card-java`](singapore-national-registration-identity-card-java/) | [README](singapore-national-registration-identity-card-java/README.md) | [spec](singapore-national-registration-identity-card-java/spec/index.md) |
-| JavaScript | [`singapore-national-registration-identity-card-javascript`](singapore-national-registration-identity-card-javascript/) | [README](singapore-national-registration-identity-card-javascript/README.md) | [spec](singapore-national-registration-identity-card-javascript/spec/index.md) |
-| Kotlin | [`singapore-national-registration-identity-card-kotlin`](singapore-national-registration-identity-card-kotlin/) | [README](singapore-national-registration-identity-card-kotlin/README.md) | [spec](singapore-national-registration-identity-card-kotlin/spec/index.md) |
-| PHP | [`singapore-national-registration-identity-card-php`](singapore-national-registration-identity-card-php/) | [README](singapore-national-registration-identity-card-php/README.md) | [spec](singapore-national-registration-identity-card-php/spec/index.md) |
-| Python | [`singapore-national-registration-identity-card-python`](singapore-national-registration-identity-card-python/) | [README](singapore-national-registration-identity-card-python/README.md) | [spec](singapore-national-registration-identity-card-python/spec/index.md) |
-| Ruby | [`singapore-national-registration-identity-card-ruby`](singapore-national-registration-identity-card-ruby/) | [README](singapore-national-registration-identity-card-ruby/README.md) | [spec](singapore-national-registration-identity-card-ruby/spec/index.md) |
-| Rust | [`singapore-national-registration-identity-card-rust`](singapore-national-registration-identity-card-rust/) | [README](singapore-national-registration-identity-card-rust/README.md) | [spec](singapore-national-registration-identity-card-rust/spec/index.md) |
-| Swift | [`singapore-national-registration-identity-card-swift`](singapore-national-registration-identity-card-swift/) | [README](singapore-national-registration-identity-card-swift/README.md) | [spec](singapore-national-registration-identity-card-swift/spec/index.md) |
-| TypeScript | [`singapore-national-registration-identity-card-typescript`](singapore-national-registration-identity-card-typescript/) | [README](singapore-national-registration-identity-card-typescript/README.md) | [spec](singapore-national-registration-identity-card-typescript/spec/index.md) |
-| Zig | [`singapore-national-registration-identity-card-zig`](singapore-national-registration-identity-card-zig/) | [README](singapore-national-registration-identity-card-zig/README.md) | [spec](singapore-national-registration-identity-card-zig/spec/index.md) |
+| C | [`implementations/c/`](implementations/c/) | [README](implementations/c/README.md) | [spec](implementations/c/spec/index.md) |
+| C++ | [`implementations/cpp/`](implementations/cpp/) | [README](implementations/cpp/README.md) | [spec](implementations/cpp/spec/index.md) |
+| C# | [`implementations/csharp/`](implementations/csharp/) | [README](implementations/csharp/README.md) | [spec](implementations/csharp/spec/index.md) |
+| Elixir | [`implementations/elixir/`](implementations/elixir/) | [README](implementations/elixir/README.md) | [spec](implementations/elixir/spec/index.md) |
+| Go | [`implementations/go/`](implementations/go/) | [README](implementations/go/README.md) | [spec](implementations/go/spec/index.md) |
+| Java | [`implementations/java/`](implementations/java/) | [README](implementations/java/README.md) | [spec](implementations/java/spec/index.md) |
+| JavaScript | [`implementations/javascript/`](implementations/javascript/) | [README](implementations/javascript/README.md) | [spec](implementations/javascript/spec/index.md) |
+| Kotlin | [`implementations/kotlin/`](implementations/kotlin/) | [README](implementations/kotlin/README.md) | [spec](implementations/kotlin/spec/index.md) |
+| PHP | [`implementations/php/`](implementations/php/) | [README](implementations/php/README.md) | [spec](implementations/php/spec/index.md) |
+| Python | [`implementations/python/`](implementations/python/) | [README](implementations/python/README.md) | [spec](implementations/python/spec/index.md) |
+| Ruby | [`implementations/ruby/`](implementations/ruby/) | [README](implementations/ruby/README.md) | [spec](implementations/ruby/spec/index.md) |
+| Rust | [`implementations/rust/`](implementations/rust/) | [README](implementations/rust/README.md) | [spec](implementations/rust/spec/index.md) |
+| Swift | [`implementations/swift/`](implementations/swift/) | [README](implementations/swift/README.md) | [spec](implementations/swift/spec/index.md) |
+| TypeScript | [`implementations/typescript/`](implementations/typescript/) | [README](implementations/typescript/README.md) | [spec](implementations/typescript/spec/index.md) |
+| Zig | [`implementations/zig/`](implementations/zig/) | [README](implementations/zig/README.md) | [spec](implementations/zig/spec/index.md) |
+
+## Repository and ownership
+
+This is the repository [`publicprojects-io/singapore-national-registration-identity-card`](https://github.com/publicprojects-io/singapore-national-registration-identity-card),
+administered by the `publicprojects-io/singapore-national-registration-identity-card-maintainers` team. Its hand-written inputs are `identifier.toml` (names,
+description, references and worked vectors) and `defs/` (the validator in each language and the
+specification's algorithm fragment); everything else is generated from them by the shared
+generator in [`publicprojects-io/identifiers`](https://github.com/publicprojects-io/identifiers).
+Change the inputs, regenerate, and every package and the specification change together.
 
 ## Privacy and security
 
@@ -65,4 +74,4 @@ store, or transmit input, and their errors carry no part of the rejected value.
 
 ## License
 
-MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](../LICENSE.md).
+MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](LICENSE.md).

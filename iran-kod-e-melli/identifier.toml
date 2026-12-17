@@ -1,0 +1,33 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "iran-kod-e-melli"
+crate = "iran-kod-e-melli"
+owner_team = "publicprojects-io/iran-kod-e-melli-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+    ["0499370899", "ok"],
+    ["0499370898", "checksum"],
+    ["1111111111", "structure"],
+    ["049937089", "length"],
+    ["049937089x", "characters"],
+]
+
+[country]
+name = "ایران (Īrān)"
+name_en = "Iran"
+iso = "IR"
+
+[identifier]
+name = "کد ملی (Kod-e Melli)"
+name_en = "National Code"
+reference_title = "Iranian identity card"
+reference_url = "https://en.wikipedia.org/wiki/Iranian_identity_card"
+description = "Ten digits whose last digit is a check digit. The first nine digits are multiplied by 10,9,8,7,6,5,4,3,2 and summed; with r the sum's Modulus-11 remainder, the check digit is r when r is less than 2, otherwise 11 minus r. A number whose ten digits are all the same is never valid."
+where_found = "Printed on the National Card (کارت ملی) and on the birth certificate, and asked for by banks, insurers, hospitals and government services."
+format = "Ten digits whose last digit is a check digit. The first nine digits are multiplied by 10,9,8,7,6,5,4,3,2 and summed; with r the sum's Modulus-11 remainder, the check digit is r when r is less than 2, otherwise 11 minus r. A number whose ten digits are all the same is never valid."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "validated"
+detail = "validateIranKodEMelli"

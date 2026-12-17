@@ -29,9 +29,9 @@ issued or belongs to a particular person.
 
 ## Specification
 
-- [Language-neutral specification](../specifications/hanguk-jumin-deungnok-beonho-with-specifications/spec/index.md)
-- [Algorithm (pseudocode)](../specifications/hanguk-jumin-deungnok-beonho-with-specifications/spec/algorithm.md)
-- [Test vectors (JSON)](../specifications/hanguk-jumin-deungnok-beonho-with-specifications/test-vectors.json)
+- [Language-neutral specification](specifications/spec/index.md)
+- [Algorithm (pseudocode)](specifications/spec/algorithm.md)
+- [Test vectors (JSON)](specifications/test-vectors.json)
 - [Resident registration number](https://en.wikipedia.org/wiki/Resident_registration_number)
 
 ## Implementations
@@ -41,21 +41,30 @@ crate on every input:
 
 | Language | Package | Documentation | Package spec |
 |---|---|---|---|
-| C | [`hanguk-jumin-deungnok-beonho-c`](hanguk-jumin-deungnok-beonho-c/) | [README](hanguk-jumin-deungnok-beonho-c/README.md) | [spec](hanguk-jumin-deungnok-beonho-c/spec/index.md) |
-| C++ | [`hanguk-jumin-deungnok-beonho-cpp`](hanguk-jumin-deungnok-beonho-cpp/) | [README](hanguk-jumin-deungnok-beonho-cpp/README.md) | [spec](hanguk-jumin-deungnok-beonho-cpp/spec/index.md) |
-| C# | [`hanguk-jumin-deungnok-beonho-csharp`](hanguk-jumin-deungnok-beonho-csharp/) | [README](hanguk-jumin-deungnok-beonho-csharp/README.md) | [spec](hanguk-jumin-deungnok-beonho-csharp/spec/index.md) |
-| Elixir | [`hanguk-jumin-deungnok-beonho-elixir`](hanguk-jumin-deungnok-beonho-elixir/) | [README](hanguk-jumin-deungnok-beonho-elixir/README.md) | [spec](hanguk-jumin-deungnok-beonho-elixir/spec/index.md) |
-| Go | [`hanguk-jumin-deungnok-beonho-go`](hanguk-jumin-deungnok-beonho-go/) | [README](hanguk-jumin-deungnok-beonho-go/README.md) | [spec](hanguk-jumin-deungnok-beonho-go/spec/index.md) |
-| Java | [`hanguk-jumin-deungnok-beonho-java`](hanguk-jumin-deungnok-beonho-java/) | [README](hanguk-jumin-deungnok-beonho-java/README.md) | [spec](hanguk-jumin-deungnok-beonho-java/spec/index.md) |
-| JavaScript | [`hanguk-jumin-deungnok-beonho-javascript`](hanguk-jumin-deungnok-beonho-javascript/) | [README](hanguk-jumin-deungnok-beonho-javascript/README.md) | [spec](hanguk-jumin-deungnok-beonho-javascript/spec/index.md) |
-| Kotlin | [`hanguk-jumin-deungnok-beonho-kotlin`](hanguk-jumin-deungnok-beonho-kotlin/) | [README](hanguk-jumin-deungnok-beonho-kotlin/README.md) | [spec](hanguk-jumin-deungnok-beonho-kotlin/spec/index.md) |
-| PHP | [`hanguk-jumin-deungnok-beonho-php`](hanguk-jumin-deungnok-beonho-php/) | [README](hanguk-jumin-deungnok-beonho-php/README.md) | [spec](hanguk-jumin-deungnok-beonho-php/spec/index.md) |
-| Python | [`hanguk-jumin-deungnok-beonho-python`](hanguk-jumin-deungnok-beonho-python/) | [README](hanguk-jumin-deungnok-beonho-python/README.md) | [spec](hanguk-jumin-deungnok-beonho-python/spec/index.md) |
-| Ruby | [`hanguk-jumin-deungnok-beonho-ruby`](hanguk-jumin-deungnok-beonho-ruby/) | [README](hanguk-jumin-deungnok-beonho-ruby/README.md) | [spec](hanguk-jumin-deungnok-beonho-ruby/spec/index.md) |
-| Rust | [`hanguk-jumin-deungnok-beonho-rust`](hanguk-jumin-deungnok-beonho-rust/) | [README](hanguk-jumin-deungnok-beonho-rust/README.md) | [spec](hanguk-jumin-deungnok-beonho-rust/spec/index.md) |
-| Swift | [`hanguk-jumin-deungnok-beonho-swift`](hanguk-jumin-deungnok-beonho-swift/) | [README](hanguk-jumin-deungnok-beonho-swift/README.md) | [spec](hanguk-jumin-deungnok-beonho-swift/spec/index.md) |
-| TypeScript | [`hanguk-jumin-deungnok-beonho-typescript`](hanguk-jumin-deungnok-beonho-typescript/) | [README](hanguk-jumin-deungnok-beonho-typescript/README.md) | [spec](hanguk-jumin-deungnok-beonho-typescript/spec/index.md) |
-| Zig | [`hanguk-jumin-deungnok-beonho-zig`](hanguk-jumin-deungnok-beonho-zig/) | [README](hanguk-jumin-deungnok-beonho-zig/README.md) | [spec](hanguk-jumin-deungnok-beonho-zig/spec/index.md) |
+| C | [`implementations/c/`](implementations/c/) | [README](implementations/c/README.md) | [spec](implementations/c/spec/index.md) |
+| C++ | [`implementations/cpp/`](implementations/cpp/) | [README](implementations/cpp/README.md) | [spec](implementations/cpp/spec/index.md) |
+| C# | [`implementations/csharp/`](implementations/csharp/) | [README](implementations/csharp/README.md) | [spec](implementations/csharp/spec/index.md) |
+| Elixir | [`implementations/elixir/`](implementations/elixir/) | [README](implementations/elixir/README.md) | [spec](implementations/elixir/spec/index.md) |
+| Go | [`implementations/go/`](implementations/go/) | [README](implementations/go/README.md) | [spec](implementations/go/spec/index.md) |
+| Java | [`implementations/java/`](implementations/java/) | [README](implementations/java/README.md) | [spec](implementations/java/spec/index.md) |
+| JavaScript | [`implementations/javascript/`](implementations/javascript/) | [README](implementations/javascript/README.md) | [spec](implementations/javascript/spec/index.md) |
+| Kotlin | [`implementations/kotlin/`](implementations/kotlin/) | [README](implementations/kotlin/README.md) | [spec](implementations/kotlin/spec/index.md) |
+| PHP | [`implementations/php/`](implementations/php/) | [README](implementations/php/README.md) | [spec](implementations/php/spec/index.md) |
+| Python | [`implementations/python/`](implementations/python/) | [README](implementations/python/README.md) | [spec](implementations/python/spec/index.md) |
+| Ruby | [`implementations/ruby/`](implementations/ruby/) | [README](implementations/ruby/README.md) | [spec](implementations/ruby/spec/index.md) |
+| Rust | [`implementations/rust/`](implementations/rust/) | [README](implementations/rust/README.md) | [spec](implementations/rust/spec/index.md) |
+| Swift | [`implementations/swift/`](implementations/swift/) | [README](implementations/swift/README.md) | [spec](implementations/swift/spec/index.md) |
+| TypeScript | [`implementations/typescript/`](implementations/typescript/) | [README](implementations/typescript/README.md) | [spec](implementations/typescript/spec/index.md) |
+| Zig | [`implementations/zig/`](implementations/zig/) | [README](implementations/zig/README.md) | [spec](implementations/zig/spec/index.md) |
+
+## Repository and ownership
+
+This is the repository [`publicprojects-io/hanguk-jumin-deungnok-beonho`](https://github.com/publicprojects-io/hanguk-jumin-deungnok-beonho),
+administered by the `publicprojects-io/hanguk-jumin-deungnok-beonho-maintainers` team. Its hand-written inputs are `identifier.toml` (names,
+description, references and worked vectors) and `defs/` (the validator in each language and the
+specification's algorithm fragment); everything else is generated from them by the shared
+generator in [`publicprojects-io/identifiers`](https://github.com/publicprojects-io/identifiers).
+Change the inputs, regenerate, and every package and the specification change together.
 
 ## Privacy and security
 
@@ -65,4 +74,4 @@ store, or transmit input, and their errors carry no part of the rejected value.
 
 ## License
 
-MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](../LICENSE.md).
+MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](LICENSE.md).

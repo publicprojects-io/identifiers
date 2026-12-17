@@ -1,0 +1,30 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "norge-fodselsnummer"
+crate = "norge-fodselsnummer"
+owner_team = "publicprojects-io/norge-fodselsnummer-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+    ["0101851000", "length"],
+    ["0101851000x", "characters"],
+]
+
+[country]
+name = "Norge"
+name_en = "Norway"
+iso = "NO"
+
+[identifier]
+name = "Fødselsnummer"
+name_en = "Birth Number / 11-digit Personal ID"
+reference_title = "National identification number — Norway"
+reference_url = "https://en.wikipedia.org/wiki/National_identification_number#Norway"
+description = "Eleven digits where the first six are the date of birth (DDMMYY) and the next three are a personal/serial number — odd for males, even for females. The final two digits are check digits computed using a weighted Modulus-11."
+where_found = "Norwegian passport, national ID card, driving licence, bank cards, payslips, and the Altinn government portal."
+format = "11 digits where the first 6 represent the date of birth (DDMMYY)."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "validated"
+detail = "validateNorgeFodselsnummer"

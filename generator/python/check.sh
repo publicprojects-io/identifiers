@@ -27,10 +27,10 @@ for p in sys.argv[1:]:
     ast.parse(open(p, encoding="utf-8").read(), p, feature_version=(3, 10))' src/*/__init__.py >>"$log" 2>&1
         fi); then
         status=0
-        printf 'OK %s\n' "$(basename "$pkg")"
+        printf 'OK %s\n' "$pkg"
     else
         status=1
-        printf 'FAIL %s\n%s\n' "$(basename "$pkg")" "$(head -40 "$log")"
+        printf 'FAIL %s\n%s\n' "$pkg" "$(head -40 "$log")"
     fi
     rm -f "$log"
     rm -rf "$cache"

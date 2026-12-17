@@ -1,0 +1,36 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "espana-codigo-de-identificacion-fiscal"
+crate = "espana-codigo-de-identificacion-fiscal"
+owner_team = "publicprojects-io/espana-codigo-de-identificacion-fiscal-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+    ["12345678Z", "ok"],
+    ["00000000T", "ok"],
+    ["00000022E", "ok"],
+    ["12345678A", "checksum"],
+    ["12345678U", "checksum"],
+    ["1234567Z", "length"],
+    ["12345678z", "characters"],
+    ["X2345678Z", "structure"],
+]
+
+[country]
+name = "España"
+name_en = "Spain"
+iso = "ES"
+
+[identifier]
+name = "Código de Identificación Fiscal (CIF) / Número de Identificación Fiscal (NIF)"
+name_en = "Tax Identification Number"
+reference_title = "VAT identification number — Spain"
+reference_url = "https://en.wikipedia.org/wiki/VAT_identification_number#Spain"
+description = "Nine characters: eight digits plus a control letter (the letters I, Ñ, O, and U are not used). Example: 99111222J. For Spanish citizens the NIF equals the DNI; foreign residents use the NIE (leading letter X, Y, or Z). Since 2008 the CIF form is reserved for legal entities, while NIF designates natural persons."
+where_found = "Spanish national identity card (DNI), the residence card (NIE) for foreign residents, the driving licence, and the social security card."
+format = "9 characters: 8 numbers and a control letter (the letters I, Ñ, O, and U are not used)."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "validated"
+detail = "validateEspanaCodigoDeIdentificacionFiscal"

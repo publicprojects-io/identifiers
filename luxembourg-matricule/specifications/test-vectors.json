@@ -1,0 +1,57 @@
+{
+  "identifier": "luxembourg-matricule",
+  "crate": "luxembourg-matricule",
+  "version": "0.1.0",
+  "kinds": {
+    "Characters": "characters that cannot appear in this identifier",
+    "Length": "the wrong number of characters",
+    "Checksum": "the check digit or check letter does not match",
+    "Date": "an embedded date that is not a real calendar date",
+    "Structure": "a structural rule of the scheme is broken"
+  },
+  "vectors": [
+    {
+      "id": "TV-1",
+      "input": "1893 1201 05732",
+      "expected": "Ok",
+      "compact": "1893120105732"
+    },
+    {
+      "id": "TV-2",
+      "input": "1893120105742",
+      "expected": "Checksum",
+      "compact": "1893120105742"
+    },
+    {
+      "id": "TV-3",
+      "input": "1893120105733",
+      "expected": "Checksum",
+      "compact": "1893120105733"
+    },
+    {
+      "id": "TV-4",
+      "input": "1893130105732",
+      "expected": "Date",
+      "compact": "1893130105732"
+    },
+    {
+      "id": "TV-5",
+      "input": "189312010573",
+      "expected": "Length",
+      "compact": "189312010573"
+    },
+    {
+      "id": "TV-6",
+      "input": "§893 1201 05732",
+      "expected": "Characters",
+      "compact": "§893120105732"
+    }
+  ],
+  "compact_vectors": [
+    {
+      "id": "CV-1",
+      "input": "1893 1201 05732",
+      "compact": "1893120105732"
+    }
+  ]
+}

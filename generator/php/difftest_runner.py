@@ -109,10 +109,10 @@ def php_list(items):
 def run(crates, work, root):
     work = Path(work)
     work.mkdir(parents=True, exist_ok=True)
-    present = [c for c in crates if (root / c / f"{c}-php").exists()]
+    present = [c for c in crates if (root / c / "implementations" / "php").exists()]
     files, classes = [], []
     for c in present:
-        files += [str(p) for p in sorted((root / c / f"{c}-php" / "src").glob("*.php"))]
+        files += [str(p) for p in sorted((root / c / "implementations" / "php" / "src").glob("*.php"))]
         ty = rs.pascal(c)
         classes.append(f"'{c}' => '\\\\PublicProjects\\\\{ty}\\\\{ty}'")
     script = RUNNER.replace("__FILES__", php_list(files)).replace("__CLASSES__", "[" + ", ".join(classes) + "]")

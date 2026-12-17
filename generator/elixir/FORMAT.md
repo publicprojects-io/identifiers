@@ -1,6 +1,6 @@
 # Elixir validator definitions
 
-`generator/elixir/defs/*.ex` are the Elixir twins of `generator/defs/*.rs` (and of the Go,
+`<crate>/defs/elixir.ex` are the Elixir twins of `<crate>/defs/rust.rs` (and of the Go,
 Java, C# and TypeScript defs): one section per Rust section, same order, same header written as
 an Elixir comment, `# ==== name`. `generate_elixir.py` takes each module's names,
 documentation, example, compaction note and worked examples from the **Rust** def, so the
@@ -89,7 +89,7 @@ end
 ## Workflow
 
 ```sh
-python3 -I generator/elixir/generate_elixir.py <def-name>...    # writes <crate>/<crate>-elixir/
+python3 -I generator/elixir/generate_elixir.py <slug-or-crate>...   # writes <crate>/implementations/elixir/
 generator/elixir/check.sh $(python3 -I generator/lang_common.py elixir 1-europe.rs)
-python3 -I generator/difftest_langs.py --lang elixir --work elixir-1 <def-name>...
+python3 -I generator/difftest_langs.py --lang elixir --work elixir-1 <slug-or-crate>...
 ```

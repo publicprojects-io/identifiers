@@ -1,0 +1,28 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "pilipinas-philhealth-identification-number"
+crate = "pilipinas-philhealth-identification-number"
+owner_team = "publicprojects-io/pilipinas-philhealth-identification-number-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+]
+
+[country]
+name = "Pilipinas"
+name_en = "Philippines"
+iso = "PH"
+
+[identifier]
+name = "PhilHealth Identification Number (PIN)"
+name_en = "PhilHealth Identification Number (PIN)"
+reference_title = "PhilHealth"
+reference_url = "https://en.wikipedia.org/wiki/PhilHealth"
+description = "Twelve-digit number assigned by the Philippine Health Insurance Corporation (PhilHealth) to every enrolled member, commonly displayed grouped as NN-NNNNNNNNN-N. No published check-digit algorithm; correctness is confirmed against PhilHealth's own membership records."
+where_found = "Printed on the PhilHealth Member Data Record (MDR) and ID card, and shown in the PhilHealth mobile app and online member portal."
+format = "Twelve-digit number assigned by the Philippine Health Insurance Corporation (PhilHealth) to every enrolled member, commonly displayed grouped as NN-NNNNNNNNN-N. No published check-digit algorithm; correctness is confirmed against PhilHealth's own membership records."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "open"
+detail = "no validator yet (tasks.md P43-T3)"

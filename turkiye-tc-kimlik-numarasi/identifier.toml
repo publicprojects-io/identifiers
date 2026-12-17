@@ -1,0 +1,30 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "turkiye-tc-kimlik-numarasi"
+crate = "turkiye-tc-kimlik-numarasi"
+owner_team = "publicprojects-io/turkiye-tc-kimlik-numarasi-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+    ["1234567890", "length"],
+    ["1234567890x", "characters"],
+]
+
+[country]
+name = "Türkiye"
+name_en = "Turkey"
+iso = "TR"
+
+[identifier]
+name = "T.C. Kimlik Numarası"
+name_en = "Turkish Republic Identity Number"
+reference_title = "Turkish Identification Number"
+reference_url = "https://en.wikipedia.org/wiki/Turkish_Identification_Number"
+description = "Eleven digits, the first never zero. The tenth digit is the units digit of ((sum of digits 1,3,5,7,9) × 7) plus ((sum of digits 2,4,6,8) × 9); the eleventh digit is the units digit of the sum of the first ten digits. The eleventh digit is always even."
+where_found = "Printed on the Turkish national identity card (T.C. Kimlik Kartı) and required to register with SGK (Sosyal Güvenlik Kurumu), Turkey's Social Security Institution, for health coverage."
+format = "Eleven digits, the first never zero. The tenth digit is the units digit of ((sum of digits 1,3,5,7,9) × 7) plus ((sum of digits 2,4,6,8) × 9); the eleventh digit is the units digit of the sum of the first ten digits. The eleventh digit is always even."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "validated"
+detail = "validateTurkiyeTcKimlikNumarasi"

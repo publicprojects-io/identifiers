@@ -1,0 +1,35 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "italia-codice-fiscale"
+crate = "italia-codice-fiscale"
+owner_team = "publicprojects-io/italia-codice-fiscale-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+    ["RSSMRA85T10A562S", "ok"],
+    ["RSSMRA85T10A562T", "checksum"],
+    ["RSSMRA85F10A562S", "date"],
+    ["RSSMRA85T32A562S", "date"],
+    ["1SSMRA85T10A562S", "structure"],
+    ["RSSMRA85T10A562", "length"],
+    ["rssmra85t10a562s", "characters"],
+]
+
+[country]
+name = "Italia"
+name_en = "Italy"
+iso = "IT"
+
+[identifier]
+name = "Codice Fiscale (CF)"
+name_en = "Italian Fiscal Code (CF)"
+reference_title = "Italian fiscal code"
+reference_url = "https://en.wikipedia.org/wiki/Italian_fiscal_code"
+description = "Sixteen-character alphanumeric code issued by the Agenzia delle Entrate, derived from surname (3 letters), given name (3 letters), date of birth and sex (5 alphanumeric characters with day +40 for women), place of birth (4-character Belfiore code), and a final check letter. Example: RSSMRA62B25E205I."
+where_found = "Codice Fiscale paper card or Tessera Sanitaria (national health-service card), which carries the fiscal code on a magnetic stripe."
+format = "16 alphanumeric characters: 3 from the surname, 3 from the given name, 5 encoding date of birth and sex, 4 encoding place of birth, and 1 check character."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "validated"
+detail = "validateItaliaCodiceFiscale"

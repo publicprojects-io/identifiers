@@ -27,7 +27,7 @@ class GeneratorTests(unittest.TestCase):
         cls.status = rs.load_status()
         cls.formats = rs.load_formats()
         cls.defs = rs.load_defs()
-        cls.vectors = json.loads((HERE / "vectors.json").read_text(encoding="utf-8"))
+        cls.vectors = rs.load_vectors()
         cls.helpers, cls.order = rs.load_helpers()
         cls.contexts = {}
         for slug in sorted(cls.info):
@@ -114,24 +114,25 @@ class GeneratorTests(unittest.TestCase):
         broken = re.compile(r"\[`[^`]+`\](?!\()")
         self.assertIsNone(broken.search((ROOT / "README.md").read_text(encoding="utf-8")))
         for c in self.contexts.values():
-            for pkg in sorted((ROOT / c.crate).glob(f"{c.crate}-*")):
+            for pkg in sorted((rs.identifier_dir(c.crate) / "implementations").glob("*")):
                 for rel in ("README.md", "spec/index.md"):
                     p = pkg / rel
                     if p.exists():
                         self.assertIsNone(broken.search(p.read_text(encoding="utf-8")), str(p))
-            spec_dir = ROOT / "specifications" / f"{c.crate}-with-specifications"
+            spec_dir = lc.package_dir(c.crate, "specifications")
             for ext in ("*.md", "*.json"):
                 for p in spec_dir.rglob(ext):
                     self.assertIsNone(broken.search(p.read_text(encoding="utf-8")), str(p))
 
-    def test_cli_filters_support_shared_def_names_and_crate_overrides(self):
-        c_defs = lc.load_sections(HERE / "c" / "defs", "c")
-        nhs = [c.crate for c, _ in lc.contexts(c_defs, ["nhs-number"])]
-        self.assertEqual(len(nhs), 4)
-        self.assertIn("england-national-health-service-number", nhs)
+    def test_cli_filters_support_slugs_and_crate_overrides(self):
+        c_defs = lc.load_sections(None, "c")
+        nhs = [c.crate for c, _ in lc.contexts(c_defs, ["england-national-health-service-number", "ukrayina-rnokpp"])]
+        self.assertEqual(sorted(nhs), ["england-national-health-service-number", "ukrayina-rnokpp"])
         env = dict(os.environ, PYTHONDONTWRITEBYTECODE="1")
         r_rust = subprocess.run(
-            ["python3", "-I", "-B", str(HERE / "generate.py"), "nhs-number"],
+            ["python3", "-I", "-B", str(HERE / "generate.py"), "england-national-health-service-number",
+             "cymru-rhif-y-gwasanaeth-iechyd-gwladol", "united-kingdom-national-health-service-number",
+             "tuaisceart-eireann-health-and-care-number"],
             cwd=ROOT,
             env=env,
             capture_output=True,
@@ -153,7 +154,7 @@ class GeneratorTests(unittest.TestCase):
         slnx_files = list(ROOT.rglob("*.slnx"))
         self.assertEqual(slnx_files, [], f"stale .slnx files found: {slnx_files}")
         for c in self.contexts.values():
-            cs_dir = ROOT / c.crate / f"{c.crate}-csharp"
+            cs_dir = lc.package_dir(c.crate, "csharp")
             pkg = f"PublicProjects.{c.ty}"
             sln_path = cs_dir / f"{pkg}.sln"
             self.assertTrue(sln_path.is_file(), f"missing {sln_path}")
@@ -167,8 +168,8 @@ class GeneratorTests(unittest.TestCase):
         self.assertIn("pnpm add", check_sh)
         self.assertIsNone(npm_cmd.search(check_sh))
         for c in self.contexts.values():
-            ts_dir = ROOT / c.crate / f"{c.crate}-typescript"
-            js_dir = ROOT / c.crate / f"{c.crate}-javascript"
+            ts_dir = lc.package_dir(c.crate, "typescript")
+            js_dir = lc.package_dir(c.crate, "javascript")
             ts_pkg = (ts_dir / "package.json").read_text(encoding="utf-8")
             ts_readme = (ts_dir / "README.md").read_text(encoding="utf-8")
             ts_ignore = (ts_dir / ".gitignore").read_text(encoding="utf-8")
@@ -185,14 +186,24 @@ class GeneratorTests(unittest.TestCase):
             for txt in (ts_pkg, ts_readme, js_readme):
                 self.assertIsNone(npm_cmd.search(txt), f"unexpected npm command in {c.crate}")
 
+    def test_every_identifier_directory_has_its_inputs(self):
+        dirs = rs.identifier_dirs()
+        self.assertEqual(len(dirs), 115)
+        for d in dirs:
+            data = rs.tomllib.loads((d / "identifier.toml").read_text(encoding="utf-8"))
+            self.assertEqual(d.name, data["crate"], str(d))
+            self.assertTrue(data.get("owner_team", "").startswith("publicprojects-io/"), str(d))
+            for name in list(rs.DEF_FILE.values()) + ["algorithm.md"]:
+                self.assertTrue((d / "defs" / name).is_file(), f"missing {d.name}/defs/{name}")
+
     def test_scheme_tests_ported_across_defs(self):
         rust_with_tests = set()
-        for stem in ("1-europe", "2-world", "3-format", "4-world"):
-            txt = (HERE / "defs" / f"{stem}.rs").read_text(encoding="utf-8")
+        for path in rs.def_files("rust.rs"):
+            txt = path.read_text(encoding="utf-8")
             for sec in re.split(r"(?=^// ==== )", txt, flags=re.M):
                 if sec.startswith("// ==== ") and "\n// TESTS\n" in sec:
                     rust_with_tests.add(sec.splitlines()[0].split()[2])
-        self.assertEqual(len(rust_with_tests), 111)
+        self.assertEqual(len(rust_with_tests), 115)
         targets = [
             ("c", "c", "//"),
             ("cpp", "cpp", "//"),
@@ -211,15 +222,15 @@ class GeneratorTests(unittest.TestCase):
         ]
         for lang, ext, comment in targets:
             found = set()
-            for stem in ("1-europe", "2-world", "3-format", "4-world"):
-                txt = (HERE / lang / "defs" / f"{stem}.{ext}").read_text(encoding="utf-8")
+            for path in rs.def_files(rs.DEF_FILE[ext]):
+                txt = path.read_text(encoding="utf-8")
                 for sec in re.split(rf"(?=^{re.escape(comment)} ==== )", txt, flags=re.M):
                     if sec.startswith(f"{comment} ==== ") and f"\n{comment} TESTS\n" in sec:
                         found.add(sec.splitlines()[0].split()[2])
             self.assertEqual(found & rust_with_tests, rust_with_tests, f"{lang} missing TESTS for {sorted(rust_with_tests - found)}")
 
     def test_orchestration_scripts_exist_and_parse(self):
-        for name in ("regenerate_all.sh", "check_all.sh", "sync-langs-to-monorepo.sh", "sync-to-monorepo.sh"):
+        for name in ("regenerate_all.sh", "check_all.sh", "sync-langs-to-monorepo.sh"):
             script = HERE / name
             self.assertTrue(script.is_file(), f"missing {script}")
             self.assertTrue(os.access(script, os.X_OK), f"not executable: {script}")
@@ -237,11 +248,11 @@ class GeneratorTests(unittest.TestCase):
         self.assertIn("1,840", md)
         self.assertNotIn("[`luhn_check_passes`]", md)
         for suffix, _, _, _, _ in gr.LANG_META:
-            self.assertIn(f"-with-{suffix}/", md)
-        self.assertIn("-with-specifications/", md)
+            self.assertIn(f"<identifier>/implementations/{suffix}/", md)
+        self.assertIn("<identifier>/specifications/", md)
         for c in ctxs:
-            self.assertIn(f"({c.crate}-with-specifications/spec/index.md)", md)
-            self.assertIn(f"({c.crate}-with-zig/)", md)
+            self.assertIn(f"({c.crate}/specifications/spec/index.md)", md)
+            self.assertIn(f"({c.crate}/implementations/zig/)", md)
 
     def test_agents_md_and_ci_workflows(self):
         agents = ROOT / "AGENTS.md"
@@ -251,18 +262,20 @@ class GeneratorTests(unittest.TestCase):
         self.assertIn("pnpm", agents.read_text(encoding="utf-8"))
         npm_cmd = re.compile(r"\bnpm\s+(?:install|test|run)\b")
         for c in self.contexts.values():
+            workflows = rs.identifier_dir(c.crate) / ".github" / "workflows"
             for suffix, _, _ in lc.LANGUAGES:
-                wf = lc.package_dir(c.crate, suffix) / ".github" / "workflows" / "ci.yml"
+                wf = workflows / f"{suffix}.yml"
                 self.assertTrue(wf.is_file(), f"missing {wf}")
                 txt = wf.read_text(encoding="utf-8")
-                self.assertIn("name: CI", txt)
-                self.assertIn("on:", txt)
-                self.assertIn("jobs:", txt)
+                self.assertIn(f"name: {suffix}", txt)
+                self.assertIn(f'paths: ["implementations/{suffix}/**"', txt)
+                self.assertIn(f"working-directory: implementations/{suffix}", txt)
                 self.assertIn("steps:", txt)
                 self.assertIsNone(npm_cmd.search(txt), f"unexpected npm in {wf}")
-            spec_wf = lc.package_dir(c.crate, "specifications") / ".github" / "workflows" / "ci.yml"
+                self.assertFalse((lc.package_dir(c.crate, suffix) / ".github").exists(), f"stale workflow in {suffix}")
+            spec_wf = workflows / "specifications.yml"
             self.assertTrue(spec_wf.is_file(), f"missing {spec_wf}")
-            self.assertIn("name: CI", spec_wf.read_text(encoding="utf-8"))
+            self.assertIn("working-directory: specifications", spec_wf.read_text(encoding="utf-8"))
 
     def test_licenses_cc_by_sa_4_0(self):
         self.assertIn("CC-BY-SA-4.0", rs.LICENSE)
@@ -275,6 +288,7 @@ class GeneratorTests(unittest.TestCase):
                 self.assertTrue((pkg / "LICENSES" / "cc-by-sa-4.0" / "index.md").is_file(), f"missing {pkg}/LICENSES/cc-by-sa-4.0")
                 self.assertFalse((pkg / "LICENSES" / "cc-by-nc-sa-4.0").exists(), f"stale {pkg}/LICENSES/cc-by-nc-sa-4.0")
             spec_pkg = lc.package_dir(c.crate, "specifications")
+            self.assertTrue((rs.identifier_dir(c.crate) / "LICENSES" / "cc-by-sa-4.0" / "index.md").is_file())
             self.assertTrue((spec_pkg / "LICENSES" / "cc-by-sa-4.0" / "index.md").is_file())
             self.assertFalse((spec_pkg / "LICENSES" / "cc-by-nc-sa-4.0").exists())
 

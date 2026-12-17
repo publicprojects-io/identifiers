@@ -13,10 +13,10 @@ if [ "${1:-}" = "--one" ]; then
           && node_modules/.bin/tsc -p tsconfig.build.json --outDir "$build" >>"$log" 2>&1 \
           && node_modules/.bin/vitest run --reporter=dot >>"$log" 2>&1); then
         status=0
-        printf 'OK %s\n' "$(basename "$pkg")"
+        printf 'OK %s\n' "$pkg"
     else
         status=1
-        printf 'FAIL %s\n%s\n' "$(basename "$pkg")" "$(sed -n '1,25p' "$log")"
+        printf 'FAIL %s\n%s\n' "$pkg" "$(sed -n '1,25p' "$log")"
     fi
     rm -f "$pkg/node_modules"; rm -rf "$build" "$log"
     exit $status

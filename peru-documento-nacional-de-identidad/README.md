@@ -29,9 +29,9 @@ issued or belongs to a particular person.
 
 ## Specification
 
-- [Language-neutral specification](../specifications/peru-documento-nacional-de-identidad-with-specifications/spec/index.md)
-- [Algorithm (pseudocode)](../specifications/peru-documento-nacional-de-identidad-with-specifications/spec/algorithm.md)
-- [Test vectors (JSON)](../specifications/peru-documento-nacional-de-identidad-with-specifications/test-vectors.json)
+- [Language-neutral specification](specifications/spec/index.md)
+- [Algorithm (pseudocode)](specifications/spec/algorithm.md)
+- [Test vectors (JSON)](specifications/test-vectors.json)
 - [Documento Nacional de Identidad (Perú)](https://es.wikipedia.org/wiki/Documento_Nacional_de_Identidad_(Per%C3%BA))
 
 ## Implementations
@@ -41,21 +41,30 @@ crate on every input:
 
 | Language | Package | Documentation | Package spec |
 |---|---|---|---|
-| C | [`peru-documento-nacional-de-identidad-c`](peru-documento-nacional-de-identidad-c/) | [README](peru-documento-nacional-de-identidad-c/README.md) | [spec](peru-documento-nacional-de-identidad-c/spec/index.md) |
-| C++ | [`peru-documento-nacional-de-identidad-cpp`](peru-documento-nacional-de-identidad-cpp/) | [README](peru-documento-nacional-de-identidad-cpp/README.md) | [spec](peru-documento-nacional-de-identidad-cpp/spec/index.md) |
-| C# | [`peru-documento-nacional-de-identidad-csharp`](peru-documento-nacional-de-identidad-csharp/) | [README](peru-documento-nacional-de-identidad-csharp/README.md) | [spec](peru-documento-nacional-de-identidad-csharp/spec/index.md) |
-| Elixir | [`peru-documento-nacional-de-identidad-elixir`](peru-documento-nacional-de-identidad-elixir/) | [README](peru-documento-nacional-de-identidad-elixir/README.md) | [spec](peru-documento-nacional-de-identidad-elixir/spec/index.md) |
-| Go | [`peru-documento-nacional-de-identidad-go`](peru-documento-nacional-de-identidad-go/) | [README](peru-documento-nacional-de-identidad-go/README.md) | [spec](peru-documento-nacional-de-identidad-go/spec/index.md) |
-| Java | [`peru-documento-nacional-de-identidad-java`](peru-documento-nacional-de-identidad-java/) | [README](peru-documento-nacional-de-identidad-java/README.md) | [spec](peru-documento-nacional-de-identidad-java/spec/index.md) |
-| JavaScript | [`peru-documento-nacional-de-identidad-javascript`](peru-documento-nacional-de-identidad-javascript/) | [README](peru-documento-nacional-de-identidad-javascript/README.md) | [spec](peru-documento-nacional-de-identidad-javascript/spec/index.md) |
-| Kotlin | [`peru-documento-nacional-de-identidad-kotlin`](peru-documento-nacional-de-identidad-kotlin/) | [README](peru-documento-nacional-de-identidad-kotlin/README.md) | [spec](peru-documento-nacional-de-identidad-kotlin/spec/index.md) |
-| PHP | [`peru-documento-nacional-de-identidad-php`](peru-documento-nacional-de-identidad-php/) | [README](peru-documento-nacional-de-identidad-php/README.md) | [spec](peru-documento-nacional-de-identidad-php/spec/index.md) |
-| Python | [`peru-documento-nacional-de-identidad-python`](peru-documento-nacional-de-identidad-python/) | [README](peru-documento-nacional-de-identidad-python/README.md) | [spec](peru-documento-nacional-de-identidad-python/spec/index.md) |
-| Ruby | [`peru-documento-nacional-de-identidad-ruby`](peru-documento-nacional-de-identidad-ruby/) | [README](peru-documento-nacional-de-identidad-ruby/README.md) | [spec](peru-documento-nacional-de-identidad-ruby/spec/index.md) |
-| Rust | [`peru-documento-nacional-de-identidad-rust`](peru-documento-nacional-de-identidad-rust/) | [README](peru-documento-nacional-de-identidad-rust/README.md) | [spec](peru-documento-nacional-de-identidad-rust/spec/index.md) |
-| Swift | [`peru-documento-nacional-de-identidad-swift`](peru-documento-nacional-de-identidad-swift/) | [README](peru-documento-nacional-de-identidad-swift/README.md) | [spec](peru-documento-nacional-de-identidad-swift/spec/index.md) |
-| TypeScript | [`peru-documento-nacional-de-identidad-typescript`](peru-documento-nacional-de-identidad-typescript/) | [README](peru-documento-nacional-de-identidad-typescript/README.md) | [spec](peru-documento-nacional-de-identidad-typescript/spec/index.md) |
-| Zig | [`peru-documento-nacional-de-identidad-zig`](peru-documento-nacional-de-identidad-zig/) | [README](peru-documento-nacional-de-identidad-zig/README.md) | [spec](peru-documento-nacional-de-identidad-zig/spec/index.md) |
+| C | [`implementations/c/`](implementations/c/) | [README](implementations/c/README.md) | [spec](implementations/c/spec/index.md) |
+| C++ | [`implementations/cpp/`](implementations/cpp/) | [README](implementations/cpp/README.md) | [spec](implementations/cpp/spec/index.md) |
+| C# | [`implementations/csharp/`](implementations/csharp/) | [README](implementations/csharp/README.md) | [spec](implementations/csharp/spec/index.md) |
+| Elixir | [`implementations/elixir/`](implementations/elixir/) | [README](implementations/elixir/README.md) | [spec](implementations/elixir/spec/index.md) |
+| Go | [`implementations/go/`](implementations/go/) | [README](implementations/go/README.md) | [spec](implementations/go/spec/index.md) |
+| Java | [`implementations/java/`](implementations/java/) | [README](implementations/java/README.md) | [spec](implementations/java/spec/index.md) |
+| JavaScript | [`implementations/javascript/`](implementations/javascript/) | [README](implementations/javascript/README.md) | [spec](implementations/javascript/spec/index.md) |
+| Kotlin | [`implementations/kotlin/`](implementations/kotlin/) | [README](implementations/kotlin/README.md) | [spec](implementations/kotlin/spec/index.md) |
+| PHP | [`implementations/php/`](implementations/php/) | [README](implementations/php/README.md) | [spec](implementations/php/spec/index.md) |
+| Python | [`implementations/python/`](implementations/python/) | [README](implementations/python/README.md) | [spec](implementations/python/spec/index.md) |
+| Ruby | [`implementations/ruby/`](implementations/ruby/) | [README](implementations/ruby/README.md) | [spec](implementations/ruby/spec/index.md) |
+| Rust | [`implementations/rust/`](implementations/rust/) | [README](implementations/rust/README.md) | [spec](implementations/rust/spec/index.md) |
+| Swift | [`implementations/swift/`](implementations/swift/) | [README](implementations/swift/README.md) | [spec](implementations/swift/spec/index.md) |
+| TypeScript | [`implementations/typescript/`](implementations/typescript/) | [README](implementations/typescript/README.md) | [spec](implementations/typescript/spec/index.md) |
+| Zig | [`implementations/zig/`](implementations/zig/) | [README](implementations/zig/README.md) | [spec](implementations/zig/spec/index.md) |
+
+## Repository and ownership
+
+This is the repository [`publicprojects-io/peru-documento-nacional-de-identidad`](https://github.com/publicprojects-io/peru-documento-nacional-de-identidad),
+administered by the `publicprojects-io/peru-documento-nacional-de-identidad-maintainers` team. Its hand-written inputs are `identifier.toml` (names,
+description, references and worked vectors) and `defs/` (the validator in each language and the
+specification's algorithm fragment); everything else is generated from them by the shared
+generator in [`publicprojects-io/identifiers`](https://github.com/publicprojects-io/identifiers).
+Change the inputs, regenerate, and every package and the specification change together.
 
 ## Privacy and security
 
@@ -65,4 +74,4 @@ store, or transmit input, and their errors carry no part of the rejected value.
 
 ## License
 
-MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](../LICENSE.md).
+MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](LICENSE.md).

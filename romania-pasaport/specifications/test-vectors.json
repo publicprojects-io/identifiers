@@ -1,0 +1,45 @@
+{
+  "identifier": "romania-pasaport",
+  "crate": "romania-pasaport",
+  "version": "0.1.0",
+  "kinds": {
+    "Characters": "characters that cannot appear in this identifier",
+    "Length": "the wrong number of characters",
+    "Checksum": "the check digit or check letter does not match",
+    "Date": "an embedded date that is not a real calendar date",
+    "Structure": "a structural rule of the scheme is broken"
+  },
+  "vectors": [
+    {
+      "id": "TV-1",
+      "input": "AB123456",
+      "expected": "Ok",
+      "compact": "AB123456"
+    },
+    {
+      "id": "TV-2",
+      "input": "AB12345",
+      "expected": "Length",
+      "compact": "AB12345"
+    },
+    {
+      "id": "TV-3",
+      "input": "0B123456",
+      "expected": "Structure",
+      "compact": "0B123456"
+    },
+    {
+      "id": "TV-4",
+      "input": "§B123456",
+      "expected": "Characters",
+      "compact": "§B123456"
+    }
+  ],
+  "compact_vectors": [
+    {
+      "id": "CV-1",
+      "input": "AB123456",
+      "compact": "AB123456"
+    }
+  ]
+}

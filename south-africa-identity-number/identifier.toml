@@ -1,0 +1,33 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "south-africa-identity-number"
+crate = "south-africa-identity-number"
+owner_team = "publicprojects-io/south-africa-identity-number-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+    ["8001015009087", "ok"],
+    ["8001015009086", "checksum"],
+    ["8013015009087", "date"],
+    ["800101500908", "length"],
+    ["800101500908x", "characters"],
+]
+
+[country]
+name = "South Africa"
+name_en = "South Africa"
+iso = "ZA"
+
+[identifier]
+name = "South African Identity Number"
+name_en = "South African Identity Number"
+reference_title = "South African identity card"
+reference_url = "https://en.wikipedia.org/wiki/South_African_identity_card"
+description = "Thirteen digits in the form YYMMDDSSSSCAZ: the first six encode date of birth; the next four encode sex (0000-4999 female, 5000-9999 male); the eleventh digit encodes citizenship status (0 citizen, 1 permanent resident, 2 refugee); the twelfth is a legacy field fixed at 8 on modern cards; the thirteenth is a Luhn (Modulus-10) check digit over the preceding twelve."
+where_found = "Printed on the South African Smart ID Card / green bar-coded ID book, and required to register for both public (NHI-track) and private medical aid schemes."
+format = "Thirteen digits in the form YYMMDDSSSSCAZ: the first six encode date of birth; the next four encode sex (0000-4999 female, 5000-9999 male); the eleventh digit encodes citizenship status (0 citizen, 1 permanent resident, 2 refugee); the twelfth is a legacy field fixed at 8 on modern cards; the thirteenth is a Luhn (Modulus-10) check digit over the preceding twelve."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "validated"
+detail = "validateSouthAfricaIdentityNumber"

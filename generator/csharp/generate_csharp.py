@@ -555,7 +555,7 @@ public class {ty}ReadmeTests
 def csproj(c):
     i = c.info
     pkg = f"PublicProjects.{c.ty}"
-    repo = lc.REPOSITORY.format(name=c.pkg)
+    repo = lc.repo_url(c)
     return f'''<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
@@ -581,7 +581,7 @@ def csproj(c):
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <RepositoryUrl>{repo}</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
-    <PackageProjectUrl>{repo}</PackageProjectUrl>
+    <PackageProjectUrl>{lc.pkg_url(c, "csharp")}</PackageProjectUrl>
   </PropertyGroup>
 
   <ItemGroup>
@@ -625,7 +625,7 @@ def test_csproj(c):
 
 def sln(c):
     pkg = f"PublicProjects.{c.ty}"
-    base = lc.REPOSITORY.format(name=c.pkg)
+    base = f"https://github.com/publicprojects-io/{c.pkg}"  # GUID seed only; kept stable
     sln_guid = str(uuid.uuid5(uuid.NAMESPACE_URL, f"{base}/sln")).upper()
     src_guid = str(uuid.uuid5(uuid.NAMESPACE_URL, f"{base}/src")).upper()
     test_guid = str(uuid.uuid5(uuid.NAMESPACE_URL, f"{base}/tests")).upper()
@@ -683,7 +683,7 @@ def main():
         lc.write(out / "README.md", lc.readme(c, L))
         lc.write(out / "spec" / "index.md", lc.spec(c, L))
         lc.write(out / ".gitignore", "bin/\nobj/\nTestResults/\n*.nupkg\n*.snupkg\n")
-        lc.write(out / ".github" / "workflows" / "ci.yml", lc.ci_workflow("csharp"))
+        lc.write_ci(out, "csharp")
         lc.copy_license(out)
         count += 1
     print(f"generated {count} C# packages")

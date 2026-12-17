@@ -76,11 +76,11 @@ DifftestRunner.main()
 
 def run(crates, work, root):
     work.mkdir(parents=True, exist_ok=True)
-    present = [c for c in crates if (root / c / f"{c}-elixir").exists()]
+    present = [c for c in crates if (root / c / "implementations" / "elixir").exists()]
     ebin = work / "ebin"
     shutil.rmtree(ebin, ignore_errors=True)
     ebin.mkdir()
-    sources = [str(root / c / f"{c}-elixir" / "lib" / f"{c.replace('-', '_')}.ex") for c in present]
+    sources = [str(root / c / "implementations" / "elixir" / "lib" / f"{c.replace('-', '_')}.ex") for c in present]
     subprocess.run(["elixirc", "--ignore-module-conflict", "-o", str(ebin), *sources], check=True,
                    stdout=subprocess.DEVNULL)
     mods = []

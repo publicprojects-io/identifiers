@@ -29,9 +29,9 @@ issued or belongs to a particular person.
 
 ## Specification
 
-- [Language-neutral specification](../specifications/bharat-ayushman-bharat-health-account-number-with-specifications/spec/index.md)
-- [Algorithm (pseudocode)](../specifications/bharat-ayushman-bharat-health-account-number-with-specifications/spec/algorithm.md)
-- [Test vectors (JSON)](../specifications/bharat-ayushman-bharat-health-account-number-with-specifications/test-vectors.json)
+- [Language-neutral specification](specifications/spec/index.md)
+- [Algorithm (pseudocode)](specifications/spec/algorithm.md)
+- [Test vectors (JSON)](specifications/test-vectors.json)
 - [Ayushman Bharat Digital Mission](https://en.wikipedia.org/wiki/Ayushman_Bharat_Digital_Mission)
 
 ## Implementations
@@ -41,21 +41,30 @@ crate on every input:
 
 | Language | Package | Documentation | Package spec |
 |---|---|---|---|
-| C | [`bharat-ayushman-bharat-health-account-number-c`](bharat-ayushman-bharat-health-account-number-c/) | [README](bharat-ayushman-bharat-health-account-number-c/README.md) | [spec](bharat-ayushman-bharat-health-account-number-c/spec/index.md) |
-| C++ | [`bharat-ayushman-bharat-health-account-number-cpp`](bharat-ayushman-bharat-health-account-number-cpp/) | [README](bharat-ayushman-bharat-health-account-number-cpp/README.md) | [spec](bharat-ayushman-bharat-health-account-number-cpp/spec/index.md) |
-| C# | [`bharat-ayushman-bharat-health-account-number-csharp`](bharat-ayushman-bharat-health-account-number-csharp/) | [README](bharat-ayushman-bharat-health-account-number-csharp/README.md) | [spec](bharat-ayushman-bharat-health-account-number-csharp/spec/index.md) |
-| Elixir | [`bharat-ayushman-bharat-health-account-number-elixir`](bharat-ayushman-bharat-health-account-number-elixir/) | [README](bharat-ayushman-bharat-health-account-number-elixir/README.md) | [spec](bharat-ayushman-bharat-health-account-number-elixir/spec/index.md) |
-| Go | [`bharat-ayushman-bharat-health-account-number-go`](bharat-ayushman-bharat-health-account-number-go/) | [README](bharat-ayushman-bharat-health-account-number-go/README.md) | [spec](bharat-ayushman-bharat-health-account-number-go/spec/index.md) |
-| Java | [`bharat-ayushman-bharat-health-account-number-java`](bharat-ayushman-bharat-health-account-number-java/) | [README](bharat-ayushman-bharat-health-account-number-java/README.md) | [spec](bharat-ayushman-bharat-health-account-number-java/spec/index.md) |
-| JavaScript | [`bharat-ayushman-bharat-health-account-number-javascript`](bharat-ayushman-bharat-health-account-number-javascript/) | [README](bharat-ayushman-bharat-health-account-number-javascript/README.md) | [spec](bharat-ayushman-bharat-health-account-number-javascript/spec/index.md) |
-| Kotlin | [`bharat-ayushman-bharat-health-account-number-kotlin`](bharat-ayushman-bharat-health-account-number-kotlin/) | [README](bharat-ayushman-bharat-health-account-number-kotlin/README.md) | [spec](bharat-ayushman-bharat-health-account-number-kotlin/spec/index.md) |
-| PHP | [`bharat-ayushman-bharat-health-account-number-php`](bharat-ayushman-bharat-health-account-number-php/) | [README](bharat-ayushman-bharat-health-account-number-php/README.md) | [spec](bharat-ayushman-bharat-health-account-number-php/spec/index.md) |
-| Python | [`bharat-ayushman-bharat-health-account-number-python`](bharat-ayushman-bharat-health-account-number-python/) | [README](bharat-ayushman-bharat-health-account-number-python/README.md) | [spec](bharat-ayushman-bharat-health-account-number-python/spec/index.md) |
-| Ruby | [`bharat-ayushman-bharat-health-account-number-ruby`](bharat-ayushman-bharat-health-account-number-ruby/) | [README](bharat-ayushman-bharat-health-account-number-ruby/README.md) | [spec](bharat-ayushman-bharat-health-account-number-ruby/spec/index.md) |
-| Rust | [`bharat-ayushman-bharat-health-account-number-rust`](bharat-ayushman-bharat-health-account-number-rust/) | [README](bharat-ayushman-bharat-health-account-number-rust/README.md) | [spec](bharat-ayushman-bharat-health-account-number-rust/spec/index.md) |
-| Swift | [`bharat-ayushman-bharat-health-account-number-swift`](bharat-ayushman-bharat-health-account-number-swift/) | [README](bharat-ayushman-bharat-health-account-number-swift/README.md) | [spec](bharat-ayushman-bharat-health-account-number-swift/spec/index.md) |
-| TypeScript | [`bharat-ayushman-bharat-health-account-number-typescript`](bharat-ayushman-bharat-health-account-number-typescript/) | [README](bharat-ayushman-bharat-health-account-number-typescript/README.md) | [spec](bharat-ayushman-bharat-health-account-number-typescript/spec/index.md) |
-| Zig | [`bharat-ayushman-bharat-health-account-number-zig`](bharat-ayushman-bharat-health-account-number-zig/) | [README](bharat-ayushman-bharat-health-account-number-zig/README.md) | [spec](bharat-ayushman-bharat-health-account-number-zig/spec/index.md) |
+| C | [`implementations/c/`](implementations/c/) | [README](implementations/c/README.md) | [spec](implementations/c/spec/index.md) |
+| C++ | [`implementations/cpp/`](implementations/cpp/) | [README](implementations/cpp/README.md) | [spec](implementations/cpp/spec/index.md) |
+| C# | [`implementations/csharp/`](implementations/csharp/) | [README](implementations/csharp/README.md) | [spec](implementations/csharp/spec/index.md) |
+| Elixir | [`implementations/elixir/`](implementations/elixir/) | [README](implementations/elixir/README.md) | [spec](implementations/elixir/spec/index.md) |
+| Go | [`implementations/go/`](implementations/go/) | [README](implementations/go/README.md) | [spec](implementations/go/spec/index.md) |
+| Java | [`implementations/java/`](implementations/java/) | [README](implementations/java/README.md) | [spec](implementations/java/spec/index.md) |
+| JavaScript | [`implementations/javascript/`](implementations/javascript/) | [README](implementations/javascript/README.md) | [spec](implementations/javascript/spec/index.md) |
+| Kotlin | [`implementations/kotlin/`](implementations/kotlin/) | [README](implementations/kotlin/README.md) | [spec](implementations/kotlin/spec/index.md) |
+| PHP | [`implementations/php/`](implementations/php/) | [README](implementations/php/README.md) | [spec](implementations/php/spec/index.md) |
+| Python | [`implementations/python/`](implementations/python/) | [README](implementations/python/README.md) | [spec](implementations/python/spec/index.md) |
+| Ruby | [`implementations/ruby/`](implementations/ruby/) | [README](implementations/ruby/README.md) | [spec](implementations/ruby/spec/index.md) |
+| Rust | [`implementations/rust/`](implementations/rust/) | [README](implementations/rust/README.md) | [spec](implementations/rust/spec/index.md) |
+| Swift | [`implementations/swift/`](implementations/swift/) | [README](implementations/swift/README.md) | [spec](implementations/swift/spec/index.md) |
+| TypeScript | [`implementations/typescript/`](implementations/typescript/) | [README](implementations/typescript/README.md) | [spec](implementations/typescript/spec/index.md) |
+| Zig | [`implementations/zig/`](implementations/zig/) | [README](implementations/zig/README.md) | [spec](implementations/zig/spec/index.md) |
+
+## Repository and ownership
+
+This is the repository [`publicprojects-io/bharat-ayushman-bharat-health-account-number`](https://github.com/publicprojects-io/bharat-ayushman-bharat-health-account-number),
+administered by the `publicprojects-io/bharat-ayushman-bharat-health-account-number-maintainers` team. Its hand-written inputs are `identifier.toml` (names,
+description, references and worked vectors) and `defs/` (the validator in each language and the
+specification's algorithm fragment); everything else is generated from them by the shared
+generator in [`publicprojects-io/identifiers`](https://github.com/publicprojects-io/identifiers).
+Change the inputs, regenerate, and every package and the specification change together.
 
 ## Privacy and security
 
@@ -65,4 +74,4 @@ store, or transmit input, and their errors carry no part of the rejected value.
 
 ## License
 
-MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](../LICENSE.md).
+MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](LICENSE.md).

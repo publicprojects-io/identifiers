@@ -1,0 +1,33 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "yisrael-teudat-zehut"
+crate = "yisrael-teudat-zehut"
+owner_team = "publicprojects-io/yisrael-teudat-zehut-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+    ["123456782", "ok"],
+    ["000000018", "ok"],
+    ["123456783", "checksum"],
+    ["18", "length"],
+    ["12345678x", "characters"],
+]
+
+[country]
+name = "ישראל (Yisrael)"
+name_en = "Israel"
+iso = "IL"
+
+[identifier]
+name = "תעודת זהות (Teudat Zehut)"
+name_en = "Israeli Identity Number"
+reference_title = "Israeli identity card"
+reference_url = "https://en.wikipedia.org/wiki/Israeli_identity_card"
+description = "Nine digits (left-padded with zeros when shorter), with the ninth a Luhn (Modulus-10) check digit: digits alternate between weights of 1 and 2 from the left, any doubled product over 9 has its own two digits summed, and the total must be a multiple of 10. Every resident registers with a Kupat Cholim (statutory health fund) against this number."
+where_found = "Printed on the Teudat Zehut identity card and required to register with a Kupat Cholim (health fund) under Israel's National Health Insurance Law."
+format = "Nine digits (left-padded with zeros when shorter), with the ninth a Luhn (Modulus-10) check digit: digits alternate between weights of 1 and 2 from the left, any doubled product over 9 has its own two digits summed, and the total must be a multiple of 10."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "validated"
+detail = "validateYisraelTeudatZehut"

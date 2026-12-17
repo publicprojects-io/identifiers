@@ -1,0 +1,28 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "espana-tarjeta-sanitaria-individual"
+crate = "espana-tarjeta-sanitaria-individual"
+owner_team = "publicprojects-io/espana-tarjeta-sanitaria-individual-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+]
+
+[country]
+name = "España"
+name_en = "Spain"
+iso = "ES"
+
+[identifier]
+name = "Tarjeta Sanitaria Individual (TSI)"
+name_en = "Individual Health Card (TSI)"
+reference_title = "Tarjeta sanitaria individual"
+reference_url = "https://es.wikipedia.org/wiki/Tarjeta_sanitaria_individual"
+description = "Individual health card issued by the autonomous regional health administrations and INGESA, linked to the unique CIP-SNS code (Código de Identificación Personal del Sistema Nacional de Salud) and valid throughout Spain's National Health System."
+where_found = "Plastic Tarjeta Sanitaria Individual card issued by the regional health service, prescriptions, hospital identity bands, and the Mi Carpeta Ciudadana portal."
+format = "8 to 16 uppercase alphanumeric characters (regional codes vary in length; the national CIP-SNS code is 16 characters)."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "open"
+detail = "no validator yet (tasks.md P43-T3)"

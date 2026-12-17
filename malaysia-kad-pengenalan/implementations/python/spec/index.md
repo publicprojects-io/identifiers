@@ -1,0 +1,125 @@
+# Spec: MyKad Number (NRIC) (Malaysia) — Python
+
+- **Package**: `publicprojects-malaysia-kad-pengenalan`
+- **Source**: [`src/publicprojects_malaysia_kad_pengenalan/__init__.py`](../src/publicprojects_malaysia_kad_pengenalan/__init__.py)
+- **Status**: implemented
+- **Twin**: the Rust crate `malaysia-kad-pengenalan`, whose spec has the same rules and worked examples
+- **Rules source**: Lily Design System `malaysia-kad-pengenalan` components and validator; [MyKad](https://en.wikipedia.org/wiki/MyKad)
+
+This file is the contract for the package and the source of truth. Where the code, the
+docstrings, the README or the tests disagree with it, this file wins: fix the other file, or
+change this spec on purpose and bring the others, and the Rust twin, into line in the same change.
+
+## Identifier
+
+| | |
+|---|---|
+| Country | Malaysia |
+| ISO 3166 code | `MY` |
+| Identifier | MyKad Number (NRIC) |
+| Native name | Nombor Kad Pengenalan (MyKad) |
+| Check digit | none published |
+
+Twelve digits, usually written YYMMDD-PB-NNNG: the date of birth (year, month, day), a two-digit code for the place of birth (a state or a country), and a four-digit serial whose last digit is odd for a male and even for a female. There is no check digit.
+
+Where a person finds it: Printed on the MyKad identity card, and asked for by hospitals, banks, schools, employers and government services.
+
+## Format
+
+Twelve digits, usually written YYMMDD-PB-NNNG: the date of birth (year, month, day), a two-digit code for the place of birth (a state or a country), and a four-digit serial whose last digit is odd for a male and even for a female. There is no check digit.
+
+## Normalization
+
+### `compact(value: str) -> str`
+
+- The identifier with its separators (space, dot, dash, slash) removed; nothing else is touched.
+- Total over strings; raises `TypeError` only for a value that is not a `str`.
+- Idempotent: `compact(compact(x)) == compact(x)`.
+
+| Input | `compact` |
+|---|---|
+| `800101-14-5678` | `800101145678` |
+| `801301-14-5678` | `801301145678` |
+| `800431-14-5678` | `800431145678` |
+| `800101-14-567` | `80010114567` |
+| `800101-14-567x` | `80010114567x` |
+| `990229-14-5678` | `990229145678` |
+| `800230-14-5678` | `800230145678` |
+
+## Contract
+
+### `validate(value: str) -> ErrorKind | None`
+
+- Validates the compact form; therefore validating `x` and validating `compact(x)` agree.
+- Rules: Twelve digits: YYMMDD, a two-digit place code and four more. There is no check digit, so the date (its century is not encoded) is the only rule.
+- The rules are tried in this order and the first broken is returned:
+
+1. `ErrorKind.CHARACTERS`: a character outside the identifier's alphabet, such as a letter where only digits belong, a lower-case letter, or a symbol.
+2. `ErrorKind.LENGTH`: too few or too many characters once separators are removed.
+3. `ErrorKind.DATE`: the embedded date of birth is not a real calendar date.
+
+- Nothing is repaired: no trimming to length, padding, re-casing or guessing.
+- `None` means well formed, not issued.
+- For every string, the result is the same as the Rust crate's `validate`
+  (`Ok(())` ↔ `None`, `Err(Error::Checksum)` ↔ `ErrorKind.CHECKSUM`, and likewise for each kind).
+
+- `is_valid(x)` is true exactly when `validate(x)` is `None`.
+- `MalaysiaKadPengenalan.parse(x)` (and `MalaysiaKadPengenalan(x)`) raises `IdentifierError` with `.kind is e` exactly when `validate(x)` is `e`; otherwise it holds `compact(x)`.
+- `MalaysiaKadPengenalan.try_parse(x)` is `None` exactly when `parse` would raise.
+- `.value` and `str()` give the compact form; `==`, `hash` and ordering use it. Instances are immutable.
+- A value that is not a `str` raises `TypeError` from every function.
+
+### Error kinds
+
+| Kind | Description | Reachable in this package |
+|---|---|---|
+| `ErrorKind.CHARACTERS` | `characters that cannot appear in this identifier` | yes |
+| `ErrorKind.LENGTH` | `the wrong number of characters` | yes |
+| `ErrorKind.CHECKSUM` | `the check digit or check letter does not match` | no |
+| `ErrorKind.DATE` | `an embedded date that is not a real calendar date` | yes |
+| `ErrorKind.STRUCTURE` | `a structural rule of the scheme is broken` | no |
+
+No error carries any part of the input.
+
+## Worked examples
+
+Each row is asserted by the package's tests, and by the Rust twin's.
+
+| Input | Result |
+|---|---|
+| `800101-14-5678` | `None` |
+| `801301-14-5678` | `ErrorKind.DATE` |
+| `800431-14-5678` | `ErrorKind.DATE` |
+| `800101-14-567` | `ErrorKind.LENGTH` |
+| `800101-14-567x` | `ErrorKind.CHARACTERS` |
+| `990229-14-5678` | `None` |
+| `800230-14-5678` | `ErrorKind.DATE` |
+| `§00101-14-5678` | `ErrorKind.CHARACTERS` |
+
+## Invariants
+
+- Pure: no I/O, no global state, no locale; the same input always gives the same result.
+- Total: no string makes validation fail with anything other than an error kind, including empty
+  strings, multi-byte characters at any position and strings of any length.
+- No runtime dependencies, no code shared with other packages.
+- Errors never echo the input.
+
+## Out of scope
+
+- Whether the identifier was issued, is current, or belongs to a particular person.
+- Formatting an identifier for display with separators.
+- Other identifiers issued by the same authority with a different shape.
+
+## Change workflow
+
+A change to a rule, a signature or an error condition updates, together and in the same change:
+
+1. this file, and the Rust twin's spec;
+2. the code in `src/publicprojects_malaysia_kad_pengenalan/__init__.py`, and the Rust twin's;
+3. the docstrings and the README;
+4. the tests, including the worked examples table above.
+
+## References
+
+- [MyKad](https://en.wikipedia.org/wiki/MyKad)
+- Lily Design System `malaysia-kad-pengenalan-input` and `malaysia-kad-pengenalan-view` component documentation.

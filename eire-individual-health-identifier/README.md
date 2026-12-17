@@ -29,9 +29,9 @@ issued or belongs to a particular person.
 
 ## Specification
 
-- [Language-neutral specification](../specifications/eire-individual-health-identifier-with-specifications/spec/index.md)
-- [Algorithm (pseudocode)](../specifications/eire-individual-health-identifier-with-specifications/spec/algorithm.md)
-- [Test vectors (JSON)](../specifications/eire-individual-health-identifier-with-specifications/test-vectors.json)
+- [Language-neutral specification](specifications/spec/index.md)
+- [Algorithm (pseudocode)](specifications/spec/algorithm.md)
+- [Test vectors (JSON)](specifications/test-vectors.json)
 - [Healthcare in Republic of Eire](https://en.wikipedia.org/wiki/Healthcare_in_Republic_of_Ireland)
 
 ## Implementations
@@ -41,21 +41,30 @@ crate on every input:
 
 | Language | Package | Documentation | Package spec |
 |---|---|---|---|
-| C | [`eire-individual-health-identifier-c`](eire-individual-health-identifier-c/) | [README](eire-individual-health-identifier-c/README.md) | [spec](eire-individual-health-identifier-c/spec/index.md) |
-| C++ | [`eire-individual-health-identifier-cpp`](eire-individual-health-identifier-cpp/) | [README](eire-individual-health-identifier-cpp/README.md) | [spec](eire-individual-health-identifier-cpp/spec/index.md) |
-| C# | [`eire-individual-health-identifier-csharp`](eire-individual-health-identifier-csharp/) | [README](eire-individual-health-identifier-csharp/README.md) | [spec](eire-individual-health-identifier-csharp/spec/index.md) |
-| Elixir | [`eire-individual-health-identifier-elixir`](eire-individual-health-identifier-elixir/) | [README](eire-individual-health-identifier-elixir/README.md) | [spec](eire-individual-health-identifier-elixir/spec/index.md) |
-| Go | [`eire-individual-health-identifier-go`](eire-individual-health-identifier-go/) | [README](eire-individual-health-identifier-go/README.md) | [spec](eire-individual-health-identifier-go/spec/index.md) |
-| Java | [`eire-individual-health-identifier-java`](eire-individual-health-identifier-java/) | [README](eire-individual-health-identifier-java/README.md) | [spec](eire-individual-health-identifier-java/spec/index.md) |
-| JavaScript | [`eire-individual-health-identifier-javascript`](eire-individual-health-identifier-javascript/) | [README](eire-individual-health-identifier-javascript/README.md) | [spec](eire-individual-health-identifier-javascript/spec/index.md) |
-| Kotlin | [`eire-individual-health-identifier-kotlin`](eire-individual-health-identifier-kotlin/) | [README](eire-individual-health-identifier-kotlin/README.md) | [spec](eire-individual-health-identifier-kotlin/spec/index.md) |
-| PHP | [`eire-individual-health-identifier-php`](eire-individual-health-identifier-php/) | [README](eire-individual-health-identifier-php/README.md) | [spec](eire-individual-health-identifier-php/spec/index.md) |
-| Python | [`eire-individual-health-identifier-python`](eire-individual-health-identifier-python/) | [README](eire-individual-health-identifier-python/README.md) | [spec](eire-individual-health-identifier-python/spec/index.md) |
-| Ruby | [`eire-individual-health-identifier-ruby`](eire-individual-health-identifier-ruby/) | [README](eire-individual-health-identifier-ruby/README.md) | [spec](eire-individual-health-identifier-ruby/spec/index.md) |
-| Rust | [`eire-individual-health-identifier-rust`](eire-individual-health-identifier-rust/) | [README](eire-individual-health-identifier-rust/README.md) | [spec](eire-individual-health-identifier-rust/spec/index.md) |
-| Swift | [`eire-individual-health-identifier-swift`](eire-individual-health-identifier-swift/) | [README](eire-individual-health-identifier-swift/README.md) | [spec](eire-individual-health-identifier-swift/spec/index.md) |
-| TypeScript | [`eire-individual-health-identifier-typescript`](eire-individual-health-identifier-typescript/) | [README](eire-individual-health-identifier-typescript/README.md) | [spec](eire-individual-health-identifier-typescript/spec/index.md) |
-| Zig | [`eire-individual-health-identifier-zig`](eire-individual-health-identifier-zig/) | [README](eire-individual-health-identifier-zig/README.md) | [spec](eire-individual-health-identifier-zig/spec/index.md) |
+| C | [`implementations/c/`](implementations/c/) | [README](implementations/c/README.md) | [spec](implementations/c/spec/index.md) |
+| C++ | [`implementations/cpp/`](implementations/cpp/) | [README](implementations/cpp/README.md) | [spec](implementations/cpp/spec/index.md) |
+| C# | [`implementations/csharp/`](implementations/csharp/) | [README](implementations/csharp/README.md) | [spec](implementations/csharp/spec/index.md) |
+| Elixir | [`implementations/elixir/`](implementations/elixir/) | [README](implementations/elixir/README.md) | [spec](implementations/elixir/spec/index.md) |
+| Go | [`implementations/go/`](implementations/go/) | [README](implementations/go/README.md) | [spec](implementations/go/spec/index.md) |
+| Java | [`implementations/java/`](implementations/java/) | [README](implementations/java/README.md) | [spec](implementations/java/spec/index.md) |
+| JavaScript | [`implementations/javascript/`](implementations/javascript/) | [README](implementations/javascript/README.md) | [spec](implementations/javascript/spec/index.md) |
+| Kotlin | [`implementations/kotlin/`](implementations/kotlin/) | [README](implementations/kotlin/README.md) | [spec](implementations/kotlin/spec/index.md) |
+| PHP | [`implementations/php/`](implementations/php/) | [README](implementations/php/README.md) | [spec](implementations/php/spec/index.md) |
+| Python | [`implementations/python/`](implementations/python/) | [README](implementations/python/README.md) | [spec](implementations/python/spec/index.md) |
+| Ruby | [`implementations/ruby/`](implementations/ruby/) | [README](implementations/ruby/README.md) | [spec](implementations/ruby/spec/index.md) |
+| Rust | [`implementations/rust/`](implementations/rust/) | [README](implementations/rust/README.md) | [spec](implementations/rust/spec/index.md) |
+| Swift | [`implementations/swift/`](implementations/swift/) | [README](implementations/swift/README.md) | [spec](implementations/swift/spec/index.md) |
+| TypeScript | [`implementations/typescript/`](implementations/typescript/) | [README](implementations/typescript/README.md) | [spec](implementations/typescript/spec/index.md) |
+| Zig | [`implementations/zig/`](implementations/zig/) | [README](implementations/zig/README.md) | [spec](implementations/zig/spec/index.md) |
+
+## Repository and ownership
+
+This is the repository [`publicprojects-io/eire-individual-health-identifier`](https://github.com/publicprojects-io/eire-individual-health-identifier),
+administered by the `publicprojects-io/eire-individual-health-identifier-maintainers` team. Its hand-written inputs are `identifier.toml` (names,
+description, references and worked vectors) and `defs/` (the validator in each language and the
+specification's algorithm fragment); everything else is generated from them by the shared
+generator in [`publicprojects-io/identifiers`](https://github.com/publicprojects-io/identifiers).
+Change the inputs, regenerate, and every package and the specification change together.
 
 ## Privacy and security
 
@@ -65,4 +74,4 @@ store, or transmit input, and their errors carry no part of the rejected value.
 
 ## License
 
-MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](../LICENSE.md).
+MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](LICENSE.md).

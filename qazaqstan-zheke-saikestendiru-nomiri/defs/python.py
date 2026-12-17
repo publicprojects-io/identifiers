@@ -1,0 +1,28 @@
+# ==== qazaqstan-zheke-saikestendiru-nomiri
+def _validate_compact(s: str) -> ErrorKind | None:
+    # An IIN is twelve digits.
+    shape = _check_digits(s, 12)
+    if shape is not None:
+        return shape
+    d = _digits_of(s)
+    # Digit 7 encodes century and sex (odd male, even female); only 1 to 6 exist, else Structure.
+    if not 1 <= d[6] <= 6:
+        return ErrorKind.STRUCTURE
+    # Map 1-2 to 1800, 3-4 to 1900 and 5-6 to 2000.
+    century = 1800 + (d[6] - 1) // 2 * 100
+    # Digits 1-6 are YYMMDD (1-2 year, 3-4 month, 5-6 day). With the century known the full
+    # date, leap years included, can be checked; an impossible date is Date.
+    if not _is_calendar_date(century + _field(s[0:2]), _field(s[2:4]), _field(s[4:6])):
+        return ErrorKind.DATE
+    # First pass: the first eleven digits weighted 1 to 11, modulo 11.
+    check = _weighted_sum(d, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]) % 11
+    # A result of 10 does not fit one digit, so a second pass uses the weights shifted by two
+    # (3 to 11, then 1, 2).
+    if check == 10:
+        check = _weighted_sum(d, [3, 4, 5, 6, 7, 8, 9, 10, 11, 1, 2]) % 11
+    # If the second pass also gives 10 the number is never issued; otherwise digit 12 must equal
+    # the check. Either failure is Checksum.
+    return None if check != 10 and check == d[11] else ErrorKind.CHECKSUM
+# TESTS
+def test_covers_worked_cases() -> None:
+    expect("050101300016", ErrorKind.CHECKSUM)

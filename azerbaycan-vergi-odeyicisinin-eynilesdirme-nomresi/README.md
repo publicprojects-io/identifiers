@@ -29,9 +29,9 @@ issued or belongs to a particular person.
 
 ## Specification
 
-- [Language-neutral specification](../specifications/azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi-with-specifications/spec/index.md)
-- [Algorithm (pseudocode)](../specifications/azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi-with-specifications/spec/algorithm.md)
-- [Test vectors (JSON)](../specifications/azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi-with-specifications/test-vectors.json)
+- [Language-neutral specification](specifications/spec/index.md)
+- [Algorithm (pseudocode)](specifications/spec/algorithm.md)
+- [Test vectors (JSON)](specifications/test-vectors.json)
 - [National identification number](https://en.wikipedia.org/wiki/National_identification_number)
 
 ## Implementations
@@ -41,21 +41,30 @@ crate on every input:
 
 | Language | Package | Documentation | Package spec |
 |---|---|---|---|
-| C | [`azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi-c`](azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi-c/) | [README](azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi-c/README.md) | [spec](azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi-c/spec/index.md) |
-| C++ | [`azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi-cpp`](azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi-cpp/) | [README](azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi-cpp/README.md) | [spec](azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi-cpp/spec/index.md) |
-| C# | [`azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi-csharp`](azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi-csharp/) | [README](azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi-csharp/README.md) | [spec](azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi-csharp/spec/index.md) |
-| Elixir | [`azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi-elixir`](azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi-elixir/) | [README](azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi-elixir/README.md) | [spec](azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi-elixir/spec/index.md) |
-| Go | [`azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi-go`](azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi-go/) | [README](azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi-go/README.md) | [spec](azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi-go/spec/index.md) |
-| Java | [`azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi-java`](azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi-java/) | [README](azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi-java/README.md) | [spec](azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi-java/spec/index.md) |
-| JavaScript | [`azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi-javascript`](azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi-javascript/) | [README](azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi-javascript/README.md) | [spec](azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi-javascript/spec/index.md) |
-| Kotlin | [`azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi-kotlin`](azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi-kotlin/) | [README](azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi-kotlin/README.md) | [spec](azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi-kotlin/spec/index.md) |
-| PHP | [`azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi-php`](azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi-php/) | [README](azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi-php/README.md) | [spec](azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi-php/spec/index.md) |
-| Python | [`azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi-python`](azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi-python/) | [README](azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi-python/README.md) | [spec](azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi-python/spec/index.md) |
-| Ruby | [`azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi-ruby`](azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi-ruby/) | [README](azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi-ruby/README.md) | [spec](azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi-ruby/spec/index.md) |
-| Rust | [`azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi-rust`](azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi-rust/) | [README](azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi-rust/README.md) | [spec](azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi-rust/spec/index.md) |
-| Swift | [`azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi-swift`](azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi-swift/) | [README](azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi-swift/README.md) | [spec](azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi-swift/spec/index.md) |
-| TypeScript | [`azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi-typescript`](azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi-typescript/) | [README](azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi-typescript/README.md) | [spec](azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi-typescript/spec/index.md) |
-| Zig | [`azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi-zig`](azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi-zig/) | [README](azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi-zig/README.md) | [spec](azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi-zig/spec/index.md) |
+| C | [`implementations/c/`](implementations/c/) | [README](implementations/c/README.md) | [spec](implementations/c/spec/index.md) |
+| C++ | [`implementations/cpp/`](implementations/cpp/) | [README](implementations/cpp/README.md) | [spec](implementations/cpp/spec/index.md) |
+| C# | [`implementations/csharp/`](implementations/csharp/) | [README](implementations/csharp/README.md) | [spec](implementations/csharp/spec/index.md) |
+| Elixir | [`implementations/elixir/`](implementations/elixir/) | [README](implementations/elixir/README.md) | [spec](implementations/elixir/spec/index.md) |
+| Go | [`implementations/go/`](implementations/go/) | [README](implementations/go/README.md) | [spec](implementations/go/spec/index.md) |
+| Java | [`implementations/java/`](implementations/java/) | [README](implementations/java/README.md) | [spec](implementations/java/spec/index.md) |
+| JavaScript | [`implementations/javascript/`](implementations/javascript/) | [README](implementations/javascript/README.md) | [spec](implementations/javascript/spec/index.md) |
+| Kotlin | [`implementations/kotlin/`](implementations/kotlin/) | [README](implementations/kotlin/README.md) | [spec](implementations/kotlin/spec/index.md) |
+| PHP | [`implementations/php/`](implementations/php/) | [README](implementations/php/README.md) | [spec](implementations/php/spec/index.md) |
+| Python | [`implementations/python/`](implementations/python/) | [README](implementations/python/README.md) | [spec](implementations/python/spec/index.md) |
+| Ruby | [`implementations/ruby/`](implementations/ruby/) | [README](implementations/ruby/README.md) | [spec](implementations/ruby/spec/index.md) |
+| Rust | [`implementations/rust/`](implementations/rust/) | [README](implementations/rust/README.md) | [spec](implementations/rust/spec/index.md) |
+| Swift | [`implementations/swift/`](implementations/swift/) | [README](implementations/swift/README.md) | [spec](implementations/swift/spec/index.md) |
+| TypeScript | [`implementations/typescript/`](implementations/typescript/) | [README](implementations/typescript/README.md) | [spec](implementations/typescript/spec/index.md) |
+| Zig | [`implementations/zig/`](implementations/zig/) | [README](implementations/zig/README.md) | [spec](implementations/zig/spec/index.md) |
+
+## Repository and ownership
+
+This is the repository [`publicprojects-io/azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi`](https://github.com/publicprojects-io/azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi),
+administered by the `publicprojects-io/azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi-maintainers` team. Its hand-written inputs are `identifier.toml` (names,
+description, references and worked vectors) and `defs/` (the validator in each language and the
+specification's algorithm fragment); everything else is generated from them by the shared
+generator in [`publicprojects-io/identifiers`](https://github.com/publicprojects-io/identifiers).
+Change the inputs, regenerate, and every package and the specification change together.
 
 ## Privacy and security
 
@@ -65,4 +74,4 @@ store, or transmit input, and their errors carry no part of the rejected value.
 
 ## License
 
-MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](../LICENSE.md).
+MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](LICENSE.md).

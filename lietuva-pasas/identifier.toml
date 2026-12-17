@@ -1,0 +1,28 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "lietuva-pasas"
+crate = "lietuva-pasas"
+owner_team = "publicprojects-io/lietuva-pasas-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+]
+
+[country]
+name = "Lietuva"
+name_en = "Lithuania"
+iso = "LT"
+
+[identifier]
+name = "Pasas"
+name_en = "Lithuanian Passport Number"
+reference_title = "Lithuanian passport"
+reference_url = "https://en.wikipedia.org/wiki/Lithuanian_passport"
+description = "Eight-digit passport-document number printed on the Lithuanian passport (the same document number form is also used on the national ID card)."
+where_found = "Lithuanian passport (Pasas) and national ID card issued by the Migration Department."
+format = "8-digit passport or identity card number."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "open"
+detail = "no validator yet (tasks.md P43-T3)"

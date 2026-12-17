@@ -29,9 +29,9 @@ issued or belongs to a particular person.
 
 ## Specification
 
-- [Language-neutral specification](../specifications/yisrael-teudat-zehut-with-specifications/spec/index.md)
-- [Algorithm (pseudocode)](../specifications/yisrael-teudat-zehut-with-specifications/spec/algorithm.md)
-- [Test vectors (JSON)](../specifications/yisrael-teudat-zehut-with-specifications/test-vectors.json)
+- [Language-neutral specification](specifications/spec/index.md)
+- [Algorithm (pseudocode)](specifications/spec/algorithm.md)
+- [Test vectors (JSON)](specifications/test-vectors.json)
 - [Israeli identity card](https://en.wikipedia.org/wiki/Israeli_identity_card)
 
 ## Implementations
@@ -41,21 +41,30 @@ crate on every input:
 
 | Language | Package | Documentation | Package spec |
 |---|---|---|---|
-| C | [`yisrael-teudat-zehut-c`](yisrael-teudat-zehut-c/) | [README](yisrael-teudat-zehut-c/README.md) | [spec](yisrael-teudat-zehut-c/spec/index.md) |
-| C++ | [`yisrael-teudat-zehut-cpp`](yisrael-teudat-zehut-cpp/) | [README](yisrael-teudat-zehut-cpp/README.md) | [spec](yisrael-teudat-zehut-cpp/spec/index.md) |
-| C# | [`yisrael-teudat-zehut-csharp`](yisrael-teudat-zehut-csharp/) | [README](yisrael-teudat-zehut-csharp/README.md) | [spec](yisrael-teudat-zehut-csharp/spec/index.md) |
-| Elixir | [`yisrael-teudat-zehut-elixir`](yisrael-teudat-zehut-elixir/) | [README](yisrael-teudat-zehut-elixir/README.md) | [spec](yisrael-teudat-zehut-elixir/spec/index.md) |
-| Go | [`yisrael-teudat-zehut-go`](yisrael-teudat-zehut-go/) | [README](yisrael-teudat-zehut-go/README.md) | [spec](yisrael-teudat-zehut-go/spec/index.md) |
-| Java | [`yisrael-teudat-zehut-java`](yisrael-teudat-zehut-java/) | [README](yisrael-teudat-zehut-java/README.md) | [spec](yisrael-teudat-zehut-java/spec/index.md) |
-| JavaScript | [`yisrael-teudat-zehut-javascript`](yisrael-teudat-zehut-javascript/) | [README](yisrael-teudat-zehut-javascript/README.md) | [spec](yisrael-teudat-zehut-javascript/spec/index.md) |
-| Kotlin | [`yisrael-teudat-zehut-kotlin`](yisrael-teudat-zehut-kotlin/) | [README](yisrael-teudat-zehut-kotlin/README.md) | [spec](yisrael-teudat-zehut-kotlin/spec/index.md) |
-| PHP | [`yisrael-teudat-zehut-php`](yisrael-teudat-zehut-php/) | [README](yisrael-teudat-zehut-php/README.md) | [spec](yisrael-teudat-zehut-php/spec/index.md) |
-| Python | [`yisrael-teudat-zehut-python`](yisrael-teudat-zehut-python/) | [README](yisrael-teudat-zehut-python/README.md) | [spec](yisrael-teudat-zehut-python/spec/index.md) |
-| Ruby | [`yisrael-teudat-zehut-ruby`](yisrael-teudat-zehut-ruby/) | [README](yisrael-teudat-zehut-ruby/README.md) | [spec](yisrael-teudat-zehut-ruby/spec/index.md) |
-| Rust | [`yisrael-teudat-zehut-rust`](yisrael-teudat-zehut-rust/) | [README](yisrael-teudat-zehut-rust/README.md) | [spec](yisrael-teudat-zehut-rust/spec/index.md) |
-| Swift | [`yisrael-teudat-zehut-swift`](yisrael-teudat-zehut-swift/) | [README](yisrael-teudat-zehut-swift/README.md) | [spec](yisrael-teudat-zehut-swift/spec/index.md) |
-| TypeScript | [`yisrael-teudat-zehut-typescript`](yisrael-teudat-zehut-typescript/) | [README](yisrael-teudat-zehut-typescript/README.md) | [spec](yisrael-teudat-zehut-typescript/spec/index.md) |
-| Zig | [`yisrael-teudat-zehut-zig`](yisrael-teudat-zehut-zig/) | [README](yisrael-teudat-zehut-zig/README.md) | [spec](yisrael-teudat-zehut-zig/spec/index.md) |
+| C | [`implementations/c/`](implementations/c/) | [README](implementations/c/README.md) | [spec](implementations/c/spec/index.md) |
+| C++ | [`implementations/cpp/`](implementations/cpp/) | [README](implementations/cpp/README.md) | [spec](implementations/cpp/spec/index.md) |
+| C# | [`implementations/csharp/`](implementations/csharp/) | [README](implementations/csharp/README.md) | [spec](implementations/csharp/spec/index.md) |
+| Elixir | [`implementations/elixir/`](implementations/elixir/) | [README](implementations/elixir/README.md) | [spec](implementations/elixir/spec/index.md) |
+| Go | [`implementations/go/`](implementations/go/) | [README](implementations/go/README.md) | [spec](implementations/go/spec/index.md) |
+| Java | [`implementations/java/`](implementations/java/) | [README](implementations/java/README.md) | [spec](implementations/java/spec/index.md) |
+| JavaScript | [`implementations/javascript/`](implementations/javascript/) | [README](implementations/javascript/README.md) | [spec](implementations/javascript/spec/index.md) |
+| Kotlin | [`implementations/kotlin/`](implementations/kotlin/) | [README](implementations/kotlin/README.md) | [spec](implementations/kotlin/spec/index.md) |
+| PHP | [`implementations/php/`](implementations/php/) | [README](implementations/php/README.md) | [spec](implementations/php/spec/index.md) |
+| Python | [`implementations/python/`](implementations/python/) | [README](implementations/python/README.md) | [spec](implementations/python/spec/index.md) |
+| Ruby | [`implementations/ruby/`](implementations/ruby/) | [README](implementations/ruby/README.md) | [spec](implementations/ruby/spec/index.md) |
+| Rust | [`implementations/rust/`](implementations/rust/) | [README](implementations/rust/README.md) | [spec](implementations/rust/spec/index.md) |
+| Swift | [`implementations/swift/`](implementations/swift/) | [README](implementations/swift/README.md) | [spec](implementations/swift/spec/index.md) |
+| TypeScript | [`implementations/typescript/`](implementations/typescript/) | [README](implementations/typescript/README.md) | [spec](implementations/typescript/spec/index.md) |
+| Zig | [`implementations/zig/`](implementations/zig/) | [README](implementations/zig/README.md) | [spec](implementations/zig/spec/index.md) |
+
+## Repository and ownership
+
+This is the repository [`publicprojects-io/yisrael-teudat-zehut`](https://github.com/publicprojects-io/yisrael-teudat-zehut),
+administered by the `publicprojects-io/yisrael-teudat-zehut-maintainers` team. Its hand-written inputs are `identifier.toml` (names,
+description, references and worked vectors) and `defs/` (the validator in each language and the
+specification's algorithm fragment); everything else is generated from them by the shared
+generator in [`publicprojects-io/identifiers`](https://github.com/publicprojects-io/identifiers).
+Change the inputs, regenerate, and every package and the specification change together.
 
 ## Privacy and security
 
@@ -65,4 +74,4 @@ store, or transmit input, and their errors carry no part of the rejected value.
 
 ## License
 
-MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](../LICENSE.md).
+MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](LICENSE.md).

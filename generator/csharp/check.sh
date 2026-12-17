@@ -8,10 +8,10 @@ if [ "${1:-}" = "--one" ]; then
     log=$(mktemp)
     if (cd "$pkg" && dotnet test -nologo -v q >"$log" 2>&1); then
         status=0
-        printf 'OK %s\n' "$(basename "$pkg")"
+        printf 'OK %s\n' "$pkg"
     else
         status=1
-        printf 'FAIL %s\n%s\n' "$(basename "$pkg")" "$(grep -E "error|Failed|Assert" "$log" | sort -u | head -25)"
+        printf 'FAIL %s\n%s\n' "$pkg" "$(grep -E "error|Failed|Assert" "$log" | sort -u | head -25)"
     fi
     rm -f "$log"; find "$pkg" -type d \( -name bin -o -name obj -o -name TestResults \) -prune -exec rm -rf {} +
     exit $status

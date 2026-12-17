@@ -27,7 +27,28 @@ KINDS = [name for name, _, _ in rs.ERRORS]
 MESSAGES = {name: text for name, _, text in rs.ERRORS}
 AUTHOR = "Joel Parker Henderson"
 AUTHOR_EMAIL = "joel@joelparkerhenderson.com"
-REPOSITORY = "https://github.com/publicprojects-io/{name}"
+# Every package of an identifier lives in that identifier's repository, named after its crate.
+REPOSITORY = rs.REPOSITORY.replace("{crate}", "{name}")
+
+
+def repo_url(c):
+    """The identifier's own repository, which holds every language package."""
+    return rs.REPOSITORY.format(crate=c.crate)
+
+
+def pkg_url(c, lang):
+    """Web page of one language package inside the identifier's repository."""
+    return rs.tree_url(c.crate, f"implementations/{lang}")
+
+
+def blob_url(c, lang, path):
+    """Web page of one file of a language package."""
+    return f"{repo_url(c)}/blob/main/implementations/{lang}/{path}"
+
+
+def release_tag(lang):
+    """Release tag of one language package: implementations/<lang>/v<version> (Go's subdirectory form)."""
+    return f"implementations/{lang}/v{rs.VERSION}"
 
 # Canonical list of generated languages: (dir_suffix, display_name, generator_dir).
 LANGUAGES = (
@@ -49,18 +70,21 @@ LANGUAGES = (
 )
 
 
-def package_dir(crate, lang, root=ROOT):
-    """Directory of one generated package in the workspace layout."""
-    root = Path(root)
-    if lang == "specifications":
-        return root / "specifications" / f"{crate}-with-specifications"
-    return root / crate / f"{crate}-{lang}"
+def package_dir(crate, lang, root=None):
+    """Directory of one generated package: <crate>/implementations/<lang>/ or <crate>/specifications/."""
+    return rs.package_dir(crate, lang, root)
+
+
+def def_paths(ext):
+    """Every identifier's def file for the language with this file extension."""
+    return rs.def_files(rs.DEF_FILE[ext])
 
 
 def load_sections(directory, ext):
-    """Def sections by def name: {"code": ..., "tests": ...}, from every *.ext file in order."""
+    """Def sections by def name: {"code": ..., "tests": ...}, from each identifier's defs/<lang>.<ext>.
+    directory is unused; it is kept so the language generators need not change their calls."""
     out = {}
-    for path in sorted(Path(directory).glob(f"*.{ext}")):
+    for path in def_paths(ext):
         for section in re.split(r"^// ==== ", path.read_text(encoding="utf-8"), flags=re.M)[1:]:
             name, body = section.split("\n", 1)
             code, _, tests = body.partition("// TESTS\n")
@@ -109,7 +133,7 @@ def contexts(lang_defs, only=()):
     status = rs.load_status()
     formats = rs.load_formats()
     defs = rs.load_defs()
-    vectors = json.loads((rs.HERE / "vectors.json").read_text(encoding="utf-8"))
+    vectors = rs.load_vectors()
     helpers, order = rs.load_helpers()
     def_names = ts.rust_def_names()
     only = set(only)
@@ -132,7 +156,7 @@ def contexts(lang_defs, only=()):
 
 
 def copy_license(out):
-    shutil.copy(ROOT / "LICENSE.md", out / "LICENSE.md")
+    shutil.copy(rs.TOOL_ROOT / "LICENSE.md", out / "LICENSE.md")
     lic_dst = out / "LICENSES"
     if lic_dst.exists():
         shutil.rmtree(lic_dst)
@@ -275,22 +299,46 @@ _CI_WORKFLOWS = {
 }
 
 
-def ci_workflow(lang):
-    """GitHub Actions workflow for one standalone generated package."""
+def ci_workflow(lang, path=None):
+    """GitHub Actions workflow for one package, run from the identifier repository's root: it
+    triggers only on changes to the package's directory (path) and runs its steps there."""
+    path = path or ("specifications" if lang == "specifications" else f"implementations/{lang}")
     runner = "macos-latest" if lang == "swift" else "ubuntu-latest"
     steps = _CI_WORKFLOWS[lang]
-    return f"""name: CI
+    watched = f'["{path}/**", ".github/workflows/{lang}.yml"]'
+    return f"""name: {lang}
 
 on:
   push:
     branches: [main]
+    paths: {watched}
   pull_request:
+    paths: {watched}
 
 jobs:
   check:
     runs-on: {runner}
+    defaults:
+      run:
+        working-directory: {path}
     steps:
 {steps}"""
+
+
+def identifier_root(out):
+    """The identifier directory that holds the package directory out."""
+    out = Path(out)
+    return out.parent if out.name == "specifications" else out.parent.parent
+
+
+def write_ci(out, lang):
+    """Write the package's workflow to the identifier root, as .github/workflows/<lang>.yml, and
+    the identifier-level files every identifier repository needs (licence, .gitignore)."""
+    root = identifier_root(out)
+    rel = out.relative_to(root).as_posix()
+    write(root / ".github" / "workflows" / f"{lang}.yml", ci_workflow(lang, rel))
+    if not (root / "LICENSE.md").is_file() or not (root / "LICENSES").is_dir():
+        copy_license(root)
 
 
 def compact_rows(c):
@@ -327,7 +375,7 @@ Validate the **{i['name_en']}** of **{i['country_en']}**{rs.native_clause(i)} in
 - One function to check a value, one type to carry a checked value.
 - Every error names the rule that failed.
 - Rules and worked examples are written down in a [specification](spec/index.md).
-- The {L['lang']} twin of the Rust crate [`{c.crate}`](https://github.com/publicprojects-io/{c.crate}-with-rust): same rules, same results.
+- The {L['lang']} twin of the Rust crate [`{c.crate}`]({rs.tree_url(c.crate, "implementations/rust")}): same rules, same results.
 
 ## Introduction
 
@@ -584,25 +632,20 @@ def readable_str(s):
     return json.dumps(s, ensure_ascii=False)
 
 
-def package_dirs(lang, def_files=()):
-    """The generated package directories for a language, for the given Rust def files (or all)."""
-    names = ts.rust_def_names()
-    files = {Path(f).name for f in def_files}
-    wanted = set()
-    for path in sorted((rs.HERE / "defs").glob("*.rs")):
-        if files and path.name not in files:
-            continue
-        wanted |= set(re.findall(r"^// ==== (\S+)", path.read_text(encoding="utf-8"), flags=re.M))
+def package_dirs(lang, only=()):
+    """The generated package directories for a language, for the given slugs or crates (or all)."""
+    only = set(only)
     out = []
-    for slug, name in sorted(names.items()):
-        d = package_dir(rs.NAME_OVERRIDES.get(slug, slug), lang)
-        if name in wanted and d.exists():
+    for slug in sorted(rs.load_identifiers()):
+        crate = rs.NAME_OVERRIDES.get(slug, slug)
+        d = package_dir(crate, lang)
+        if (not only or slug in only or crate in only) and d.exists():
             out.append(d)
     return out
 
 
 if __name__ == "__main__":
-    # Usage: python3 -I generator/lang_common.py LANG [1-europe.rs ...]
-    # Prints the generated package directories of LANG for those Rust def files (or all).
+    # Usage: python3 -I generator/lang_common.py LANG [slug-or-crate ...]
+    # Prints the generated package directories of LANG for those identifiers (or all).
     for d in package_dirs(sys.argv[1], sys.argv[2:]):
         print(d)

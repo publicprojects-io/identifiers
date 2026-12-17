@@ -29,9 +29,9 @@ issued or belongs to a particular person.
 
 ## Specification
 
-- [Language-neutral specification](../specifications/mongol-registriin-dugaar-with-specifications/spec/index.md)
-- [Algorithm (pseudocode)](../specifications/mongol-registriin-dugaar-with-specifications/spec/algorithm.md)
-- [Test vectors (JSON)](../specifications/mongol-registriin-dugaar-with-specifications/test-vectors.json)
+- [Language-neutral specification](specifications/spec/index.md)
+- [Algorithm (pseudocode)](specifications/spec/algorithm.md)
+- [Test vectors (JSON)](specifications/test-vectors.json)
 - [National identification number](https://en.wikipedia.org/wiki/National_identification_number)
 
 ## Implementations
@@ -41,21 +41,30 @@ crate on every input:
 
 | Language | Package | Documentation | Package spec |
 |---|---|---|---|
-| C | [`mongol-registriin-dugaar-c`](mongol-registriin-dugaar-c/) | [README](mongol-registriin-dugaar-c/README.md) | [spec](mongol-registriin-dugaar-c/spec/index.md) |
-| C++ | [`mongol-registriin-dugaar-cpp`](mongol-registriin-dugaar-cpp/) | [README](mongol-registriin-dugaar-cpp/README.md) | [spec](mongol-registriin-dugaar-cpp/spec/index.md) |
-| C# | [`mongol-registriin-dugaar-csharp`](mongol-registriin-dugaar-csharp/) | [README](mongol-registriin-dugaar-csharp/README.md) | [spec](mongol-registriin-dugaar-csharp/spec/index.md) |
-| Elixir | [`mongol-registriin-dugaar-elixir`](mongol-registriin-dugaar-elixir/) | [README](mongol-registriin-dugaar-elixir/README.md) | [spec](mongol-registriin-dugaar-elixir/spec/index.md) |
-| Go | [`mongol-registriin-dugaar-go`](mongol-registriin-dugaar-go/) | [README](mongol-registriin-dugaar-go/README.md) | [spec](mongol-registriin-dugaar-go/spec/index.md) |
-| Java | [`mongol-registriin-dugaar-java`](mongol-registriin-dugaar-java/) | [README](mongol-registriin-dugaar-java/README.md) | [spec](mongol-registriin-dugaar-java/spec/index.md) |
-| JavaScript | [`mongol-registriin-dugaar-javascript`](mongol-registriin-dugaar-javascript/) | [README](mongol-registriin-dugaar-javascript/README.md) | [spec](mongol-registriin-dugaar-javascript/spec/index.md) |
-| Kotlin | [`mongol-registriin-dugaar-kotlin`](mongol-registriin-dugaar-kotlin/) | [README](mongol-registriin-dugaar-kotlin/README.md) | [spec](mongol-registriin-dugaar-kotlin/spec/index.md) |
-| PHP | [`mongol-registriin-dugaar-php`](mongol-registriin-dugaar-php/) | [README](mongol-registriin-dugaar-php/README.md) | [spec](mongol-registriin-dugaar-php/spec/index.md) |
-| Python | [`mongol-registriin-dugaar-python`](mongol-registriin-dugaar-python/) | [README](mongol-registriin-dugaar-python/README.md) | [spec](mongol-registriin-dugaar-python/spec/index.md) |
-| Ruby | [`mongol-registriin-dugaar-ruby`](mongol-registriin-dugaar-ruby/) | [README](mongol-registriin-dugaar-ruby/README.md) | [spec](mongol-registriin-dugaar-ruby/spec/index.md) |
-| Rust | [`mongol-registriin-dugaar-rust`](mongol-registriin-dugaar-rust/) | [README](mongol-registriin-dugaar-rust/README.md) | [spec](mongol-registriin-dugaar-rust/spec/index.md) |
-| Swift | [`mongol-registriin-dugaar-swift`](mongol-registriin-dugaar-swift/) | [README](mongol-registriin-dugaar-swift/README.md) | [spec](mongol-registriin-dugaar-swift/spec/index.md) |
-| TypeScript | [`mongol-registriin-dugaar-typescript`](mongol-registriin-dugaar-typescript/) | [README](mongol-registriin-dugaar-typescript/README.md) | [spec](mongol-registriin-dugaar-typescript/spec/index.md) |
-| Zig | [`mongol-registriin-dugaar-zig`](mongol-registriin-dugaar-zig/) | [README](mongol-registriin-dugaar-zig/README.md) | [spec](mongol-registriin-dugaar-zig/spec/index.md) |
+| C | [`implementations/c/`](implementations/c/) | [README](implementations/c/README.md) | [spec](implementations/c/spec/index.md) |
+| C++ | [`implementations/cpp/`](implementations/cpp/) | [README](implementations/cpp/README.md) | [spec](implementations/cpp/spec/index.md) |
+| C# | [`implementations/csharp/`](implementations/csharp/) | [README](implementations/csharp/README.md) | [spec](implementations/csharp/spec/index.md) |
+| Elixir | [`implementations/elixir/`](implementations/elixir/) | [README](implementations/elixir/README.md) | [spec](implementations/elixir/spec/index.md) |
+| Go | [`implementations/go/`](implementations/go/) | [README](implementations/go/README.md) | [spec](implementations/go/spec/index.md) |
+| Java | [`implementations/java/`](implementations/java/) | [README](implementations/java/README.md) | [spec](implementations/java/spec/index.md) |
+| JavaScript | [`implementations/javascript/`](implementations/javascript/) | [README](implementations/javascript/README.md) | [spec](implementations/javascript/spec/index.md) |
+| Kotlin | [`implementations/kotlin/`](implementations/kotlin/) | [README](implementations/kotlin/README.md) | [spec](implementations/kotlin/spec/index.md) |
+| PHP | [`implementations/php/`](implementations/php/) | [README](implementations/php/README.md) | [spec](implementations/php/spec/index.md) |
+| Python | [`implementations/python/`](implementations/python/) | [README](implementations/python/README.md) | [spec](implementations/python/spec/index.md) |
+| Ruby | [`implementations/ruby/`](implementations/ruby/) | [README](implementations/ruby/README.md) | [spec](implementations/ruby/spec/index.md) |
+| Rust | [`implementations/rust/`](implementations/rust/) | [README](implementations/rust/README.md) | [spec](implementations/rust/spec/index.md) |
+| Swift | [`implementations/swift/`](implementations/swift/) | [README](implementations/swift/README.md) | [spec](implementations/swift/spec/index.md) |
+| TypeScript | [`implementations/typescript/`](implementations/typescript/) | [README](implementations/typescript/README.md) | [spec](implementations/typescript/spec/index.md) |
+| Zig | [`implementations/zig/`](implementations/zig/) | [README](implementations/zig/README.md) | [spec](implementations/zig/spec/index.md) |
+
+## Repository and ownership
+
+This is the repository [`publicprojects-io/mongol-registriin-dugaar`](https://github.com/publicprojects-io/mongol-registriin-dugaar),
+administered by the `publicprojects-io/mongol-registriin-dugaar-maintainers` team. Its hand-written inputs are `identifier.toml` (names,
+description, references and worked vectors) and `defs/` (the validator in each language and the
+specification's algorithm fragment); everything else is generated from them by the shared
+generator in [`publicprojects-io/identifiers`](https://github.com/publicprojects-io/identifiers).
+Change the inputs, regenerate, and every package and the specification change together.
 
 ## Privacy and security
 
@@ -65,4 +74,4 @@ store, or transmit input, and their errors carry no part of the rejected value.
 
 ## License
 
-MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](../LICENSE.md).
+MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](LICENSE.md).

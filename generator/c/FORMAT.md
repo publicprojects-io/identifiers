@@ -1,6 +1,6 @@
 # C validator definitions
 
-`generator/c/defs/*.c` are the C twins of `generator/defs/*.rs` (and of the Go, Java, C# and
+`<crate>/defs/c.c` are the C twins of `<crate>/defs/rust.rs` (and of the Go, Java, C# and
 TypeScript defs): one section per Rust section, same order, same `// ==== name` header.
 `generate_c.py` takes each library's names, documentation, example, compaction note and worked
 examples from the **Rust** def, so the languages cannot drift; from the C def it takes only the
@@ -143,9 +143,9 @@ contains `\0` cannot be a C string literal: use `CHECK(validate_n("94\0" "347659
 ## Workflow
 
 ```sh
-python3 -I generator/c/generate_c.py <def-name>...        # writes <crate>/<crate>-c/
+python3 -I generator/c/generate_c.py <slug-or-crate>...       # writes <crate>/implementations/c/
 generator/c/check.sh $(python3 -I generator/lang_common.py c 1-europe.rs)
-python3 -I generator/difftest_langs.py --lang c --work c-1 <def-name>...
+python3 -I generator/difftest_langs.py --lang c --work c-1 <slug-or-crate>...
 ```
 
 `check.sh` builds with warnings as errors, runs the tests plain and under AddressSanitizer and

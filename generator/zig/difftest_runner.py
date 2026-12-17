@@ -126,7 +126,7 @@ pub fn main(init: std.process.Init) !void {
 
 def run(crates, work, root):
     work.mkdir(parents=True, exist_ok=True)
-    present = [c for c in crates if (root / c / f"{c}-zig").exists()]
+    present = [c for c in crates if (root / c / "implementations" / "zig").exists()]
     libs = [(c, c.replace("-", "_")) for c in present]
     imports = "\n".join(f'const {lib} = @import("{lib}");' for _, lib in libs)
     table = "\n".join(f'    .{{ "{c}", {lib} }},' for c, lib in libs)
@@ -136,7 +136,7 @@ def run(crates, work, root):
     args += [a for _, lib in libs for a in ("--dep", lib)]
     args.append(f"-Mroot={src}")
     for c, lib in libs:
-        args.append(f"-M{lib}={root / c / f'{c}-zig' / 'src' / 'root.zig'}")
+        args.append(f"-M{lib}={root / c / 'implementations' / 'zig' / 'src' / 'root.zig'}")
     env = dict(os.environ)
     env.setdefault("ZIG_GLOBAL_CACHE_DIR", str(work / "zig-global-cache"))
     subprocess.run(args + ["--cache-dir", str(work / "zig-cache")], check=True, cwd=work, env=env)

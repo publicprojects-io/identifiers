@@ -29,9 +29,9 @@ issued or belongs to a particular person.
 
 ## Specification
 
-- [Language-neutral specification](../specifications/qazaqstan-zheke-saikestendiru-nomiri-with-specifications/spec/index.md)
-- [Algorithm (pseudocode)](../specifications/qazaqstan-zheke-saikestendiru-nomiri-with-specifications/spec/algorithm.md)
-- [Test vectors (JSON)](../specifications/qazaqstan-zheke-saikestendiru-nomiri-with-specifications/test-vectors.json)
+- [Language-neutral specification](specifications/spec/index.md)
+- [Algorithm (pseudocode)](specifications/spec/algorithm.md)
+- [Test vectors (JSON)](specifications/test-vectors.json)
 - [OECD: Kazakhstan TIN](https://www.oecd.org/tax/automatic-exchange/crs-implementation-and-assistance/tax-identification-numbers/Kazakhstan-TIN.pdf)
 
 ## Implementations
@@ -41,21 +41,30 @@ crate on every input:
 
 | Language | Package | Documentation | Package spec |
 |---|---|---|---|
-| C | [`qazaqstan-zheke-saikestendiru-nomiri-c`](qazaqstan-zheke-saikestendiru-nomiri-c/) | [README](qazaqstan-zheke-saikestendiru-nomiri-c/README.md) | [spec](qazaqstan-zheke-saikestendiru-nomiri-c/spec/index.md) |
-| C++ | [`qazaqstan-zheke-saikestendiru-nomiri-cpp`](qazaqstan-zheke-saikestendiru-nomiri-cpp/) | [README](qazaqstan-zheke-saikestendiru-nomiri-cpp/README.md) | [spec](qazaqstan-zheke-saikestendiru-nomiri-cpp/spec/index.md) |
-| C# | [`qazaqstan-zheke-saikestendiru-nomiri-csharp`](qazaqstan-zheke-saikestendiru-nomiri-csharp/) | [README](qazaqstan-zheke-saikestendiru-nomiri-csharp/README.md) | [spec](qazaqstan-zheke-saikestendiru-nomiri-csharp/spec/index.md) |
-| Elixir | [`qazaqstan-zheke-saikestendiru-nomiri-elixir`](qazaqstan-zheke-saikestendiru-nomiri-elixir/) | [README](qazaqstan-zheke-saikestendiru-nomiri-elixir/README.md) | [spec](qazaqstan-zheke-saikestendiru-nomiri-elixir/spec/index.md) |
-| Go | [`qazaqstan-zheke-saikestendiru-nomiri-go`](qazaqstan-zheke-saikestendiru-nomiri-go/) | [README](qazaqstan-zheke-saikestendiru-nomiri-go/README.md) | [spec](qazaqstan-zheke-saikestendiru-nomiri-go/spec/index.md) |
-| Java | [`qazaqstan-zheke-saikestendiru-nomiri-java`](qazaqstan-zheke-saikestendiru-nomiri-java/) | [README](qazaqstan-zheke-saikestendiru-nomiri-java/README.md) | [spec](qazaqstan-zheke-saikestendiru-nomiri-java/spec/index.md) |
-| JavaScript | [`qazaqstan-zheke-saikestendiru-nomiri-javascript`](qazaqstan-zheke-saikestendiru-nomiri-javascript/) | [README](qazaqstan-zheke-saikestendiru-nomiri-javascript/README.md) | [spec](qazaqstan-zheke-saikestendiru-nomiri-javascript/spec/index.md) |
-| Kotlin | [`qazaqstan-zheke-saikestendiru-nomiri-kotlin`](qazaqstan-zheke-saikestendiru-nomiri-kotlin/) | [README](qazaqstan-zheke-saikestendiru-nomiri-kotlin/README.md) | [spec](qazaqstan-zheke-saikestendiru-nomiri-kotlin/spec/index.md) |
-| PHP | [`qazaqstan-zheke-saikestendiru-nomiri-php`](qazaqstan-zheke-saikestendiru-nomiri-php/) | [README](qazaqstan-zheke-saikestendiru-nomiri-php/README.md) | [spec](qazaqstan-zheke-saikestendiru-nomiri-php/spec/index.md) |
-| Python | [`qazaqstan-zheke-saikestendiru-nomiri-python`](qazaqstan-zheke-saikestendiru-nomiri-python/) | [README](qazaqstan-zheke-saikestendiru-nomiri-python/README.md) | [spec](qazaqstan-zheke-saikestendiru-nomiri-python/spec/index.md) |
-| Ruby | [`qazaqstan-zheke-saikestendiru-nomiri-ruby`](qazaqstan-zheke-saikestendiru-nomiri-ruby/) | [README](qazaqstan-zheke-saikestendiru-nomiri-ruby/README.md) | [spec](qazaqstan-zheke-saikestendiru-nomiri-ruby/spec/index.md) |
-| Rust | [`qazaqstan-zheke-saikestendiru-nomiri-rust`](qazaqstan-zheke-saikestendiru-nomiri-rust/) | [README](qazaqstan-zheke-saikestendiru-nomiri-rust/README.md) | [spec](qazaqstan-zheke-saikestendiru-nomiri-rust/spec/index.md) |
-| Swift | [`qazaqstan-zheke-saikestendiru-nomiri-swift`](qazaqstan-zheke-saikestendiru-nomiri-swift/) | [README](qazaqstan-zheke-saikestendiru-nomiri-swift/README.md) | [spec](qazaqstan-zheke-saikestendiru-nomiri-swift/spec/index.md) |
-| TypeScript | [`qazaqstan-zheke-saikestendiru-nomiri-typescript`](qazaqstan-zheke-saikestendiru-nomiri-typescript/) | [README](qazaqstan-zheke-saikestendiru-nomiri-typescript/README.md) | [spec](qazaqstan-zheke-saikestendiru-nomiri-typescript/spec/index.md) |
-| Zig | [`qazaqstan-zheke-saikestendiru-nomiri-zig`](qazaqstan-zheke-saikestendiru-nomiri-zig/) | [README](qazaqstan-zheke-saikestendiru-nomiri-zig/README.md) | [spec](qazaqstan-zheke-saikestendiru-nomiri-zig/spec/index.md) |
+| C | [`implementations/c/`](implementations/c/) | [README](implementations/c/README.md) | [spec](implementations/c/spec/index.md) |
+| C++ | [`implementations/cpp/`](implementations/cpp/) | [README](implementations/cpp/README.md) | [spec](implementations/cpp/spec/index.md) |
+| C# | [`implementations/csharp/`](implementations/csharp/) | [README](implementations/csharp/README.md) | [spec](implementations/csharp/spec/index.md) |
+| Elixir | [`implementations/elixir/`](implementations/elixir/) | [README](implementations/elixir/README.md) | [spec](implementations/elixir/spec/index.md) |
+| Go | [`implementations/go/`](implementations/go/) | [README](implementations/go/README.md) | [spec](implementations/go/spec/index.md) |
+| Java | [`implementations/java/`](implementations/java/) | [README](implementations/java/README.md) | [spec](implementations/java/spec/index.md) |
+| JavaScript | [`implementations/javascript/`](implementations/javascript/) | [README](implementations/javascript/README.md) | [spec](implementations/javascript/spec/index.md) |
+| Kotlin | [`implementations/kotlin/`](implementations/kotlin/) | [README](implementations/kotlin/README.md) | [spec](implementations/kotlin/spec/index.md) |
+| PHP | [`implementations/php/`](implementations/php/) | [README](implementations/php/README.md) | [spec](implementations/php/spec/index.md) |
+| Python | [`implementations/python/`](implementations/python/) | [README](implementations/python/README.md) | [spec](implementations/python/spec/index.md) |
+| Ruby | [`implementations/ruby/`](implementations/ruby/) | [README](implementations/ruby/README.md) | [spec](implementations/ruby/spec/index.md) |
+| Rust | [`implementations/rust/`](implementations/rust/) | [README](implementations/rust/README.md) | [spec](implementations/rust/spec/index.md) |
+| Swift | [`implementations/swift/`](implementations/swift/) | [README](implementations/swift/README.md) | [spec](implementations/swift/spec/index.md) |
+| TypeScript | [`implementations/typescript/`](implementations/typescript/) | [README](implementations/typescript/README.md) | [spec](implementations/typescript/spec/index.md) |
+| Zig | [`implementations/zig/`](implementations/zig/) | [README](implementations/zig/README.md) | [spec](implementations/zig/spec/index.md) |
+
+## Repository and ownership
+
+This is the repository [`publicprojects-io/qazaqstan-zheke-saikestendiru-nomiri`](https://github.com/publicprojects-io/qazaqstan-zheke-saikestendiru-nomiri),
+administered by the `publicprojects-io/qazaqstan-zheke-saikestendiru-nomiri-maintainers` team. Its hand-written inputs are `identifier.toml` (names,
+description, references and worked vectors) and `defs/` (the validator in each language and the
+specification's algorithm fragment); everything else is generated from them by the shared
+generator in [`publicprojects-io/identifiers`](https://github.com/publicprojects-io/identifiers).
+Change the inputs, regenerate, and every package and the specification change together.
 
 ## Privacy and security
 
@@ -65,4 +74,4 @@ store, or transmit input, and their errors carry no part of the rejected value.
 
 ## License
 
-MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](../LICENSE.md).
+MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](LICENSE.md).

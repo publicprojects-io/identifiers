@@ -1,0 +1,28 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "bharat-ayushman-bharat-health-account-number"
+crate = "bharat-ayushman-bharat-health-account-number"
+owner_team = "publicprojects-io/bharat-ayushman-bharat-health-account-number-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+]
+
+[country]
+name = "भारत (Bhārat)"
+name_en = "India"
+iso = "IN"
+
+[identifier]
+name = "आयुष्मान भारत स्वास्थ्य खाता संख्या (ABHA Number)"
+name_en = "Ayushman Bharat Health Account (ABHA) Number"
+reference_title = "Ayushman Bharat Digital Mission"
+reference_url = "https://en.wikipedia.org/wiki/Ayushman_Bharat_Digital_Mission"
+description = "Fourteen digits, written NN-NNNN-NNNN-NNNN, issued by the National Health Authority under the Ayushman Bharat Digital Mission. No check-digit algorithm is published, so only the length and digits can be checked. Do not confuse it with the ABHA address, a handle such as name@abdm."
+where_found = "Shown on the ABHA card downloaded from the ABHA portal or app, and asked for at hospital and clinic registration."
+format = "Fourteen digits, written NN-NNNN-NNNN-NNNN, issued by the National Health Authority under the Ayushman Bharat Digital Mission. No check-digit algorithm is published, so only the length and digits can be checked. Do not confuse it with the ABHA address, a handle such as name@abdm."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "open"
+detail = "no validator yet (research-candidate-identifiers.md)"

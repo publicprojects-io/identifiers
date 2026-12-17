@@ -1,7 +1,7 @@
 # Java validator definitions
 
-`generator/java/defs/*.java` are the Java twins of `generator/defs/*.rs` (and of
-`generator/ts/defs/*.ts`): one section per Rust section, same order, same `// ==== name` header.
+`<crate>/defs/java.java` are the Java twins of `<crate>/defs/rust.rs` (and of
+`<crate>/defs/typescript.ts`): one section per Rust section, same order, same `// ==== name` header.
 `generate_java.py` takes each package's names, documentation, example, compaction note and
 worked examples from the **Rust** def, so the languages cannot drift; from the Java def it takes
 only the code and the extra tests. The section's code is pasted inside the identifier's
@@ -73,7 +73,7 @@ void rejectsAWrongCheckDigit() {
 ## Workflow
 
 ```sh
-python3 -I generator/java/generate_java.py <def-name>...       # writes <crate>/<crate>-java/
+python3 -I generator/java/generate_java.py <slug-or-crate>...      # writes <crate>/implementations/java/
 generator/java/check.sh $(python3 -I generator/lang_common.py java 1-europe.rs)
-python3 -I generator/difftest_langs.py --lang java --work java-1 <def-name>...
+python3 -I generator/difftest_langs.py --lang java --work java-1 <slug-or-crate>...
 ```

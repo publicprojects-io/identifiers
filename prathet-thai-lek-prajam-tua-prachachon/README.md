@@ -29,9 +29,9 @@ issued or belongs to a particular person.
 
 ## Specification
 
-- [Language-neutral specification](../specifications/prathet-thai-lek-prajam-tua-prachachon-with-specifications/spec/index.md)
-- [Algorithm (pseudocode)](../specifications/prathet-thai-lek-prajam-tua-prachachon-with-specifications/spec/algorithm.md)
-- [Test vectors (JSON)](../specifications/prathet-thai-lek-prajam-tua-prachachon-with-specifications/test-vectors.json)
+- [Language-neutral specification](specifications/spec/index.md)
+- [Algorithm (pseudocode)](specifications/spec/algorithm.md)
+- [Test vectors (JSON)](specifications/test-vectors.json)
 - [Thai identity card](https://en.wikipedia.org/wiki/Thai_identity_card)
 
 ## Implementations
@@ -41,21 +41,30 @@ crate on every input:
 
 | Language | Package | Documentation | Package spec |
 |---|---|---|---|
-| C | [`prathet-thai-lek-prajam-tua-prachachon-c`](prathet-thai-lek-prajam-tua-prachachon-c/) | [README](prathet-thai-lek-prajam-tua-prachachon-c/README.md) | [spec](prathet-thai-lek-prajam-tua-prachachon-c/spec/index.md) |
-| C++ | [`prathet-thai-lek-prajam-tua-prachachon-cpp`](prathet-thai-lek-prajam-tua-prachachon-cpp/) | [README](prathet-thai-lek-prajam-tua-prachachon-cpp/README.md) | [spec](prathet-thai-lek-prajam-tua-prachachon-cpp/spec/index.md) |
-| C# | [`prathet-thai-lek-prajam-tua-prachachon-csharp`](prathet-thai-lek-prajam-tua-prachachon-csharp/) | [README](prathet-thai-lek-prajam-tua-prachachon-csharp/README.md) | [spec](prathet-thai-lek-prajam-tua-prachachon-csharp/spec/index.md) |
-| Elixir | [`prathet-thai-lek-prajam-tua-prachachon-elixir`](prathet-thai-lek-prajam-tua-prachachon-elixir/) | [README](prathet-thai-lek-prajam-tua-prachachon-elixir/README.md) | [spec](prathet-thai-lek-prajam-tua-prachachon-elixir/spec/index.md) |
-| Go | [`prathet-thai-lek-prajam-tua-prachachon-go`](prathet-thai-lek-prajam-tua-prachachon-go/) | [README](prathet-thai-lek-prajam-tua-prachachon-go/README.md) | [spec](prathet-thai-lek-prajam-tua-prachachon-go/spec/index.md) |
-| Java | [`prathet-thai-lek-prajam-tua-prachachon-java`](prathet-thai-lek-prajam-tua-prachachon-java/) | [README](prathet-thai-lek-prajam-tua-prachachon-java/README.md) | [spec](prathet-thai-lek-prajam-tua-prachachon-java/spec/index.md) |
-| JavaScript | [`prathet-thai-lek-prajam-tua-prachachon-javascript`](prathet-thai-lek-prajam-tua-prachachon-javascript/) | [README](prathet-thai-lek-prajam-tua-prachachon-javascript/README.md) | [spec](prathet-thai-lek-prajam-tua-prachachon-javascript/spec/index.md) |
-| Kotlin | [`prathet-thai-lek-prajam-tua-prachachon-kotlin`](prathet-thai-lek-prajam-tua-prachachon-kotlin/) | [README](prathet-thai-lek-prajam-tua-prachachon-kotlin/README.md) | [spec](prathet-thai-lek-prajam-tua-prachachon-kotlin/spec/index.md) |
-| PHP | [`prathet-thai-lek-prajam-tua-prachachon-php`](prathet-thai-lek-prajam-tua-prachachon-php/) | [README](prathet-thai-lek-prajam-tua-prachachon-php/README.md) | [spec](prathet-thai-lek-prajam-tua-prachachon-php/spec/index.md) |
-| Python | [`prathet-thai-lek-prajam-tua-prachachon-python`](prathet-thai-lek-prajam-tua-prachachon-python/) | [README](prathet-thai-lek-prajam-tua-prachachon-python/README.md) | [spec](prathet-thai-lek-prajam-tua-prachachon-python/spec/index.md) |
-| Ruby | [`prathet-thai-lek-prajam-tua-prachachon-ruby`](prathet-thai-lek-prajam-tua-prachachon-ruby/) | [README](prathet-thai-lek-prajam-tua-prachachon-ruby/README.md) | [spec](prathet-thai-lek-prajam-tua-prachachon-ruby/spec/index.md) |
-| Rust | [`prathet-thai-lek-prajam-tua-prachachon-rust`](prathet-thai-lek-prajam-tua-prachachon-rust/) | [README](prathet-thai-lek-prajam-tua-prachachon-rust/README.md) | [spec](prathet-thai-lek-prajam-tua-prachachon-rust/spec/index.md) |
-| Swift | [`prathet-thai-lek-prajam-tua-prachachon-swift`](prathet-thai-lek-prajam-tua-prachachon-swift/) | [README](prathet-thai-lek-prajam-tua-prachachon-swift/README.md) | [spec](prathet-thai-lek-prajam-tua-prachachon-swift/spec/index.md) |
-| TypeScript | [`prathet-thai-lek-prajam-tua-prachachon-typescript`](prathet-thai-lek-prajam-tua-prachachon-typescript/) | [README](prathet-thai-lek-prajam-tua-prachachon-typescript/README.md) | [spec](prathet-thai-lek-prajam-tua-prachachon-typescript/spec/index.md) |
-| Zig | [`prathet-thai-lek-prajam-tua-prachachon-zig`](prathet-thai-lek-prajam-tua-prachachon-zig/) | [README](prathet-thai-lek-prajam-tua-prachachon-zig/README.md) | [spec](prathet-thai-lek-prajam-tua-prachachon-zig/spec/index.md) |
+| C | [`implementations/c/`](implementations/c/) | [README](implementations/c/README.md) | [spec](implementations/c/spec/index.md) |
+| C++ | [`implementations/cpp/`](implementations/cpp/) | [README](implementations/cpp/README.md) | [spec](implementations/cpp/spec/index.md) |
+| C# | [`implementations/csharp/`](implementations/csharp/) | [README](implementations/csharp/README.md) | [spec](implementations/csharp/spec/index.md) |
+| Elixir | [`implementations/elixir/`](implementations/elixir/) | [README](implementations/elixir/README.md) | [spec](implementations/elixir/spec/index.md) |
+| Go | [`implementations/go/`](implementations/go/) | [README](implementations/go/README.md) | [spec](implementations/go/spec/index.md) |
+| Java | [`implementations/java/`](implementations/java/) | [README](implementations/java/README.md) | [spec](implementations/java/spec/index.md) |
+| JavaScript | [`implementations/javascript/`](implementations/javascript/) | [README](implementations/javascript/README.md) | [spec](implementations/javascript/spec/index.md) |
+| Kotlin | [`implementations/kotlin/`](implementations/kotlin/) | [README](implementations/kotlin/README.md) | [spec](implementations/kotlin/spec/index.md) |
+| PHP | [`implementations/php/`](implementations/php/) | [README](implementations/php/README.md) | [spec](implementations/php/spec/index.md) |
+| Python | [`implementations/python/`](implementations/python/) | [README](implementations/python/README.md) | [spec](implementations/python/spec/index.md) |
+| Ruby | [`implementations/ruby/`](implementations/ruby/) | [README](implementations/ruby/README.md) | [spec](implementations/ruby/spec/index.md) |
+| Rust | [`implementations/rust/`](implementations/rust/) | [README](implementations/rust/README.md) | [spec](implementations/rust/spec/index.md) |
+| Swift | [`implementations/swift/`](implementations/swift/) | [README](implementations/swift/README.md) | [spec](implementations/swift/spec/index.md) |
+| TypeScript | [`implementations/typescript/`](implementations/typescript/) | [README](implementations/typescript/README.md) | [spec](implementations/typescript/spec/index.md) |
+| Zig | [`implementations/zig/`](implementations/zig/) | [README](implementations/zig/README.md) | [spec](implementations/zig/spec/index.md) |
+
+## Repository and ownership
+
+This is the repository [`publicprojects-io/prathet-thai-lek-prajam-tua-prachachon`](https://github.com/publicprojects-io/prathet-thai-lek-prajam-tua-prachachon),
+administered by the `publicprojects-io/prathet-thai-lek-prajam-tua-prachachon-maintainers` team. Its hand-written inputs are `identifier.toml` (names,
+description, references and worked vectors) and `defs/` (the validator in each language and the
+specification's algorithm fragment); everything else is generated from them by the shared
+generator in [`publicprojects-io/identifiers`](https://github.com/publicprojects-io/identifiers).
+Change the inputs, regenerate, and every package and the specification change together.
 
 ## Privacy and security
 
@@ -65,4 +74,4 @@ store, or transmit input, and their errors carry no part of the rejected value.
 
 ## License
 
-MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](../LICENSE.md).
+MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](LICENSE.md).

@@ -833,8 +833,8 @@ def package_json(c):
         "version": rs.VERSION,
         "description": f"Validate the {i['name_en']} of {i['country_en']}: format, embedded date and check digit where published. Vanilla JavaScript, no dependencies.",
         "keywords": ["national-identifier", "identity", "validation", "checksum", "javascript", i["iso"].lower()],
-        "homepage": lc.REPOSITORY.format(name=c.pkg) + "#readme",
-        "repository": {"type": "git", "url": "git+" + lc.REPOSITORY.format(name=c.pkg) + ".git"},
+        "homepage": lc.pkg_url(c, "javascript") + "#readme",
+        "repository": {"type": "git", "url": "git+" + lc.repo_url(c) + ".git", "directory": "implementations/javascript"},
         "license": rs.LICENSE,
         "author": f"{lc.AUTHOR} <{lc.AUTHOR_EMAIL}>",
         "type": "module",
@@ -866,7 +866,7 @@ def main():
         lc.write(out / "README.md", lc.readme(c, L))
         lc.write(out / "spec" / "index.md", lc.spec(c, L))
         lc.write(out / ".gitignore", "/node_modules\n/pnpm-lock.yaml\n")
-        lc.write(out / ".github" / "workflows" / "ci.yml", lc.ci_workflow("javascript"))
+        lc.write_ci(out, "javascript")
         lc.copy_license(out)
         count += 1
     print(f"generated {count} JavaScript packages")

@@ -1,0 +1,28 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "mongol-registriin-dugaar"
+crate = "mongol-registriin-dugaar"
+owner_team = "publicprojects-io/mongol-registriin-dugaar-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+]
+
+[country]
+name = "Монгол Улс (Mongol Uls)"
+name_en = "Mongolia"
+iso = "MN"
+
+[identifier]
+name = "Регистрийн дугаар (Registriin dugaar)"
+name_en = "Civil Registration Number"
+reference_title = "National identification number"
+reference_url = "https://en.wikipedia.org/wiki/National_identification_number"
+description = "Two Mongolian Cyrillic letters for the place of registration, then eight digits: the date of birth as YYMMDD, with 20 added to the month for a birth in 2000 or later, a sex digit (odd male, even female) and a control digit whose algorithm is not published."
+where_found = "Printed on the Mongolian citizen identity card, passport and birth certificate, and on tax receipts."
+format = "Two Mongolian Cyrillic letters for the place of registration, then eight digits: the date of birth as YYMMDD, with 20 added to the month for a birth in 2000 or later, a sex digit (odd male, even female) and a control digit whose algorithm is not published."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "open"
+detail = "no validator yet (research-candidate-identifiers.md)"

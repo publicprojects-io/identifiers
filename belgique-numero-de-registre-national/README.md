@@ -29,9 +29,9 @@ issued or belongs to a particular person.
 
 ## Specification
 
-- [Language-neutral specification](../specifications/belgique-numero-de-registre-national-with-specifications/spec/index.md)
-- [Algorithm (pseudocode)](../specifications/belgique-numero-de-registre-national-with-specifications/spec/algorithm.md)
-- [Test vectors (JSON)](../specifications/belgique-numero-de-registre-national-with-specifications/test-vectors.json)
+- [Language-neutral specification](specifications/spec/index.md)
+- [Algorithm (pseudocode)](specifications/spec/algorithm.md)
+- [Test vectors (JSON)](specifications/test-vectors.json)
 - [National identification number — Belgium](https://en.wikipedia.org/wiki/National_identification_number#Belgium)
 
 ## Implementations
@@ -41,21 +41,30 @@ crate on every input:
 
 | Language | Package | Documentation | Package spec |
 |---|---|---|---|
-| C | [`belgique-numero-de-registre-national-c`](belgique-numero-de-registre-national-c/) | [README](belgique-numero-de-registre-national-c/README.md) | [spec](belgique-numero-de-registre-national-c/spec/index.md) |
-| C++ | [`belgique-numero-de-registre-national-cpp`](belgique-numero-de-registre-national-cpp/) | [README](belgique-numero-de-registre-national-cpp/README.md) | [spec](belgique-numero-de-registre-national-cpp/spec/index.md) |
-| C# | [`belgique-numero-de-registre-national-csharp`](belgique-numero-de-registre-national-csharp/) | [README](belgique-numero-de-registre-national-csharp/README.md) | [spec](belgique-numero-de-registre-national-csharp/spec/index.md) |
-| Elixir | [`belgique-numero-de-registre-national-elixir`](belgique-numero-de-registre-national-elixir/) | [README](belgique-numero-de-registre-national-elixir/README.md) | [spec](belgique-numero-de-registre-national-elixir/spec/index.md) |
-| Go | [`belgique-numero-de-registre-national-go`](belgique-numero-de-registre-national-go/) | [README](belgique-numero-de-registre-national-go/README.md) | [spec](belgique-numero-de-registre-national-go/spec/index.md) |
-| Java | [`belgique-numero-de-registre-national-java`](belgique-numero-de-registre-national-java/) | [README](belgique-numero-de-registre-national-java/README.md) | [spec](belgique-numero-de-registre-national-java/spec/index.md) |
-| JavaScript | [`belgique-numero-de-registre-national-javascript`](belgique-numero-de-registre-national-javascript/) | [README](belgique-numero-de-registre-national-javascript/README.md) | [spec](belgique-numero-de-registre-national-javascript/spec/index.md) |
-| Kotlin | [`belgique-numero-de-registre-national-kotlin`](belgique-numero-de-registre-national-kotlin/) | [README](belgique-numero-de-registre-national-kotlin/README.md) | [spec](belgique-numero-de-registre-national-kotlin/spec/index.md) |
-| PHP | [`belgique-numero-de-registre-national-php`](belgique-numero-de-registre-national-php/) | [README](belgique-numero-de-registre-national-php/README.md) | [spec](belgique-numero-de-registre-national-php/spec/index.md) |
-| Python | [`belgique-numero-de-registre-national-python`](belgique-numero-de-registre-national-python/) | [README](belgique-numero-de-registre-national-python/README.md) | [spec](belgique-numero-de-registre-national-python/spec/index.md) |
-| Ruby | [`belgique-numero-de-registre-national-ruby`](belgique-numero-de-registre-national-ruby/) | [README](belgique-numero-de-registre-national-ruby/README.md) | [spec](belgique-numero-de-registre-national-ruby/spec/index.md) |
-| Rust | [`belgique-numero-de-registre-national-rust`](belgique-numero-de-registre-national-rust/) | [README](belgique-numero-de-registre-national-rust/README.md) | [spec](belgique-numero-de-registre-national-rust/spec/index.md) |
-| Swift | [`belgique-numero-de-registre-national-swift`](belgique-numero-de-registre-national-swift/) | [README](belgique-numero-de-registre-national-swift/README.md) | [spec](belgique-numero-de-registre-national-swift/spec/index.md) |
-| TypeScript | [`belgique-numero-de-registre-national-typescript`](belgique-numero-de-registre-national-typescript/) | [README](belgique-numero-de-registre-national-typescript/README.md) | [spec](belgique-numero-de-registre-national-typescript/spec/index.md) |
-| Zig | [`belgique-numero-de-registre-national-zig`](belgique-numero-de-registre-national-zig/) | [README](belgique-numero-de-registre-national-zig/README.md) | [spec](belgique-numero-de-registre-national-zig/spec/index.md) |
+| C | [`implementations/c/`](implementations/c/) | [README](implementations/c/README.md) | [spec](implementations/c/spec/index.md) |
+| C++ | [`implementations/cpp/`](implementations/cpp/) | [README](implementations/cpp/README.md) | [spec](implementations/cpp/spec/index.md) |
+| C# | [`implementations/csharp/`](implementations/csharp/) | [README](implementations/csharp/README.md) | [spec](implementations/csharp/spec/index.md) |
+| Elixir | [`implementations/elixir/`](implementations/elixir/) | [README](implementations/elixir/README.md) | [spec](implementations/elixir/spec/index.md) |
+| Go | [`implementations/go/`](implementations/go/) | [README](implementations/go/README.md) | [spec](implementations/go/spec/index.md) |
+| Java | [`implementations/java/`](implementations/java/) | [README](implementations/java/README.md) | [spec](implementations/java/spec/index.md) |
+| JavaScript | [`implementations/javascript/`](implementations/javascript/) | [README](implementations/javascript/README.md) | [spec](implementations/javascript/spec/index.md) |
+| Kotlin | [`implementations/kotlin/`](implementations/kotlin/) | [README](implementations/kotlin/README.md) | [spec](implementations/kotlin/spec/index.md) |
+| PHP | [`implementations/php/`](implementations/php/) | [README](implementations/php/README.md) | [spec](implementations/php/spec/index.md) |
+| Python | [`implementations/python/`](implementations/python/) | [README](implementations/python/README.md) | [spec](implementations/python/spec/index.md) |
+| Ruby | [`implementations/ruby/`](implementations/ruby/) | [README](implementations/ruby/README.md) | [spec](implementations/ruby/spec/index.md) |
+| Rust | [`implementations/rust/`](implementations/rust/) | [README](implementations/rust/README.md) | [spec](implementations/rust/spec/index.md) |
+| Swift | [`implementations/swift/`](implementations/swift/) | [README](implementations/swift/README.md) | [spec](implementations/swift/spec/index.md) |
+| TypeScript | [`implementations/typescript/`](implementations/typescript/) | [README](implementations/typescript/README.md) | [spec](implementations/typescript/spec/index.md) |
+| Zig | [`implementations/zig/`](implementations/zig/) | [README](implementations/zig/README.md) | [spec](implementations/zig/spec/index.md) |
+
+## Repository and ownership
+
+This is the repository [`publicprojects-io/belgique-numero-de-registre-national`](https://github.com/publicprojects-io/belgique-numero-de-registre-national),
+administered by the `publicprojects-io/belgique-numero-de-registre-national-maintainers` team. Its hand-written inputs are `identifier.toml` (names,
+description, references and worked vectors) and `defs/` (the validator in each language and the
+specification's algorithm fragment); everything else is generated from them by the shared
+generator in [`publicprojects-io/identifiers`](https://github.com/publicprojects-io/identifiers).
+Change the inputs, regenerate, and every package and the specification change together.
 
 ## Privacy and security
 
@@ -65,4 +74,4 @@ store, or transmit input, and their errors carry no part of the rejected value.
 
 ## License
 
-MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](../LICENSE.md).
+MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](LICENSE.md).

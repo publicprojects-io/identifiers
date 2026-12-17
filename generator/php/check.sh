@@ -50,7 +50,7 @@ for pkg in "$@"; do
     fi
     rm -rf "$pkg/.phpunit.cache" "$pkg/.phpunit.result.cache"
     if [ $ok = 0 ]; then
-        echo "FAIL $(basename "$pkg")"; grep -v "^\s*$" $log | head -25; fail=$((fail+1))
+        echo "FAIL $pkg"; grep -v "^\s*$" $log | head -25; fail=$((fail+1))
     fi
 done
 echo "packages failing: $fail of $n"

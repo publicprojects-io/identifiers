@@ -29,9 +29,9 @@ issued or belongs to a particular person.
 
 ## Specification
 
-- [Language-neutral specification](../specifications/luxembourg-matricule-with-specifications/spec/index.md)
-- [Algorithm (pseudocode)](../specifications/luxembourg-matricule-with-specifications/spec/algorithm.md)
-- [Test vectors (JSON)](../specifications/luxembourg-matricule-with-specifications/test-vectors.json)
+- [Language-neutral specification](specifications/spec/index.md)
+- [Algorithm (pseudocode)](specifications/spec/algorithm.md)
+- [Test vectors (JSON)](specifications/test-vectors.json)
 - [Numéro d'identification national](https://ccss.public.lu/fr/glossaire/numero-identification-national/matricule-national.html)
 
 ## Implementations
@@ -41,21 +41,30 @@ crate on every input:
 
 | Language | Package | Documentation | Package spec |
 |---|---|---|---|
-| C | [`luxembourg-matricule-c`](luxembourg-matricule-c/) | [README](luxembourg-matricule-c/README.md) | [spec](luxembourg-matricule-c/spec/index.md) |
-| C++ | [`luxembourg-matricule-cpp`](luxembourg-matricule-cpp/) | [README](luxembourg-matricule-cpp/README.md) | [spec](luxembourg-matricule-cpp/spec/index.md) |
-| C# | [`luxembourg-matricule-csharp`](luxembourg-matricule-csharp/) | [README](luxembourg-matricule-csharp/README.md) | [spec](luxembourg-matricule-csharp/spec/index.md) |
-| Elixir | [`luxembourg-matricule-elixir`](luxembourg-matricule-elixir/) | [README](luxembourg-matricule-elixir/README.md) | [spec](luxembourg-matricule-elixir/spec/index.md) |
-| Go | [`luxembourg-matricule-go`](luxembourg-matricule-go/) | [README](luxembourg-matricule-go/README.md) | [spec](luxembourg-matricule-go/spec/index.md) |
-| Java | [`luxembourg-matricule-java`](luxembourg-matricule-java/) | [README](luxembourg-matricule-java/README.md) | [spec](luxembourg-matricule-java/spec/index.md) |
-| JavaScript | [`luxembourg-matricule-javascript`](luxembourg-matricule-javascript/) | [README](luxembourg-matricule-javascript/README.md) | [spec](luxembourg-matricule-javascript/spec/index.md) |
-| Kotlin | [`luxembourg-matricule-kotlin`](luxembourg-matricule-kotlin/) | [README](luxembourg-matricule-kotlin/README.md) | [spec](luxembourg-matricule-kotlin/spec/index.md) |
-| PHP | [`luxembourg-matricule-php`](luxembourg-matricule-php/) | [README](luxembourg-matricule-php/README.md) | [spec](luxembourg-matricule-php/spec/index.md) |
-| Python | [`luxembourg-matricule-python`](luxembourg-matricule-python/) | [README](luxembourg-matricule-python/README.md) | [spec](luxembourg-matricule-python/spec/index.md) |
-| Ruby | [`luxembourg-matricule-ruby`](luxembourg-matricule-ruby/) | [README](luxembourg-matricule-ruby/README.md) | [spec](luxembourg-matricule-ruby/spec/index.md) |
-| Rust | [`luxembourg-matricule-rust`](luxembourg-matricule-rust/) | [README](luxembourg-matricule-rust/README.md) | [spec](luxembourg-matricule-rust/spec/index.md) |
-| Swift | [`luxembourg-matricule-swift`](luxembourg-matricule-swift/) | [README](luxembourg-matricule-swift/README.md) | [spec](luxembourg-matricule-swift/spec/index.md) |
-| TypeScript | [`luxembourg-matricule-typescript`](luxembourg-matricule-typescript/) | [README](luxembourg-matricule-typescript/README.md) | [spec](luxembourg-matricule-typescript/spec/index.md) |
-| Zig | [`luxembourg-matricule-zig`](luxembourg-matricule-zig/) | [README](luxembourg-matricule-zig/README.md) | [spec](luxembourg-matricule-zig/spec/index.md) |
+| C | [`implementations/c/`](implementations/c/) | [README](implementations/c/README.md) | [spec](implementations/c/spec/index.md) |
+| C++ | [`implementations/cpp/`](implementations/cpp/) | [README](implementations/cpp/README.md) | [spec](implementations/cpp/spec/index.md) |
+| C# | [`implementations/csharp/`](implementations/csharp/) | [README](implementations/csharp/README.md) | [spec](implementations/csharp/spec/index.md) |
+| Elixir | [`implementations/elixir/`](implementations/elixir/) | [README](implementations/elixir/README.md) | [spec](implementations/elixir/spec/index.md) |
+| Go | [`implementations/go/`](implementations/go/) | [README](implementations/go/README.md) | [spec](implementations/go/spec/index.md) |
+| Java | [`implementations/java/`](implementations/java/) | [README](implementations/java/README.md) | [spec](implementations/java/spec/index.md) |
+| JavaScript | [`implementations/javascript/`](implementations/javascript/) | [README](implementations/javascript/README.md) | [spec](implementations/javascript/spec/index.md) |
+| Kotlin | [`implementations/kotlin/`](implementations/kotlin/) | [README](implementations/kotlin/README.md) | [spec](implementations/kotlin/spec/index.md) |
+| PHP | [`implementations/php/`](implementations/php/) | [README](implementations/php/README.md) | [spec](implementations/php/spec/index.md) |
+| Python | [`implementations/python/`](implementations/python/) | [README](implementations/python/README.md) | [spec](implementations/python/spec/index.md) |
+| Ruby | [`implementations/ruby/`](implementations/ruby/) | [README](implementations/ruby/README.md) | [spec](implementations/ruby/spec/index.md) |
+| Rust | [`implementations/rust/`](implementations/rust/) | [README](implementations/rust/README.md) | [spec](implementations/rust/spec/index.md) |
+| Swift | [`implementations/swift/`](implementations/swift/) | [README](implementations/swift/README.md) | [spec](implementations/swift/spec/index.md) |
+| TypeScript | [`implementations/typescript/`](implementations/typescript/) | [README](implementations/typescript/README.md) | [spec](implementations/typescript/spec/index.md) |
+| Zig | [`implementations/zig/`](implementations/zig/) | [README](implementations/zig/README.md) | [spec](implementations/zig/spec/index.md) |
+
+## Repository and ownership
+
+This is the repository [`publicprojects-io/luxembourg-matricule`](https://github.com/publicprojects-io/luxembourg-matricule),
+administered by the `publicprojects-io/luxembourg-matricule-maintainers` team. Its hand-written inputs are `identifier.toml` (names,
+description, references and worked vectors) and `defs/` (the validator in each language and the
+specification's algorithm fragment); everything else is generated from them by the shared
+generator in [`publicprojects-io/identifiers`](https://github.com/publicprojects-io/identifiers).
+Change the inputs, regenerate, and every package and the specification change together.
 
 ## Privacy and security
 
@@ -65,4 +74,4 @@ store, or transmit input, and their errors carry no part of the rejected value.
 
 ## License
 
-MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](../LICENSE.md).
+MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](LICENSE.md).

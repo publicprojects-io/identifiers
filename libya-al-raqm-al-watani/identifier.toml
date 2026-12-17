@@ -1,0 +1,28 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "libya-al-raqm-al-watani"
+crate = "libya-al-raqm-al-watani"
+owner_team = "publicprojects-io/libya-al-raqm-al-watani-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+]
+
+[country]
+name = "ليبيا (Lībiyā)"
+name_en = "Libya"
+iso = "LY"
+
+[identifier]
+name = "الرقم الوطني (al-Raqm al-Waṭanī)"
+name_en = "National Number"
+reference_title = "National identification number"
+reference_url = "https://en.wikipedia.org/wiki/National_identification_number"
+description = "Twelve digits under Law 8 of 2014: a sex digit (1 male, 2 female), the four-digit year of birth, a six-digit serial within that year and sex, and a check digit whose algorithm is not published."
+where_found = "Printed on the family book, birth certificate and passport, and asked for by salary, banking and civil registry services."
+format = "Twelve digits under Law 8 of 2014: a sex digit (1 male, 2 female), the four-digit year of birth, a six-digit serial within that year and sex, and a check digit whose algorithm is not published."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "open"
+detail = "no validator yet (research-candidate-identifiers.md)"

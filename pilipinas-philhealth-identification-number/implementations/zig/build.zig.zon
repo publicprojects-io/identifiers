@@ -1,0 +1,16 @@
+.{
+    .name = .pilipinas_philhealth_identificat,
+    .version = "0.1.0",
+    .fingerprint = 0x4eb2a4b6e0264623, // Changing this has security and trust implications.
+    .minimum_zig_version = "0.17.1",
+    .dependencies = .{},
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        "spec",
+        "README.md",
+        "LICENSE.md",
+        "LICENSES",
+    },
+}

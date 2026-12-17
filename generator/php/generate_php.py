@@ -546,7 +546,7 @@ def composer(c):
         "description": f"Validate the {i['name_en']} of {i['country_en']}: format, embedded date and check digit where published.",
         "type": "library",
         "keywords": ["validation", "national-identifier", i["iso"].lower()],
-        "homepage": lc.REPOSITORY.format(name=c.pkg),
+        "homepage": lc.pkg_url(c, "php"),
         "license": rs.LICENSE.split(" OR "),
         "authors": [{"name": lc.AUTHOR, "email": lc.AUTHOR_EMAIL}],
         "require": {"php": f">={PHP_MIN}"},
@@ -556,6 +556,16 @@ def composer(c):
         "scripts": {"test": "phpunit"},
         "config": {"sort-packages": True},
     }
+    return json.dumps(data, indent=4, ensure_ascii=False) + "\n"
+
+
+def root_composer(c):
+    """composer.json at the identifier repository's root, so Composer and Packagist can install the
+    package from the repository URL; its autoload points into implementations/php."""
+    data = json.loads(composer(c))
+    for key in ("require-dev", "autoload-dev", "scripts", "config"):
+        data.pop(key, None)
+    data["autoload"] = {"psr-4": {f"{ns(c)}\\": "implementations/php/src/"}}
     return json.dumps(data, indent=4, ensure_ascii=False) + "\n"
 
 
@@ -595,6 +605,7 @@ def main():
         out = lc.package_dir(c.crate, "php")
         L = lang(c)
         lc.write(out / "composer.json", composer(c))
+        lc.write(lc.identifier_root(out) / "composer.json", root_composer(c))
         lc.write(out / "phpunit.xml.dist", phpunit_xml(c))
         lc.write(out / "src" / "ErrorKind.php", error_kind(c))
         lc.write(out / "src" / "IdentifierException.php", exception(c))
@@ -604,7 +615,7 @@ def main():
         lc.write(out / "README.md", lc.readme(c, L))
         lc.write(out / "spec" / "index.md", lc.spec(c, L))
         lc.write(out / ".gitignore", "/vendor/\n/composer.lock\n/.phpunit.cache/\n/.phpunit.result.cache\n")
-        lc.write(out / ".github" / "workflows" / "ci.yml", lc.ci_workflow("php"))
+        lc.write_ci(out, "php")
         lc.copy_license(out)
         count += 1
     print(f"generated {count} PHP packages")

@@ -29,9 +29,9 @@ issued or belongs to a particular person.
 
 ## Specification
 
-- [Language-neutral specification](../specifications/nederland-paspoort-nummer-with-specifications/spec/index.md)
-- [Algorithm (pseudocode)](../specifications/nederland-paspoort-nummer-with-specifications/spec/algorithm.md)
-- [Test vectors (JSON)](../specifications/nederland-paspoort-nummer-with-specifications/test-vectors.json)
+- [Language-neutral specification](specifications/spec/index.md)
+- [Algorithm (pseudocode)](specifications/spec/algorithm.md)
+- [Test vectors (JSON)](specifications/test-vectors.json)
 - [Dutch passport](https://en.wikipedia.org/wiki/Dutch_passport)
 
 ## Implementations
@@ -41,21 +41,30 @@ crate on every input:
 
 | Language | Package | Documentation | Package spec |
 |---|---|---|---|
-| C | [`nederland-paspoort-nummer-c`](nederland-paspoort-nummer-c/) | [README](nederland-paspoort-nummer-c/README.md) | [spec](nederland-paspoort-nummer-c/spec/index.md) |
-| C++ | [`nederland-paspoort-nummer-cpp`](nederland-paspoort-nummer-cpp/) | [README](nederland-paspoort-nummer-cpp/README.md) | [spec](nederland-paspoort-nummer-cpp/spec/index.md) |
-| C# | [`nederland-paspoort-nummer-csharp`](nederland-paspoort-nummer-csharp/) | [README](nederland-paspoort-nummer-csharp/README.md) | [spec](nederland-paspoort-nummer-csharp/spec/index.md) |
-| Elixir | [`nederland-paspoort-nummer-elixir`](nederland-paspoort-nummer-elixir/) | [README](nederland-paspoort-nummer-elixir/README.md) | [spec](nederland-paspoort-nummer-elixir/spec/index.md) |
-| Go | [`nederland-paspoort-nummer-go`](nederland-paspoort-nummer-go/) | [README](nederland-paspoort-nummer-go/README.md) | [spec](nederland-paspoort-nummer-go/spec/index.md) |
-| Java | [`nederland-paspoort-nummer-java`](nederland-paspoort-nummer-java/) | [README](nederland-paspoort-nummer-java/README.md) | [spec](nederland-paspoort-nummer-java/spec/index.md) |
-| JavaScript | [`nederland-paspoort-nummer-javascript`](nederland-paspoort-nummer-javascript/) | [README](nederland-paspoort-nummer-javascript/README.md) | [spec](nederland-paspoort-nummer-javascript/spec/index.md) |
-| Kotlin | [`nederland-paspoort-nummer-kotlin`](nederland-paspoort-nummer-kotlin/) | [README](nederland-paspoort-nummer-kotlin/README.md) | [spec](nederland-paspoort-nummer-kotlin/spec/index.md) |
-| PHP | [`nederland-paspoort-nummer-php`](nederland-paspoort-nummer-php/) | [README](nederland-paspoort-nummer-php/README.md) | [spec](nederland-paspoort-nummer-php/spec/index.md) |
-| Python | [`nederland-paspoort-nummer-python`](nederland-paspoort-nummer-python/) | [README](nederland-paspoort-nummer-python/README.md) | [spec](nederland-paspoort-nummer-python/spec/index.md) |
-| Ruby | [`nederland-paspoort-nummer-ruby`](nederland-paspoort-nummer-ruby/) | [README](nederland-paspoort-nummer-ruby/README.md) | [spec](nederland-paspoort-nummer-ruby/spec/index.md) |
-| Rust | [`nederland-paspoort-nummer-rust`](nederland-paspoort-nummer-rust/) | [README](nederland-paspoort-nummer-rust/README.md) | [spec](nederland-paspoort-nummer-rust/spec/index.md) |
-| Swift | [`nederland-paspoort-nummer-swift`](nederland-paspoort-nummer-swift/) | [README](nederland-paspoort-nummer-swift/README.md) | [spec](nederland-paspoort-nummer-swift/spec/index.md) |
-| TypeScript | [`nederland-paspoort-nummer-typescript`](nederland-paspoort-nummer-typescript/) | [README](nederland-paspoort-nummer-typescript/README.md) | [spec](nederland-paspoort-nummer-typescript/spec/index.md) |
-| Zig | [`nederland-paspoort-nummer-zig`](nederland-paspoort-nummer-zig/) | [README](nederland-paspoort-nummer-zig/README.md) | [spec](nederland-paspoort-nummer-zig/spec/index.md) |
+| C | [`implementations/c/`](implementations/c/) | [README](implementations/c/README.md) | [spec](implementations/c/spec/index.md) |
+| C++ | [`implementations/cpp/`](implementations/cpp/) | [README](implementations/cpp/README.md) | [spec](implementations/cpp/spec/index.md) |
+| C# | [`implementations/csharp/`](implementations/csharp/) | [README](implementations/csharp/README.md) | [spec](implementations/csharp/spec/index.md) |
+| Elixir | [`implementations/elixir/`](implementations/elixir/) | [README](implementations/elixir/README.md) | [spec](implementations/elixir/spec/index.md) |
+| Go | [`implementations/go/`](implementations/go/) | [README](implementations/go/README.md) | [spec](implementations/go/spec/index.md) |
+| Java | [`implementations/java/`](implementations/java/) | [README](implementations/java/README.md) | [spec](implementations/java/spec/index.md) |
+| JavaScript | [`implementations/javascript/`](implementations/javascript/) | [README](implementations/javascript/README.md) | [spec](implementations/javascript/spec/index.md) |
+| Kotlin | [`implementations/kotlin/`](implementations/kotlin/) | [README](implementations/kotlin/README.md) | [spec](implementations/kotlin/spec/index.md) |
+| PHP | [`implementations/php/`](implementations/php/) | [README](implementations/php/README.md) | [spec](implementations/php/spec/index.md) |
+| Python | [`implementations/python/`](implementations/python/) | [README](implementations/python/README.md) | [spec](implementations/python/spec/index.md) |
+| Ruby | [`implementations/ruby/`](implementations/ruby/) | [README](implementations/ruby/README.md) | [spec](implementations/ruby/spec/index.md) |
+| Rust | [`implementations/rust/`](implementations/rust/) | [README](implementations/rust/README.md) | [spec](implementations/rust/spec/index.md) |
+| Swift | [`implementations/swift/`](implementations/swift/) | [README](implementations/swift/README.md) | [spec](implementations/swift/spec/index.md) |
+| TypeScript | [`implementations/typescript/`](implementations/typescript/) | [README](implementations/typescript/README.md) | [spec](implementations/typescript/spec/index.md) |
+| Zig | [`implementations/zig/`](implementations/zig/) | [README](implementations/zig/README.md) | [spec](implementations/zig/spec/index.md) |
+
+## Repository and ownership
+
+This is the repository [`publicprojects-io/nederland-paspoort-nummer`](https://github.com/publicprojects-io/nederland-paspoort-nummer),
+administered by the `publicprojects-io/nederland-paspoort-nummer-maintainers` team. Its hand-written inputs are `identifier.toml` (names,
+description, references and worked vectors) and `defs/` (the validator in each language and the
+specification's algorithm fragment); everything else is generated from them by the shared
+generator in [`publicprojects-io/identifiers`](https://github.com/publicprojects-io/identifiers).
+Change the inputs, regenerate, and every package and the specification change together.
 
 ## Privacy and security
 
@@ -65,4 +74,4 @@ store, or transmit input, and their errors carry no part of the rejected value.
 
 ## License
 
-MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](../LICENSE.md).
+MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](LICENSE.md).

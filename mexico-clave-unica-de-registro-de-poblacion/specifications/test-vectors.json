@@ -1,0 +1,81 @@
+{
+  "identifier": "mexico-clave-unica-de-registro-de-poblacion",
+  "crate": "mexico-clave-unica-de-registro-de-poblacion",
+  "version": "0.1.0",
+  "kinds": {
+    "Characters": "characters that cannot appear in this identifier",
+    "Length": "the wrong number of characters",
+    "Checksum": "the check digit or check letter does not match",
+    "Date": "an embedded date that is not a real calendar date",
+    "Structure": "a structural rule of the scheme is broken"
+  },
+  "vectors": [
+    {
+      "id": "TV-1",
+      "input": "GODE561231HDFRRN00",
+      "expected": "Ok",
+      "compact": "GODE561231HDFRRN00"
+    },
+    {
+      "id": "TV-2",
+      "input": "HEGG560427MVZRRL04",
+      "expected": "Ok",
+      "compact": "HEGG560427MVZRRL04"
+    },
+    {
+      "id": "TV-3",
+      "input": "GODE561231HDFRRN0",
+      "expected": "Length",
+      "compact": "GODE561231HDFRRN0"
+    },
+    {
+      "id": "TV-4",
+      "input": "0ODE561231HDFRRN00",
+      "expected": "Structure",
+      "compact": "0ODE561231HDFRRN00"
+    },
+    {
+      "id": "TV-5",
+      "input": "GODE560231HDFRRN00",
+      "expected": "Date",
+      "compact": "GODE560231HDFRRN00"
+    },
+    {
+      "id": "TV-6",
+      "input": "AODE561231HDFRRN00",
+      "expected": "Checksum",
+      "compact": "AODE561231HDFRRN00"
+    },
+    {
+      "id": "TV-7",
+      "input": "GODE560229XDFRRN04",
+      "expected": "Ok",
+      "compact": "GODE560229XDFRRN04"
+    },
+    {
+      "id": "TV-8",
+      "input": "GODE561231ÑDFRRN00",
+      "expected": "Structure",
+      "compact": "GODE561231ÑDFRRN00"
+    },
+    {
+      "id": "TV-9",
+      "input": "GODE561231ZDFRRN00",
+      "expected": "Structure",
+      "compact": "GODE561231ZDFRRN00"
+    },
+    {
+      "id": "TV-10",
+      "input": "§ODE561231HDFRRN00",
+      "expected": "Characters",
+      "compact": "§ODE561231HDFRRN00"
+    }
+  ],
+  "compact_vectors": [
+    {
+      "id": "CV-1",
+      "input": "GODE561231HDFRRN00",
+      "compact": "GODE561231HDFRRN00"
+    }
+  ]
+}

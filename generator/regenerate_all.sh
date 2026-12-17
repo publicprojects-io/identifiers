@@ -1,10 +1,11 @@
 #!/bin/sh
 # Regenerate all 15 language packages, the language-neutral specifications, and all READMEs.
-# Pass one or more slugs/def-names to regenerate only those identifiers (skips READMEs).
-# Usage: generator/regenerate_all.sh [slug-or-def-name ...]
+# Pass one or more slugs or crate names to regenerate only those identifiers (skips READMEs).
+# Set IDENTIFIERS_ROOT to one identifier's repository to regenerate only that repository.
+# Usage: generator/regenerate_all.sh [slug-or-crate ...]
 set -eu
 here=$(cd "$(dirname "$0")" && pwd)
-root=$(cd "$here/.." && pwd)
+root=${IDENTIFIERS_ROOT:-$(cd "$here/.." && pwd)}
 cd "$root"
 export PYTHONDONTWRITEBYTECODE=1
 

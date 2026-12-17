@@ -1,0 +1,28 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "costa-rica-cedula-de-identidad"
+crate = "costa-rica-cedula-de-identidad"
+owner_team = "publicprojects-io/costa-rica-cedula-de-identidad-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+]
+
+[country]
+name = "Costa Rica"
+name_en = "Costa Rica"
+iso = "CR"
+
+[identifier]
+name = "Cédula de Identidad (Cédula de Persona Física)"
+name_en = "Identity Card Number"
+reference_title = "Cédula de identidad (Costa Rica)"
+reference_url = "https://es.wikipedia.org/wiki/C%C3%A9dula_de_identidad_(Costa_Rica)"
+description = "A province digit, a volume (tomo) of up to four digits and an entry (asiento) of up to four digits, written P-TTTT-AAAA (1-0613-0584) and often stored as nine or ten digits with the leading zeroes padded. It has no check digit, so only the parts and their lengths can be checked."
+where_found = "Printed on the cédula issued by the Tribunal Supremo de Elecciones, and used for tax, banking and health services."
+format = "A province digit, a volume (tomo) of up to four digits and an entry (asiento) of up to four digits, written P-TTTT-AAAA (1-0613-0584) and often stored as nine or ten digits with the leading zeroes padded. It has no check digit, so only the parts and their lengths can be checked."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "open"
+detail = "no validator yet (tasks.md P43-T3)"

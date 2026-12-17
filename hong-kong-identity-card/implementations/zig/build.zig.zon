@@ -1,0 +1,16 @@
+.{
+    .name = .hong_kong_identity_card,
+    .version = "0.1.0",
+    .fingerprint = 0x017b2efb4312a834, // Changing this has security and trust implications.
+    .minimum_zig_version = "0.17.1",
+    .dependencies = .{},
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        "spec",
+        "README.md",
+        "LICENSE.md",
+        "LICENSES",
+    },
+}

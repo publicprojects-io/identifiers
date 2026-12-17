@@ -29,9 +29,9 @@ issued or belongs to a particular person.
 
 ## Specification
 
-- [Language-neutral specification](../specifications/costa-rica-cedula-de-identidad-with-specifications/spec/index.md)
-- [Algorithm (pseudocode)](../specifications/costa-rica-cedula-de-identidad-with-specifications/spec/algorithm.md)
-- [Test vectors (JSON)](../specifications/costa-rica-cedula-de-identidad-with-specifications/test-vectors.json)
+- [Language-neutral specification](specifications/spec/index.md)
+- [Algorithm (pseudocode)](specifications/spec/algorithm.md)
+- [Test vectors (JSON)](specifications/test-vectors.json)
 - [Cédula de identidad (Costa Rica)](https://es.wikipedia.org/wiki/C%C3%A9dula_de_identidad_(Costa_Rica))
 
 ## Implementations
@@ -41,21 +41,30 @@ crate on every input:
 
 | Language | Package | Documentation | Package spec |
 |---|---|---|---|
-| C | [`costa-rica-cedula-de-identidad-c`](costa-rica-cedula-de-identidad-c/) | [README](costa-rica-cedula-de-identidad-c/README.md) | [spec](costa-rica-cedula-de-identidad-c/spec/index.md) |
-| C++ | [`costa-rica-cedula-de-identidad-cpp`](costa-rica-cedula-de-identidad-cpp/) | [README](costa-rica-cedula-de-identidad-cpp/README.md) | [spec](costa-rica-cedula-de-identidad-cpp/spec/index.md) |
-| C# | [`costa-rica-cedula-de-identidad-csharp`](costa-rica-cedula-de-identidad-csharp/) | [README](costa-rica-cedula-de-identidad-csharp/README.md) | [spec](costa-rica-cedula-de-identidad-csharp/spec/index.md) |
-| Elixir | [`costa-rica-cedula-de-identidad-elixir`](costa-rica-cedula-de-identidad-elixir/) | [README](costa-rica-cedula-de-identidad-elixir/README.md) | [spec](costa-rica-cedula-de-identidad-elixir/spec/index.md) |
-| Go | [`costa-rica-cedula-de-identidad-go`](costa-rica-cedula-de-identidad-go/) | [README](costa-rica-cedula-de-identidad-go/README.md) | [spec](costa-rica-cedula-de-identidad-go/spec/index.md) |
-| Java | [`costa-rica-cedula-de-identidad-java`](costa-rica-cedula-de-identidad-java/) | [README](costa-rica-cedula-de-identidad-java/README.md) | [spec](costa-rica-cedula-de-identidad-java/spec/index.md) |
-| JavaScript | [`costa-rica-cedula-de-identidad-javascript`](costa-rica-cedula-de-identidad-javascript/) | [README](costa-rica-cedula-de-identidad-javascript/README.md) | [spec](costa-rica-cedula-de-identidad-javascript/spec/index.md) |
-| Kotlin | [`costa-rica-cedula-de-identidad-kotlin`](costa-rica-cedula-de-identidad-kotlin/) | [README](costa-rica-cedula-de-identidad-kotlin/README.md) | [spec](costa-rica-cedula-de-identidad-kotlin/spec/index.md) |
-| PHP | [`costa-rica-cedula-de-identidad-php`](costa-rica-cedula-de-identidad-php/) | [README](costa-rica-cedula-de-identidad-php/README.md) | [spec](costa-rica-cedula-de-identidad-php/spec/index.md) |
-| Python | [`costa-rica-cedula-de-identidad-python`](costa-rica-cedula-de-identidad-python/) | [README](costa-rica-cedula-de-identidad-python/README.md) | [spec](costa-rica-cedula-de-identidad-python/spec/index.md) |
-| Ruby | [`costa-rica-cedula-de-identidad-ruby`](costa-rica-cedula-de-identidad-ruby/) | [README](costa-rica-cedula-de-identidad-ruby/README.md) | [spec](costa-rica-cedula-de-identidad-ruby/spec/index.md) |
-| Rust | [`costa-rica-cedula-de-identidad-rust`](costa-rica-cedula-de-identidad-rust/) | [README](costa-rica-cedula-de-identidad-rust/README.md) | [spec](costa-rica-cedula-de-identidad-rust/spec/index.md) |
-| Swift | [`costa-rica-cedula-de-identidad-swift`](costa-rica-cedula-de-identidad-swift/) | [README](costa-rica-cedula-de-identidad-swift/README.md) | [spec](costa-rica-cedula-de-identidad-swift/spec/index.md) |
-| TypeScript | [`costa-rica-cedula-de-identidad-typescript`](costa-rica-cedula-de-identidad-typescript/) | [README](costa-rica-cedula-de-identidad-typescript/README.md) | [spec](costa-rica-cedula-de-identidad-typescript/spec/index.md) |
-| Zig | [`costa-rica-cedula-de-identidad-zig`](costa-rica-cedula-de-identidad-zig/) | [README](costa-rica-cedula-de-identidad-zig/README.md) | [spec](costa-rica-cedula-de-identidad-zig/spec/index.md) |
+| C | [`implementations/c/`](implementations/c/) | [README](implementations/c/README.md) | [spec](implementations/c/spec/index.md) |
+| C++ | [`implementations/cpp/`](implementations/cpp/) | [README](implementations/cpp/README.md) | [spec](implementations/cpp/spec/index.md) |
+| C# | [`implementations/csharp/`](implementations/csharp/) | [README](implementations/csharp/README.md) | [spec](implementations/csharp/spec/index.md) |
+| Elixir | [`implementations/elixir/`](implementations/elixir/) | [README](implementations/elixir/README.md) | [spec](implementations/elixir/spec/index.md) |
+| Go | [`implementations/go/`](implementations/go/) | [README](implementations/go/README.md) | [spec](implementations/go/spec/index.md) |
+| Java | [`implementations/java/`](implementations/java/) | [README](implementations/java/README.md) | [spec](implementations/java/spec/index.md) |
+| JavaScript | [`implementations/javascript/`](implementations/javascript/) | [README](implementations/javascript/README.md) | [spec](implementations/javascript/spec/index.md) |
+| Kotlin | [`implementations/kotlin/`](implementations/kotlin/) | [README](implementations/kotlin/README.md) | [spec](implementations/kotlin/spec/index.md) |
+| PHP | [`implementations/php/`](implementations/php/) | [README](implementations/php/README.md) | [spec](implementations/php/spec/index.md) |
+| Python | [`implementations/python/`](implementations/python/) | [README](implementations/python/README.md) | [spec](implementations/python/spec/index.md) |
+| Ruby | [`implementations/ruby/`](implementations/ruby/) | [README](implementations/ruby/README.md) | [spec](implementations/ruby/spec/index.md) |
+| Rust | [`implementations/rust/`](implementations/rust/) | [README](implementations/rust/README.md) | [spec](implementations/rust/spec/index.md) |
+| Swift | [`implementations/swift/`](implementations/swift/) | [README](implementations/swift/README.md) | [spec](implementations/swift/spec/index.md) |
+| TypeScript | [`implementations/typescript/`](implementations/typescript/) | [README](implementations/typescript/README.md) | [spec](implementations/typescript/spec/index.md) |
+| Zig | [`implementations/zig/`](implementations/zig/) | [README](implementations/zig/README.md) | [spec](implementations/zig/spec/index.md) |
+
+## Repository and ownership
+
+This is the repository [`publicprojects-io/costa-rica-cedula-de-identidad`](https://github.com/publicprojects-io/costa-rica-cedula-de-identidad),
+administered by the `publicprojects-io/costa-rica-cedula-de-identidad-maintainers` team. Its hand-written inputs are `identifier.toml` (names,
+description, references and worked vectors) and `defs/` (the validator in each language and the
+specification's algorithm fragment); everything else is generated from them by the shared
+generator in [`publicprojects-io/identifiers`](https://github.com/publicprojects-io/identifiers).
+Change the inputs, regenerate, and every package and the specification change together.
 
 ## Privacy and security
 
@@ -65,4 +74,4 @@ store, or transmit input, and their errors carry no part of the rejected value.
 
 ## License
 
-MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](../LICENSE.md).
+MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](LICENSE.md).

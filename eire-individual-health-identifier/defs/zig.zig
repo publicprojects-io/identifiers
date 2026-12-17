@@ -1,0 +1,12 @@
+// ==== eire-individual-health-identifier
+/// The longest compact form a valid value can have.
+const max_compact_length: usize = 10;
+
+fn validateCompact(s: []const u8) ?ErrorKind {
+    // Format only: ten digits. No check digit is applied because the HSE publishes none.
+    return checkDigits(s, &.{10});
+}
+// TESTS
+test "covers_worked_cases" {
+    try expect("123456789", .length);
+}

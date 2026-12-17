@@ -1,7 +1,7 @@
 # Ruby validator definitions
 
-`generator/ruby/defs/*.rb` are the Ruby twins of `generator/defs/*.rs` (and of
-`generator/python/defs/*.py`, the closest existing port): one section per Rust section, same
+`<crate>/defs/ruby.rb` are the Ruby twins of `<crate>/defs/rust.rs` (and of
+`<crate>/defs/python.py`, the closest existing port): one section per Rust section, same
 order, same header, written with Ruby comments: `# ==== name`. `generate_ruby.py` takes each
 gem's names, documentation, example, compaction note and worked examples from the **Rust** def,
 so the languages cannot drift; from the Ruby def it takes only the code and the extra tests. The
@@ -117,7 +117,7 @@ end
 Tools: Ruby 3.0 or later with minitest, and `gem`.
 
 ```sh
-python3 -I generator/ruby/generate_ruby.py <def-name>...     # writes <crate>/<crate>-ruby/
+python3 -I generator/ruby/generate_ruby.py <slug-or-crate>...    # writes <crate>/implementations/ruby/
 generator/ruby/check.sh $(python3 -I generator/lang_common.py ruby 1-europe.rs)
-python3 -I generator/difftest_langs.py --lang ruby --work ruby-1 <def-name>...
+python3 -I generator/difftest_langs.py --lang ruby --work ruby-1 <slug-or-crate>...
 ```

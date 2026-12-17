@@ -29,9 +29,9 @@ issued or belongs to a particular person.
 
 ## Specification
 
-- [Language-neutral specification](../specifications/espana-tarjeta-sanitaria-individual-with-specifications/spec/index.md)
-- [Algorithm (pseudocode)](../specifications/espana-tarjeta-sanitaria-individual-with-specifications/spec/algorithm.md)
-- [Test vectors (JSON)](../specifications/espana-tarjeta-sanitaria-individual-with-specifications/test-vectors.json)
+- [Language-neutral specification](specifications/spec/index.md)
+- [Algorithm (pseudocode)](specifications/spec/algorithm.md)
+- [Test vectors (JSON)](specifications/test-vectors.json)
 - [Tarjeta sanitaria individual](https://es.wikipedia.org/wiki/Tarjeta_sanitaria_individual)
 
 ## Implementations
@@ -41,21 +41,30 @@ crate on every input:
 
 | Language | Package | Documentation | Package spec |
 |---|---|---|---|
-| C | [`espana-tarjeta-sanitaria-individual-c`](espana-tarjeta-sanitaria-individual-c/) | [README](espana-tarjeta-sanitaria-individual-c/README.md) | [spec](espana-tarjeta-sanitaria-individual-c/spec/index.md) |
-| C++ | [`espana-tarjeta-sanitaria-individual-cpp`](espana-tarjeta-sanitaria-individual-cpp/) | [README](espana-tarjeta-sanitaria-individual-cpp/README.md) | [spec](espana-tarjeta-sanitaria-individual-cpp/spec/index.md) |
-| C# | [`espana-tarjeta-sanitaria-individual-csharp`](espana-tarjeta-sanitaria-individual-csharp/) | [README](espana-tarjeta-sanitaria-individual-csharp/README.md) | [spec](espana-tarjeta-sanitaria-individual-csharp/spec/index.md) |
-| Elixir | [`espana-tarjeta-sanitaria-individual-elixir`](espana-tarjeta-sanitaria-individual-elixir/) | [README](espana-tarjeta-sanitaria-individual-elixir/README.md) | [spec](espana-tarjeta-sanitaria-individual-elixir/spec/index.md) |
-| Go | [`espana-tarjeta-sanitaria-individual-go`](espana-tarjeta-sanitaria-individual-go/) | [README](espana-tarjeta-sanitaria-individual-go/README.md) | [spec](espana-tarjeta-sanitaria-individual-go/spec/index.md) |
-| Java | [`espana-tarjeta-sanitaria-individual-java`](espana-tarjeta-sanitaria-individual-java/) | [README](espana-tarjeta-sanitaria-individual-java/README.md) | [spec](espana-tarjeta-sanitaria-individual-java/spec/index.md) |
-| JavaScript | [`espana-tarjeta-sanitaria-individual-javascript`](espana-tarjeta-sanitaria-individual-javascript/) | [README](espana-tarjeta-sanitaria-individual-javascript/README.md) | [spec](espana-tarjeta-sanitaria-individual-javascript/spec/index.md) |
-| Kotlin | [`espana-tarjeta-sanitaria-individual-kotlin`](espana-tarjeta-sanitaria-individual-kotlin/) | [README](espana-tarjeta-sanitaria-individual-kotlin/README.md) | [spec](espana-tarjeta-sanitaria-individual-kotlin/spec/index.md) |
-| PHP | [`espana-tarjeta-sanitaria-individual-php`](espana-tarjeta-sanitaria-individual-php/) | [README](espana-tarjeta-sanitaria-individual-php/README.md) | [spec](espana-tarjeta-sanitaria-individual-php/spec/index.md) |
-| Python | [`espana-tarjeta-sanitaria-individual-python`](espana-tarjeta-sanitaria-individual-python/) | [README](espana-tarjeta-sanitaria-individual-python/README.md) | [spec](espana-tarjeta-sanitaria-individual-python/spec/index.md) |
-| Ruby | [`espana-tarjeta-sanitaria-individual-ruby`](espana-tarjeta-sanitaria-individual-ruby/) | [README](espana-tarjeta-sanitaria-individual-ruby/README.md) | [spec](espana-tarjeta-sanitaria-individual-ruby/spec/index.md) |
-| Rust | [`espana-tarjeta-sanitaria-individual-rust`](espana-tarjeta-sanitaria-individual-rust/) | [README](espana-tarjeta-sanitaria-individual-rust/README.md) | [spec](espana-tarjeta-sanitaria-individual-rust/spec/index.md) |
-| Swift | [`espana-tarjeta-sanitaria-individual-swift`](espana-tarjeta-sanitaria-individual-swift/) | [README](espana-tarjeta-sanitaria-individual-swift/README.md) | [spec](espana-tarjeta-sanitaria-individual-swift/spec/index.md) |
-| TypeScript | [`espana-tarjeta-sanitaria-individual-typescript`](espana-tarjeta-sanitaria-individual-typescript/) | [README](espana-tarjeta-sanitaria-individual-typescript/README.md) | [spec](espana-tarjeta-sanitaria-individual-typescript/spec/index.md) |
-| Zig | [`espana-tarjeta-sanitaria-individual-zig`](espana-tarjeta-sanitaria-individual-zig/) | [README](espana-tarjeta-sanitaria-individual-zig/README.md) | [spec](espana-tarjeta-sanitaria-individual-zig/spec/index.md) |
+| C | [`implementations/c/`](implementations/c/) | [README](implementations/c/README.md) | [spec](implementations/c/spec/index.md) |
+| C++ | [`implementations/cpp/`](implementations/cpp/) | [README](implementations/cpp/README.md) | [spec](implementations/cpp/spec/index.md) |
+| C# | [`implementations/csharp/`](implementations/csharp/) | [README](implementations/csharp/README.md) | [spec](implementations/csharp/spec/index.md) |
+| Elixir | [`implementations/elixir/`](implementations/elixir/) | [README](implementations/elixir/README.md) | [spec](implementations/elixir/spec/index.md) |
+| Go | [`implementations/go/`](implementations/go/) | [README](implementations/go/README.md) | [spec](implementations/go/spec/index.md) |
+| Java | [`implementations/java/`](implementations/java/) | [README](implementations/java/README.md) | [spec](implementations/java/spec/index.md) |
+| JavaScript | [`implementations/javascript/`](implementations/javascript/) | [README](implementations/javascript/README.md) | [spec](implementations/javascript/spec/index.md) |
+| Kotlin | [`implementations/kotlin/`](implementations/kotlin/) | [README](implementations/kotlin/README.md) | [spec](implementations/kotlin/spec/index.md) |
+| PHP | [`implementations/php/`](implementations/php/) | [README](implementations/php/README.md) | [spec](implementations/php/spec/index.md) |
+| Python | [`implementations/python/`](implementations/python/) | [README](implementations/python/README.md) | [spec](implementations/python/spec/index.md) |
+| Ruby | [`implementations/ruby/`](implementations/ruby/) | [README](implementations/ruby/README.md) | [spec](implementations/ruby/spec/index.md) |
+| Rust | [`implementations/rust/`](implementations/rust/) | [README](implementations/rust/README.md) | [spec](implementations/rust/spec/index.md) |
+| Swift | [`implementations/swift/`](implementations/swift/) | [README](implementations/swift/README.md) | [spec](implementations/swift/spec/index.md) |
+| TypeScript | [`implementations/typescript/`](implementations/typescript/) | [README](implementations/typescript/README.md) | [spec](implementations/typescript/spec/index.md) |
+| Zig | [`implementations/zig/`](implementations/zig/) | [README](implementations/zig/README.md) | [spec](implementations/zig/spec/index.md) |
+
+## Repository and ownership
+
+This is the repository [`publicprojects-io/espana-tarjeta-sanitaria-individual`](https://github.com/publicprojects-io/espana-tarjeta-sanitaria-individual),
+administered by the `publicprojects-io/espana-tarjeta-sanitaria-individual-maintainers` team. Its hand-written inputs are `identifier.toml` (names,
+description, references and worked vectors) and `defs/` (the validator in each language and the
+specification's algorithm fragment); everything else is generated from them by the shared
+generator in [`publicprojects-io/identifiers`](https://github.com/publicprojects-io/identifiers).
+Change the inputs, regenerate, and every package and the specification change together.
 
 ## Privacy and security
 
@@ -65,4 +74,4 @@ store, or transmit input, and their errors carry no part of the rejected value.
 
 ## License
 
-MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](../LICENSE.md).
+MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](LICENSE.md).

@@ -55,9 +55,9 @@ process.stdout.write(out.join(""));
 def run(crates, work, root):
     work = Path(work)
     work.mkdir(parents=True, exist_ok=True)
-    present = [c for c in crates if (Path(root) / c / f"{c}-javascript" / "src" / "index.js").exists()]
+    present = [c for c in crates if (Path(root) / c / "implementations" / "javascript" / "src" / "index.js").exists()]
     imports = "\n".join(
-        f"import * as p{n} from {json.dumps((Path(root) / c / f'{c}-javascript' / 'src' / 'index.js').as_uri())};"
+        f"import * as p{n} from {json.dumps((Path(root) / c / 'implementations' / 'javascript' / 'src' / 'index.js').as_uri())};"
         for n, c in enumerate(present))
     entries = "\n".join(f"    [{json.dumps(c)}, p{n}]," for n, c in enumerate(present))
     script = work / "runner.mjs"

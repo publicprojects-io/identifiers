@@ -1,7 +1,7 @@
 # C# validator definitions
 
-`generator/csharp/defs/*.cs` are the C# twins of `generator/defs/*.rs` (and of
-`generator/ts/defs/*.ts`): one section per Rust section, same order, same `// ==== name` header.
+`<crate>/defs/csharp.cs` are the C# twins of `<crate>/defs/rust.rs` (and of
+`<crate>/defs/typescript.ts`): one section per Rust section, same order, same `// ==== name` header.
 `generate_csharp.py` takes each package's names, documentation, example, compaction note and
 worked examples from the **Rust** def, so the languages cannot drift; from the C# def it takes
 only the code and the extra tests. The section's code is pasted inside the identifier's
@@ -80,7 +80,7 @@ public void RejectsAWrongCheckDigit()
 ## Workflow
 
 ```sh
-python3 -I generator/csharp/generate_csharp.py <def-name>...       # writes <crate>/<crate>-csharp/
+python3 -I generator/csharp/generate_csharp.py <slug-or-crate>...      # writes <crate>/implementations/csharp/
 generator/csharp/check.sh $(python3 -I generator/lang_common.py csharp 1-europe.rs)
-python3 -I generator/difftest_langs.py --lang csharp --work csharp-1 <def-name>...
+python3 -I generator/difftest_langs.py --lang csharp --work csharp-1 <slug-or-crate>...
 ```

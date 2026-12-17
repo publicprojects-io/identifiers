@@ -29,9 +29,9 @@ issued or belongs to a particular person.
 
 ## Specification
 
-- [Language-neutral specification](../specifications/alba-community-health-index-with-specifications/spec/index.md)
-- [Algorithm (pseudocode)](../specifications/alba-community-health-index-with-specifications/spec/algorithm.md)
-- [Test vectors (JSON)](../specifications/alba-community-health-index-with-specifications/test-vectors.json)
+- [Language-neutral specification](specifications/spec/index.md)
+- [Algorithm (pseudocode)](specifications/spec/algorithm.md)
+- [Test vectors (JSON)](specifications/test-vectors.json)
 - [National Health Service Central Register](https://en.wikipedia.org/wiki/National_Health_Service_Central_Register)
 
 ## Implementations
@@ -41,21 +41,30 @@ crate on every input:
 
 | Language | Package | Documentation | Package spec |
 |---|---|---|---|
-| C | [`alba-community-health-index-c`](alba-community-health-index-c/) | [README](alba-community-health-index-c/README.md) | [spec](alba-community-health-index-c/spec/index.md) |
-| C++ | [`alba-community-health-index-cpp`](alba-community-health-index-cpp/) | [README](alba-community-health-index-cpp/README.md) | [spec](alba-community-health-index-cpp/spec/index.md) |
-| C# | [`alba-community-health-index-csharp`](alba-community-health-index-csharp/) | [README](alba-community-health-index-csharp/README.md) | [spec](alba-community-health-index-csharp/spec/index.md) |
-| Elixir | [`alba-community-health-index-elixir`](alba-community-health-index-elixir/) | [README](alba-community-health-index-elixir/README.md) | [spec](alba-community-health-index-elixir/spec/index.md) |
-| Go | [`alba-community-health-index-go`](alba-community-health-index-go/) | [README](alba-community-health-index-go/README.md) | [spec](alba-community-health-index-go/spec/index.md) |
-| Java | [`alba-community-health-index-java`](alba-community-health-index-java/) | [README](alba-community-health-index-java/README.md) | [spec](alba-community-health-index-java/spec/index.md) |
-| JavaScript | [`alba-community-health-index-javascript`](alba-community-health-index-javascript/) | [README](alba-community-health-index-javascript/README.md) | [spec](alba-community-health-index-javascript/spec/index.md) |
-| Kotlin | [`alba-community-health-index-kotlin`](alba-community-health-index-kotlin/) | [README](alba-community-health-index-kotlin/README.md) | [spec](alba-community-health-index-kotlin/spec/index.md) |
-| PHP | [`alba-community-health-index-php`](alba-community-health-index-php/) | [README](alba-community-health-index-php/README.md) | [spec](alba-community-health-index-php/spec/index.md) |
-| Python | [`alba-community-health-index-python`](alba-community-health-index-python/) | [README](alba-community-health-index-python/README.md) | [spec](alba-community-health-index-python/spec/index.md) |
-| Ruby | [`alba-community-health-index-ruby`](alba-community-health-index-ruby/) | [README](alba-community-health-index-ruby/README.md) | [spec](alba-community-health-index-ruby/spec/index.md) |
-| Rust | [`alba-community-health-index-rust`](alba-community-health-index-rust/) | [README](alba-community-health-index-rust/README.md) | [spec](alba-community-health-index-rust/spec/index.md) |
-| Swift | [`alba-community-health-index-swift`](alba-community-health-index-swift/) | [README](alba-community-health-index-swift/README.md) | [spec](alba-community-health-index-swift/spec/index.md) |
-| TypeScript | [`alba-community-health-index-typescript`](alba-community-health-index-typescript/) | [README](alba-community-health-index-typescript/README.md) | [spec](alba-community-health-index-typescript/spec/index.md) |
-| Zig | [`alba-community-health-index-zig`](alba-community-health-index-zig/) | [README](alba-community-health-index-zig/README.md) | [spec](alba-community-health-index-zig/spec/index.md) |
+| C | [`implementations/c/`](implementations/c/) | [README](implementations/c/README.md) | [spec](implementations/c/spec/index.md) |
+| C++ | [`implementations/cpp/`](implementations/cpp/) | [README](implementations/cpp/README.md) | [spec](implementations/cpp/spec/index.md) |
+| C# | [`implementations/csharp/`](implementations/csharp/) | [README](implementations/csharp/README.md) | [spec](implementations/csharp/spec/index.md) |
+| Elixir | [`implementations/elixir/`](implementations/elixir/) | [README](implementations/elixir/README.md) | [spec](implementations/elixir/spec/index.md) |
+| Go | [`implementations/go/`](implementations/go/) | [README](implementations/go/README.md) | [spec](implementations/go/spec/index.md) |
+| Java | [`implementations/java/`](implementations/java/) | [README](implementations/java/README.md) | [spec](implementations/java/spec/index.md) |
+| JavaScript | [`implementations/javascript/`](implementations/javascript/) | [README](implementations/javascript/README.md) | [spec](implementations/javascript/spec/index.md) |
+| Kotlin | [`implementations/kotlin/`](implementations/kotlin/) | [README](implementations/kotlin/README.md) | [spec](implementations/kotlin/spec/index.md) |
+| PHP | [`implementations/php/`](implementations/php/) | [README](implementations/php/README.md) | [spec](implementations/php/spec/index.md) |
+| Python | [`implementations/python/`](implementations/python/) | [README](implementations/python/README.md) | [spec](implementations/python/spec/index.md) |
+| Ruby | [`implementations/ruby/`](implementations/ruby/) | [README](implementations/ruby/README.md) | [spec](implementations/ruby/spec/index.md) |
+| Rust | [`implementations/rust/`](implementations/rust/) | [README](implementations/rust/README.md) | [spec](implementations/rust/spec/index.md) |
+| Swift | [`implementations/swift/`](implementations/swift/) | [README](implementations/swift/README.md) | [spec](implementations/swift/spec/index.md) |
+| TypeScript | [`implementations/typescript/`](implementations/typescript/) | [README](implementations/typescript/README.md) | [spec](implementations/typescript/spec/index.md) |
+| Zig | [`implementations/zig/`](implementations/zig/) | [README](implementations/zig/README.md) | [spec](implementations/zig/spec/index.md) |
+
+## Repository and ownership
+
+This is the repository [`publicprojects-io/alba-community-health-index`](https://github.com/publicprojects-io/alba-community-health-index),
+administered by the `publicprojects-io/alba-community-health-index-maintainers` team. Its hand-written inputs are `identifier.toml` (names,
+description, references and worked vectors) and `defs/` (the validator in each language and the
+specification's algorithm fragment); everything else is generated from them by the shared
+generator in [`publicprojects-io/identifiers`](https://github.com/publicprojects-io/identifiers).
+Change the inputs, regenerate, and every package and the specification change together.
 
 ## Privacy and security
 
@@ -65,4 +74,4 @@ store, or transmit input, and their errors carry no part of the rejected value.
 
 ## License
 
-MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](../LICENSE.md).
+MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](LICENSE.md).

@@ -111,11 +111,11 @@ __ARMS__
 
 def run(crates, work, root):
     work.mkdir(parents=True, exist_ok=True)
-    present = [c for c in crates if (root / c / f"{c}-c").exists()]
+    present = [c for c in crates if (root / c / "implementations" / "c").exists()]
     includes, arms, sources, flags = [], [], [], []
     for c in present:
         lib = c.replace("-", "_")
-        pkg = root / c / f"{c}-c"
+        pkg = root / c / "implementations" / "c"
         includes.append(f'#include "{pkg}/include/{lib}.h"')
         arms.append(f'        else if (strcmp(krate, "{c}") == 0) {{\n'
                     f'            result = (int){lib}_validate_n(input, length);\n'

@@ -1,0 +1,33 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "indonesia-nomor-induk-kependudukan"
+crate = "indonesia-nomor-induk-kependudukan"
+owner_team = "publicprojects-io/indonesia-nomor-induk-kependudukan-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+    ["3171010110800001", "ok"],
+    ["3171015110800001", "ok"],
+    ["3171013110800001", "ok"],
+    ["3171011113800001", "date"],
+    ["317101011080000", "length"],
+]
+
+[country]
+name = "Indonesia"
+name_en = "Indonesia"
+iso = "ID"
+
+[identifier]
+name = "Nomor Induk Kependudukan (NIK)"
+name_en = "Population Identification Number (NIK)"
+reference_title = "Nomor Induk Kependudukan"
+reference_url = "https://en.wikipedia.org/wiki/National_identification_number#Indonesia"
+description = "Sixteen digits in the form PPKKCC-DDMMYY-NNNN: the first six digits encode province, regency/city, and sub-district of first registration; the next six encode date of birth (with 40 added to the day-of-month digits for a female holder, e.g. day 10 becomes 50); the final four digits are a sequence number disambiguating same-day-same-subdistrict registrations. No published check digit."
+where_found = "Printed on the Kartu Tanda Penduduk (KTP) national ID card, and required to enrol in BPJS Kesehatan, Indonesia's national government health-insurance body."
+format = "Sixteen digits in the form PPKKCC-DDMMYY-NNNN: the first six digits encode province, regency/city, and sub-district of first registration; the next six encode date of birth (with 40 added to the day-of-month digits for a female holder, e.g. day 10 becomes 50); the final four digits are a sequence number disambiguating same-day-same-subdistrict registrations. No published check digit."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "validated"
+detail = "validateIndonesiaNomorIndukKependudukan"

@@ -29,9 +29,9 @@ issued or belongs to a particular person.
 
 ## Specification
 
-- [Language-neutral specification](../specifications/norge-fodselsnummer-with-specifications/spec/index.md)
-- [Algorithm (pseudocode)](../specifications/norge-fodselsnummer-with-specifications/spec/algorithm.md)
-- [Test vectors (JSON)](../specifications/norge-fodselsnummer-with-specifications/test-vectors.json)
+- [Language-neutral specification](specifications/spec/index.md)
+- [Algorithm (pseudocode)](specifications/spec/algorithm.md)
+- [Test vectors (JSON)](specifications/test-vectors.json)
 - [National identification number — Norway](https://en.wikipedia.org/wiki/National_identification_number#Norway)
 
 ## Implementations
@@ -41,21 +41,30 @@ crate on every input:
 
 | Language | Package | Documentation | Package spec |
 |---|---|---|---|
-| C | [`norge-fodselsnummer-c`](norge-fodselsnummer-c/) | [README](norge-fodselsnummer-c/README.md) | [spec](norge-fodselsnummer-c/spec/index.md) |
-| C++ | [`norge-fodselsnummer-cpp`](norge-fodselsnummer-cpp/) | [README](norge-fodselsnummer-cpp/README.md) | [spec](norge-fodselsnummer-cpp/spec/index.md) |
-| C# | [`norge-fodselsnummer-csharp`](norge-fodselsnummer-csharp/) | [README](norge-fodselsnummer-csharp/README.md) | [spec](norge-fodselsnummer-csharp/spec/index.md) |
-| Elixir | [`norge-fodselsnummer-elixir`](norge-fodselsnummer-elixir/) | [README](norge-fodselsnummer-elixir/README.md) | [spec](norge-fodselsnummer-elixir/spec/index.md) |
-| Go | [`norge-fodselsnummer-go`](norge-fodselsnummer-go/) | [README](norge-fodselsnummer-go/README.md) | [spec](norge-fodselsnummer-go/spec/index.md) |
-| Java | [`norge-fodselsnummer-java`](norge-fodselsnummer-java/) | [README](norge-fodselsnummer-java/README.md) | [spec](norge-fodselsnummer-java/spec/index.md) |
-| JavaScript | [`norge-fodselsnummer-javascript`](norge-fodselsnummer-javascript/) | [README](norge-fodselsnummer-javascript/README.md) | [spec](norge-fodselsnummer-javascript/spec/index.md) |
-| Kotlin | [`norge-fodselsnummer-kotlin`](norge-fodselsnummer-kotlin/) | [README](norge-fodselsnummer-kotlin/README.md) | [spec](norge-fodselsnummer-kotlin/spec/index.md) |
-| PHP | [`norge-fodselsnummer-php`](norge-fodselsnummer-php/) | [README](norge-fodselsnummer-php/README.md) | [spec](norge-fodselsnummer-php/spec/index.md) |
-| Python | [`norge-fodselsnummer-python`](norge-fodselsnummer-python/) | [README](norge-fodselsnummer-python/README.md) | [spec](norge-fodselsnummer-python/spec/index.md) |
-| Ruby | [`norge-fodselsnummer-ruby`](norge-fodselsnummer-ruby/) | [README](norge-fodselsnummer-ruby/README.md) | [spec](norge-fodselsnummer-ruby/spec/index.md) |
-| Rust | [`norge-fodselsnummer-rust`](norge-fodselsnummer-rust/) | [README](norge-fodselsnummer-rust/README.md) | [spec](norge-fodselsnummer-rust/spec/index.md) |
-| Swift | [`norge-fodselsnummer-swift`](norge-fodselsnummer-swift/) | [README](norge-fodselsnummer-swift/README.md) | [spec](norge-fodselsnummer-swift/spec/index.md) |
-| TypeScript | [`norge-fodselsnummer-typescript`](norge-fodselsnummer-typescript/) | [README](norge-fodselsnummer-typescript/README.md) | [spec](norge-fodselsnummer-typescript/spec/index.md) |
-| Zig | [`norge-fodselsnummer-zig`](norge-fodselsnummer-zig/) | [README](norge-fodselsnummer-zig/README.md) | [spec](norge-fodselsnummer-zig/spec/index.md) |
+| C | [`implementations/c/`](implementations/c/) | [README](implementations/c/README.md) | [spec](implementations/c/spec/index.md) |
+| C++ | [`implementations/cpp/`](implementations/cpp/) | [README](implementations/cpp/README.md) | [spec](implementations/cpp/spec/index.md) |
+| C# | [`implementations/csharp/`](implementations/csharp/) | [README](implementations/csharp/README.md) | [spec](implementations/csharp/spec/index.md) |
+| Elixir | [`implementations/elixir/`](implementations/elixir/) | [README](implementations/elixir/README.md) | [spec](implementations/elixir/spec/index.md) |
+| Go | [`implementations/go/`](implementations/go/) | [README](implementations/go/README.md) | [spec](implementations/go/spec/index.md) |
+| Java | [`implementations/java/`](implementations/java/) | [README](implementations/java/README.md) | [spec](implementations/java/spec/index.md) |
+| JavaScript | [`implementations/javascript/`](implementations/javascript/) | [README](implementations/javascript/README.md) | [spec](implementations/javascript/spec/index.md) |
+| Kotlin | [`implementations/kotlin/`](implementations/kotlin/) | [README](implementations/kotlin/README.md) | [spec](implementations/kotlin/spec/index.md) |
+| PHP | [`implementations/php/`](implementations/php/) | [README](implementations/php/README.md) | [spec](implementations/php/spec/index.md) |
+| Python | [`implementations/python/`](implementations/python/) | [README](implementations/python/README.md) | [spec](implementations/python/spec/index.md) |
+| Ruby | [`implementations/ruby/`](implementations/ruby/) | [README](implementations/ruby/README.md) | [spec](implementations/ruby/spec/index.md) |
+| Rust | [`implementations/rust/`](implementations/rust/) | [README](implementations/rust/README.md) | [spec](implementations/rust/spec/index.md) |
+| Swift | [`implementations/swift/`](implementations/swift/) | [README](implementations/swift/README.md) | [spec](implementations/swift/spec/index.md) |
+| TypeScript | [`implementations/typescript/`](implementations/typescript/) | [README](implementations/typescript/README.md) | [spec](implementations/typescript/spec/index.md) |
+| Zig | [`implementations/zig/`](implementations/zig/) | [README](implementations/zig/README.md) | [spec](implementations/zig/spec/index.md) |
+
+## Repository and ownership
+
+This is the repository [`publicprojects-io/norge-fodselsnummer`](https://github.com/publicprojects-io/norge-fodselsnummer),
+administered by the `publicprojects-io/norge-fodselsnummer-maintainers` team. Its hand-written inputs are `identifier.toml` (names,
+description, references and worked vectors) and `defs/` (the validator in each language and the
+specification's algorithm fragment); everything else is generated from them by the shared
+generator in [`publicprojects-io/identifiers`](https://github.com/publicprojects-io/identifiers).
+Change the inputs, regenerate, and every package and the specification change together.
 
 ## Privacy and security
 
@@ -65,4 +74,4 @@ store, or transmit input, and their errors carry no part of the rejected value.
 
 ## License
 
-MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](../LICENSE.md).
+MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](LICENSE.md).

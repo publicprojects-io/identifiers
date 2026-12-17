@@ -29,9 +29,9 @@ issued or belongs to a particular person.
 
 ## Specification
 
-- [Language-neutral specification](../specifications/viet-nam-can-cuoc-cong-dan-with-specifications/spec/index.md)
-- [Algorithm (pseudocode)](../specifications/viet-nam-can-cuoc-cong-dan-with-specifications/spec/algorithm.md)
-- [Test vectors (JSON)](../specifications/viet-nam-can-cuoc-cong-dan-with-specifications/test-vectors.json)
+- [Language-neutral specification](specifications/spec/index.md)
+- [Algorithm (pseudocode)](specifications/spec/algorithm.md)
+- [Test vectors (JSON)](specifications/test-vectors.json)
 - [Vietnamese identity card](https://en.wikipedia.org/wiki/Vietnamese_identity_card)
 
 ## Implementations
@@ -41,21 +41,30 @@ crate on every input:
 
 | Language | Package | Documentation | Package spec |
 |---|---|---|---|
-| C | [`viet-nam-can-cuoc-cong-dan-c`](viet-nam-can-cuoc-cong-dan-c/) | [README](viet-nam-can-cuoc-cong-dan-c/README.md) | [spec](viet-nam-can-cuoc-cong-dan-c/spec/index.md) |
-| C++ | [`viet-nam-can-cuoc-cong-dan-cpp`](viet-nam-can-cuoc-cong-dan-cpp/) | [README](viet-nam-can-cuoc-cong-dan-cpp/README.md) | [spec](viet-nam-can-cuoc-cong-dan-cpp/spec/index.md) |
-| C# | [`viet-nam-can-cuoc-cong-dan-csharp`](viet-nam-can-cuoc-cong-dan-csharp/) | [README](viet-nam-can-cuoc-cong-dan-csharp/README.md) | [spec](viet-nam-can-cuoc-cong-dan-csharp/spec/index.md) |
-| Elixir | [`viet-nam-can-cuoc-cong-dan-elixir`](viet-nam-can-cuoc-cong-dan-elixir/) | [README](viet-nam-can-cuoc-cong-dan-elixir/README.md) | [spec](viet-nam-can-cuoc-cong-dan-elixir/spec/index.md) |
-| Go | [`viet-nam-can-cuoc-cong-dan-go`](viet-nam-can-cuoc-cong-dan-go/) | [README](viet-nam-can-cuoc-cong-dan-go/README.md) | [spec](viet-nam-can-cuoc-cong-dan-go/spec/index.md) |
-| Java | [`viet-nam-can-cuoc-cong-dan-java`](viet-nam-can-cuoc-cong-dan-java/) | [README](viet-nam-can-cuoc-cong-dan-java/README.md) | [spec](viet-nam-can-cuoc-cong-dan-java/spec/index.md) |
-| JavaScript | [`viet-nam-can-cuoc-cong-dan-javascript`](viet-nam-can-cuoc-cong-dan-javascript/) | [README](viet-nam-can-cuoc-cong-dan-javascript/README.md) | [spec](viet-nam-can-cuoc-cong-dan-javascript/spec/index.md) |
-| Kotlin | [`viet-nam-can-cuoc-cong-dan-kotlin`](viet-nam-can-cuoc-cong-dan-kotlin/) | [README](viet-nam-can-cuoc-cong-dan-kotlin/README.md) | [spec](viet-nam-can-cuoc-cong-dan-kotlin/spec/index.md) |
-| PHP | [`viet-nam-can-cuoc-cong-dan-php`](viet-nam-can-cuoc-cong-dan-php/) | [README](viet-nam-can-cuoc-cong-dan-php/README.md) | [spec](viet-nam-can-cuoc-cong-dan-php/spec/index.md) |
-| Python | [`viet-nam-can-cuoc-cong-dan-python`](viet-nam-can-cuoc-cong-dan-python/) | [README](viet-nam-can-cuoc-cong-dan-python/README.md) | [spec](viet-nam-can-cuoc-cong-dan-python/spec/index.md) |
-| Ruby | [`viet-nam-can-cuoc-cong-dan-ruby`](viet-nam-can-cuoc-cong-dan-ruby/) | [README](viet-nam-can-cuoc-cong-dan-ruby/README.md) | [spec](viet-nam-can-cuoc-cong-dan-ruby/spec/index.md) |
-| Rust | [`viet-nam-can-cuoc-cong-dan-rust`](viet-nam-can-cuoc-cong-dan-rust/) | [README](viet-nam-can-cuoc-cong-dan-rust/README.md) | [spec](viet-nam-can-cuoc-cong-dan-rust/spec/index.md) |
-| Swift | [`viet-nam-can-cuoc-cong-dan-swift`](viet-nam-can-cuoc-cong-dan-swift/) | [README](viet-nam-can-cuoc-cong-dan-swift/README.md) | [spec](viet-nam-can-cuoc-cong-dan-swift/spec/index.md) |
-| TypeScript | [`viet-nam-can-cuoc-cong-dan-typescript`](viet-nam-can-cuoc-cong-dan-typescript/) | [README](viet-nam-can-cuoc-cong-dan-typescript/README.md) | [spec](viet-nam-can-cuoc-cong-dan-typescript/spec/index.md) |
-| Zig | [`viet-nam-can-cuoc-cong-dan-zig`](viet-nam-can-cuoc-cong-dan-zig/) | [README](viet-nam-can-cuoc-cong-dan-zig/README.md) | [spec](viet-nam-can-cuoc-cong-dan-zig/spec/index.md) |
+| C | [`implementations/c/`](implementations/c/) | [README](implementations/c/README.md) | [spec](implementations/c/spec/index.md) |
+| C++ | [`implementations/cpp/`](implementations/cpp/) | [README](implementations/cpp/README.md) | [spec](implementations/cpp/spec/index.md) |
+| C# | [`implementations/csharp/`](implementations/csharp/) | [README](implementations/csharp/README.md) | [spec](implementations/csharp/spec/index.md) |
+| Elixir | [`implementations/elixir/`](implementations/elixir/) | [README](implementations/elixir/README.md) | [spec](implementations/elixir/spec/index.md) |
+| Go | [`implementations/go/`](implementations/go/) | [README](implementations/go/README.md) | [spec](implementations/go/spec/index.md) |
+| Java | [`implementations/java/`](implementations/java/) | [README](implementations/java/README.md) | [spec](implementations/java/spec/index.md) |
+| JavaScript | [`implementations/javascript/`](implementations/javascript/) | [README](implementations/javascript/README.md) | [spec](implementations/javascript/spec/index.md) |
+| Kotlin | [`implementations/kotlin/`](implementations/kotlin/) | [README](implementations/kotlin/README.md) | [spec](implementations/kotlin/spec/index.md) |
+| PHP | [`implementations/php/`](implementations/php/) | [README](implementations/php/README.md) | [spec](implementations/php/spec/index.md) |
+| Python | [`implementations/python/`](implementations/python/) | [README](implementations/python/README.md) | [spec](implementations/python/spec/index.md) |
+| Ruby | [`implementations/ruby/`](implementations/ruby/) | [README](implementations/ruby/README.md) | [spec](implementations/ruby/spec/index.md) |
+| Rust | [`implementations/rust/`](implementations/rust/) | [README](implementations/rust/README.md) | [spec](implementations/rust/spec/index.md) |
+| Swift | [`implementations/swift/`](implementations/swift/) | [README](implementations/swift/README.md) | [spec](implementations/swift/spec/index.md) |
+| TypeScript | [`implementations/typescript/`](implementations/typescript/) | [README](implementations/typescript/README.md) | [spec](implementations/typescript/spec/index.md) |
+| Zig | [`implementations/zig/`](implementations/zig/) | [README](implementations/zig/README.md) | [spec](implementations/zig/spec/index.md) |
+
+## Repository and ownership
+
+This is the repository [`publicprojects-io/viet-nam-can-cuoc-cong-dan`](https://github.com/publicprojects-io/viet-nam-can-cuoc-cong-dan),
+administered by the `publicprojects-io/viet-nam-can-cuoc-cong-dan-maintainers` team. Its hand-written inputs are `identifier.toml` (names,
+description, references and worked vectors) and `defs/` (the validator in each language and the
+specification's algorithm fragment); everything else is generated from them by the shared
+generator in [`publicprojects-io/identifiers`](https://github.com/publicprojects-io/identifiers).
+Change the inputs, regenerate, and every package and the specification change together.
 
 ## Privacy and security
 
@@ -65,4 +74,4 @@ store, or transmit input, and their errors carry no part of the rejected value.
 
 ## License
 
-MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](../LICENSE.md).
+MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](LICENSE.md).

@@ -1,0 +1,34 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "ecuador-cedula-de-identidad"
+crate = "ecuador-cedula-de-identidad"
+owner_team = "publicprojects-io/ecuador-cedula-de-identidad-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+    ["1710034065", "ok"],
+    ["1710034066", "checksum"],
+    ["9910034065", "structure"],
+    ["1760034065", "structure"],
+    ["171003406", "length"],
+    ["171003406x", "characters"],
+]
+
+[country]
+name = "Ecuador"
+name_en = "Ecuador"
+iso = "EC"
+
+[identifier]
+name = "Cédula de Identidad"
+name_en = "Identity Card Number"
+reference_title = "Cédula de identidad"
+reference_url = "https://en.wikipedia.org/wiki/C%C3%A9dula_de_identidad"
+description = "Ten digits: a two-digit province code (01 to 24, or 30 for those born abroad), a third digit below 6 for a natural person, six more digits, and a check digit. The first nine digits are multiplied alternately by 2 and 1 (starting with 2), subtracting 9 from any product above 9, and the check digit brings the sum to the next multiple of 10."
+where_found = "Printed on the Cédula de Identidad issued by the Registro Civil, and asked for by the IESS social-security institute, banks and government services."
+format = "Ten digits: a two-digit province code (01 to 24, or 30 for those born abroad), a third digit below 6 for a natural person, six more digits, and a check digit. The first nine digits are multiplied alternately by 2 and 1 (starting with 2), subtracting 9 from any product above 9, and the check digit brings the sum to the next multiple of 10."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "validated"
+detail = "validateEcuadorCedulaDeIdentidad"

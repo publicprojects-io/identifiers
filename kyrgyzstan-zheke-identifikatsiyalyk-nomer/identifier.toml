@@ -1,0 +1,28 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "kyrgyzstan-zheke-identifikatsiyalyk-nomer"
+crate = "kyrgyzstan-zheke-identifikatsiyalyk-nomer"
+owner_team = "publicprojects-io/kyrgyzstan-zheke-identifikatsiyalyk-nomer-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+]
+
+[country]
+name = "Кыргызстан (Kyrgyzstan)"
+name_en = "Kyrgyzstan"
+iso = "KG"
+
+[identifier]
+name = "Жеке идентификациялык номер / Персональный идентификационный номер (ПИН)"
+name_en = "Personal Identification Number (PIN)"
+reference_title = "National identification number"
+reference_url = "https://en.wikipedia.org/wiki/National_identification_number"
+description = "Fourteen digits: a sex digit (1 female, 2 male), the date of birth as DDMMYYYY, a registration sign, a three-digit serial and a check digit whose algorithm is not published. The same number is the individual's tax number (INN)."
+where_found = "Printed on the Kyrgyz identity card and passport, and on birth certificates; used as the tax number on tax and social-insurance documents."
+format = "Fourteen digits: a sex digit (1 female, 2 male), the date of birth as DDMMYYYY, a registration sign, a three-digit serial and a check digit whose algorithm is not published. The same number is the individual's tax number (INN)."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "open"
+detail = "no validator yet (research-candidate-identifiers.md)"

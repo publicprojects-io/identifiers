@@ -29,9 +29,9 @@ issued or belongs to a particular person.
 
 ## Specification
 
-- [Language-neutral specification](../specifications/schweiz-ahv-nummer-with-specifications/spec/index.md)
-- [Algorithm (pseudocode)](../specifications/schweiz-ahv-nummer-with-specifications/spec/algorithm.md)
-- [Test vectors (JSON)](../specifications/schweiz-ahv-nummer-with-specifications/test-vectors.json)
+- [Language-neutral specification](specifications/spec/index.md)
+- [Algorithm (pseudocode)](specifications/spec/algorithm.md)
+- [Test vectors (JSON)](specifications/test-vectors.json)
 - [Data codes for Switzerland#Social security number](https://en.wikipedia.org/wiki/Data_codes_for_Switzerland)
 
 ## Implementations
@@ -41,21 +41,30 @@ crate on every input:
 
 | Language | Package | Documentation | Package spec |
 |---|---|---|---|
-| C | [`schweiz-ahv-nummer-c`](schweiz-ahv-nummer-c/) | [README](schweiz-ahv-nummer-c/README.md) | [spec](schweiz-ahv-nummer-c/spec/index.md) |
-| C++ | [`schweiz-ahv-nummer-cpp`](schweiz-ahv-nummer-cpp/) | [README](schweiz-ahv-nummer-cpp/README.md) | [spec](schweiz-ahv-nummer-cpp/spec/index.md) |
-| C# | [`schweiz-ahv-nummer-csharp`](schweiz-ahv-nummer-csharp/) | [README](schweiz-ahv-nummer-csharp/README.md) | [spec](schweiz-ahv-nummer-csharp/spec/index.md) |
-| Elixir | [`schweiz-ahv-nummer-elixir`](schweiz-ahv-nummer-elixir/) | [README](schweiz-ahv-nummer-elixir/README.md) | [spec](schweiz-ahv-nummer-elixir/spec/index.md) |
-| Go | [`schweiz-ahv-nummer-go`](schweiz-ahv-nummer-go/) | [README](schweiz-ahv-nummer-go/README.md) | [spec](schweiz-ahv-nummer-go/spec/index.md) |
-| Java | [`schweiz-ahv-nummer-java`](schweiz-ahv-nummer-java/) | [README](schweiz-ahv-nummer-java/README.md) | [spec](schweiz-ahv-nummer-java/spec/index.md) |
-| JavaScript | [`schweiz-ahv-nummer-javascript`](schweiz-ahv-nummer-javascript/) | [README](schweiz-ahv-nummer-javascript/README.md) | [spec](schweiz-ahv-nummer-javascript/spec/index.md) |
-| Kotlin | [`schweiz-ahv-nummer-kotlin`](schweiz-ahv-nummer-kotlin/) | [README](schweiz-ahv-nummer-kotlin/README.md) | [spec](schweiz-ahv-nummer-kotlin/spec/index.md) |
-| PHP | [`schweiz-ahv-nummer-php`](schweiz-ahv-nummer-php/) | [README](schweiz-ahv-nummer-php/README.md) | [spec](schweiz-ahv-nummer-php/spec/index.md) |
-| Python | [`schweiz-ahv-nummer-python`](schweiz-ahv-nummer-python/) | [README](schweiz-ahv-nummer-python/README.md) | [spec](schweiz-ahv-nummer-python/spec/index.md) |
-| Ruby | [`schweiz-ahv-nummer-ruby`](schweiz-ahv-nummer-ruby/) | [README](schweiz-ahv-nummer-ruby/README.md) | [spec](schweiz-ahv-nummer-ruby/spec/index.md) |
-| Rust | [`schweiz-ahv-nummer-rust`](schweiz-ahv-nummer-rust/) | [README](schweiz-ahv-nummer-rust/README.md) | [spec](schweiz-ahv-nummer-rust/spec/index.md) |
-| Swift | [`schweiz-ahv-nummer-swift`](schweiz-ahv-nummer-swift/) | [README](schweiz-ahv-nummer-swift/README.md) | [spec](schweiz-ahv-nummer-swift/spec/index.md) |
-| TypeScript | [`schweiz-ahv-nummer-typescript`](schweiz-ahv-nummer-typescript/) | [README](schweiz-ahv-nummer-typescript/README.md) | [spec](schweiz-ahv-nummer-typescript/spec/index.md) |
-| Zig | [`schweiz-ahv-nummer-zig`](schweiz-ahv-nummer-zig/) | [README](schweiz-ahv-nummer-zig/README.md) | [spec](schweiz-ahv-nummer-zig/spec/index.md) |
+| C | [`implementations/c/`](implementations/c/) | [README](implementations/c/README.md) | [spec](implementations/c/spec/index.md) |
+| C++ | [`implementations/cpp/`](implementations/cpp/) | [README](implementations/cpp/README.md) | [spec](implementations/cpp/spec/index.md) |
+| C# | [`implementations/csharp/`](implementations/csharp/) | [README](implementations/csharp/README.md) | [spec](implementations/csharp/spec/index.md) |
+| Elixir | [`implementations/elixir/`](implementations/elixir/) | [README](implementations/elixir/README.md) | [spec](implementations/elixir/spec/index.md) |
+| Go | [`implementations/go/`](implementations/go/) | [README](implementations/go/README.md) | [spec](implementations/go/spec/index.md) |
+| Java | [`implementations/java/`](implementations/java/) | [README](implementations/java/README.md) | [spec](implementations/java/spec/index.md) |
+| JavaScript | [`implementations/javascript/`](implementations/javascript/) | [README](implementations/javascript/README.md) | [spec](implementations/javascript/spec/index.md) |
+| Kotlin | [`implementations/kotlin/`](implementations/kotlin/) | [README](implementations/kotlin/README.md) | [spec](implementations/kotlin/spec/index.md) |
+| PHP | [`implementations/php/`](implementations/php/) | [README](implementations/php/README.md) | [spec](implementations/php/spec/index.md) |
+| Python | [`implementations/python/`](implementations/python/) | [README](implementations/python/README.md) | [spec](implementations/python/spec/index.md) |
+| Ruby | [`implementations/ruby/`](implementations/ruby/) | [README](implementations/ruby/README.md) | [spec](implementations/ruby/spec/index.md) |
+| Rust | [`implementations/rust/`](implementations/rust/) | [README](implementations/rust/README.md) | [spec](implementations/rust/spec/index.md) |
+| Swift | [`implementations/swift/`](implementations/swift/) | [README](implementations/swift/README.md) | [spec](implementations/swift/spec/index.md) |
+| TypeScript | [`implementations/typescript/`](implementations/typescript/) | [README](implementations/typescript/README.md) | [spec](implementations/typescript/spec/index.md) |
+| Zig | [`implementations/zig/`](implementations/zig/) | [README](implementations/zig/README.md) | [spec](implementations/zig/spec/index.md) |
+
+## Repository and ownership
+
+This is the repository [`publicprojects-io/schweiz-ahv-nummer`](https://github.com/publicprojects-io/schweiz-ahv-nummer),
+administered by the `publicprojects-io/schweiz-ahv-nummer-maintainers` team. Its hand-written inputs are `identifier.toml` (names,
+description, references and worked vectors) and `defs/` (the validator in each language and the
+specification's algorithm fragment); everything else is generated from them by the shared
+generator in [`publicprojects-io/identifiers`](https://github.com/publicprojects-io/identifiers).
+Change the inputs, regenerate, and every package and the specification change together.
 
 ## Privacy and security
 
@@ -65,4 +74,4 @@ store, or transmit input, and their errors carry no part of the rejected value.
 
 ## License
 
-MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](../LICENSE.md).
+MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](LICENSE.md).

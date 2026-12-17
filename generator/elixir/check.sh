@@ -10,10 +10,10 @@ if [ "${1:-}" = "--one" ]; then
     log=$(mktemp)
     if (cd "$pkg" && mix do compile --warnings-as-errors + format --check-formatted + test --warnings-as-errors >"$log" 2>&1); then
         status=0
-        printf 'OK %s\n' "$(basename "$pkg")"
+        printf 'OK %s\n' "$pkg"
     else
         status=1
-        printf 'FAIL %s\n%s\n' "$(basename "$pkg")" "$(grep -vE "^\s*$" "$log" | head -40)"
+        printf 'FAIL %s\n%s\n' "$pkg" "$(grep -vE "^\s*$" "$log" | head -40)"
     fi
     rm -f "$log"; rm -rf "$pkg/_build"
     exit $status

@@ -29,9 +29,9 @@ issued or belongs to a particular person.
 
 ## Specification
 
-- [Language-neutral specification](../specifications/ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami-with-specifications/spec/index.md)
-- [Algorithm (pseudocode)](../specifications/ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami-with-specifications/spec/algorithm.md)
-- [Test vectors (JSON)](../specifications/ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami-with-specifications/test-vectors.json)
+- [Language-neutral specification](specifications/spec/index.md)
+- [Algorithm (pseudocode)](specifications/spec/algorithm.md)
+- [Test vectors (JSON)](specifications/test-vectors.json)
 - [Kun.uz: Where to find your PINFL](https://kun.uz/en/news/2026/01/26/how-to-find-your-pinfl)
 
 ## Implementations
@@ -41,21 +41,30 @@ crate on every input:
 
 | Language | Package | Documentation | Package spec |
 |---|---|---|---|
-| C | [`ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami-c`](ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami-c/) | [README](ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami-c/README.md) | [spec](ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami-c/spec/index.md) |
-| C++ | [`ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami-cpp`](ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami-cpp/) | [README](ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami-cpp/README.md) | [spec](ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami-cpp/spec/index.md) |
-| C# | [`ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami-csharp`](ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami-csharp/) | [README](ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami-csharp/README.md) | [spec](ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami-csharp/spec/index.md) |
-| Elixir | [`ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami-elixir`](ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami-elixir/) | [README](ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami-elixir/README.md) | [spec](ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami-elixir/spec/index.md) |
-| Go | [`ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami-go`](ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami-go/) | [README](ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami-go/README.md) | [spec](ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami-go/spec/index.md) |
-| Java | [`ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami-java`](ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami-java/) | [README](ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami-java/README.md) | [spec](ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami-java/spec/index.md) |
-| JavaScript | [`ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami-javascript`](ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami-javascript/) | [README](ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami-javascript/README.md) | [spec](ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami-javascript/spec/index.md) |
-| Kotlin | [`ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami-kotlin`](ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami-kotlin/) | [README](ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami-kotlin/README.md) | [spec](ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami-kotlin/spec/index.md) |
-| PHP | [`ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami-php`](ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami-php/) | [README](ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami-php/README.md) | [spec](ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami-php/spec/index.md) |
-| Python | [`ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami-python`](ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami-python/) | [README](ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami-python/README.md) | [spec](ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami-python/spec/index.md) |
-| Ruby | [`ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami-ruby`](ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami-ruby/) | [README](ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami-ruby/README.md) | [spec](ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami-ruby/spec/index.md) |
-| Rust | [`ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami-rust`](ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami-rust/) | [README](ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami-rust/README.md) | [spec](ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami-rust/spec/index.md) |
-| Swift | [`ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami-swift`](ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami-swift/) | [README](ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami-swift/README.md) | [spec](ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami-swift/spec/index.md) |
-| TypeScript | [`ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami-typescript`](ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami-typescript/) | [README](ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami-typescript/README.md) | [spec](ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami-typescript/spec/index.md) |
-| Zig | [`ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami-zig`](ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami-zig/) | [README](ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami-zig/README.md) | [spec](ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami-zig/spec/index.md) |
+| C | [`implementations/c/`](implementations/c/) | [README](implementations/c/README.md) | [spec](implementations/c/spec/index.md) |
+| C++ | [`implementations/cpp/`](implementations/cpp/) | [README](implementations/cpp/README.md) | [spec](implementations/cpp/spec/index.md) |
+| C# | [`implementations/csharp/`](implementations/csharp/) | [README](implementations/csharp/README.md) | [spec](implementations/csharp/spec/index.md) |
+| Elixir | [`implementations/elixir/`](implementations/elixir/) | [README](implementations/elixir/README.md) | [spec](implementations/elixir/spec/index.md) |
+| Go | [`implementations/go/`](implementations/go/) | [README](implementations/go/README.md) | [spec](implementations/go/spec/index.md) |
+| Java | [`implementations/java/`](implementations/java/) | [README](implementations/java/README.md) | [spec](implementations/java/spec/index.md) |
+| JavaScript | [`implementations/javascript/`](implementations/javascript/) | [README](implementations/javascript/README.md) | [spec](implementations/javascript/spec/index.md) |
+| Kotlin | [`implementations/kotlin/`](implementations/kotlin/) | [README](implementations/kotlin/README.md) | [spec](implementations/kotlin/spec/index.md) |
+| PHP | [`implementations/php/`](implementations/php/) | [README](implementations/php/README.md) | [spec](implementations/php/spec/index.md) |
+| Python | [`implementations/python/`](implementations/python/) | [README](implementations/python/README.md) | [spec](implementations/python/spec/index.md) |
+| Ruby | [`implementations/ruby/`](implementations/ruby/) | [README](implementations/ruby/README.md) | [spec](implementations/ruby/spec/index.md) |
+| Rust | [`implementations/rust/`](implementations/rust/) | [README](implementations/rust/README.md) | [spec](implementations/rust/spec/index.md) |
+| Swift | [`implementations/swift/`](implementations/swift/) | [README](implementations/swift/README.md) | [spec](implementations/swift/spec/index.md) |
+| TypeScript | [`implementations/typescript/`](implementations/typescript/) | [README](implementations/typescript/README.md) | [spec](implementations/typescript/spec/index.md) |
+| Zig | [`implementations/zig/`](implementations/zig/) | [README](implementations/zig/README.md) | [spec](implementations/zig/spec/index.md) |
+
+## Repository and ownership
+
+This is the repository [`publicprojects-io/ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami`](https://github.com/publicprojects-io/ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami),
+administered by the `publicprojects-io/ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami-maintainers` team. Its hand-written inputs are `identifier.toml` (names,
+description, references and worked vectors) and `defs/` (the validator in each language and the
+specification's algorithm fragment); everything else is generated from them by the shared
+generator in [`publicprojects-io/identifiers`](https://github.com/publicprojects-io/identifiers).
+Change the inputs, regenerate, and every package and the specification change together.
 
 ## Privacy and security
 
@@ -65,4 +74,4 @@ store, or transmit input, and their errors carry no part of the rejected value.
 
 ## License
 
-MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](../LICENSE.md).
+MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](LICENSE.md).

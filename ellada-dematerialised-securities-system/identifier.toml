@@ -1,0 +1,28 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "ellada-dematerialised-securities-system"
+crate = "ellada-dematerialised-securities-system"
+owner_team = "publicprojects-io/ellada-dematerialised-securities-system-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+]
+
+[country]
+name = "Ελλάδα"
+name_en = "Greece"
+iso = "GR"
+
+[identifier]
+name = "Σύστημα Άυλων Τίτλων (ΣΑΤ)"
+name_en = "Dematerialised Securities System (DSS) Investor Share Code"
+reference_title = "Central Securities Depository"
+reference_url = "https://en.wikipedia.org/wiki/Central_Securities_Depository"
+description = "Ten-digit investor identifier linked to personal details (name, identity-card number, passport number, tax registration number); the investor share is the account record held in the DSS operated by the Hellenic Central Securities Depository (ATHEXCSD)."
+where_found = "Account statements and confirmations issued by the Hellenic Central Securities Depository (ATHEXCSD) and by the investor's appointed operator (broker or bank)."
+format = "10 digits linked to the investor's personal details (name, ID number, passport number, tax registration number) and managed by the Central Securities Depository of Greece."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "open"
+detail = "no validator yet (tasks.md P43-T3)"

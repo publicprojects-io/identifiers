@@ -1,0 +1,38 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "cymru-rhif-y-gwasanaeth-iechyd-gwladol"
+crate = "cymru-rhif-y-gwasanaeth-iechyd-gwladol"
+owner_team = "publicprojects-io/cymru-rhif-y-gwasanaeth-iechyd-gwladol-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+    ["943 476 5919", "ok"],
+    ["9434765919", "ok"],
+    ["943 476 5900", "ok"],
+    ["999 999 9999", "ok"],
+    ["943 476 5918", "checksum"],
+    ["943 476 5960", "checksum"],
+    ["943 476 591", "length"],
+    ["943 476 59190", "length"],
+    ["943 476 591X", "characters"],
+    ["", "characters"],
+]
+
+[country]
+name = "Cymru"
+name_en = "Wales"
+iso = "GB-CYM"
+
+[identifier]
+name = "Rhif y Gwasanaeth Iechyd Gwladol (Rhif GIG)"
+name_en = "National Health Service (NHS) Number"
+reference_title = "NHS number"
+reference_url = "https://en.wikipedia.org/wiki/NHS_number"
+description = "Ten-digit identifier in 3-3-4 format with a Modulus-11 check digit, shared with England and the Isle of Man and issued at birth or on first registration with a GP."
+where_found = "NHS Wales medical card, GP correspondence, prescriptions, hospital appointment letters, and the NHS Wales App."
+format = "10 digits in 3-3-4 format with a Modulus-11 check digit (shared with England and the Isle of Man)."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "validated"
+detail = "validateNhsNumber"

@@ -27,7 +27,6 @@ import spec_defs as sd  # noqa: E402
 import lang_common as lc  # noqa: E402
 from lang_common import rs  # noqa: E402
 
-SUFFIX = "-with-specifications"
 FRONT_KEYS = ("title", "identifier", "version", "status")
 
 
@@ -207,13 +206,14 @@ def main(args):
     by_crate = {rs.NAME_OVERRIDES.get(s, s): s for s in rs.load_metadata()}
     def_names = lc.ts.rust_def_names()
     sections = sd.def_sections()
-    pkgs = [Path(a).resolve() for a in args]
+    pkgs = [Path(a).resolve() for a in args] or [lc.package_dir(c, "specifications") for c in by_crate]
     problems, data = {}, {}
     for pkg in pkgs:
         p = problems.setdefault(pkg, [])
-        crate = pkg.name.removesuffix(SUFFIX)
+        ident = pkg.parent / "identifier.toml"
+        crate = rs.tomllib.loads(ident.read_text(encoding="utf-8"))["crate"] if ident.is_file() else ""
         slug_ = by_crate.get(crate)
-        if not pkg.name.endswith(SUFFIX) or slug_ is None:
+        if pkg.name != "specifications" or slug_ is None:
             p.append("not a specification package of a known identifier")
             continue
         for need in ["README.md", "LICENSE.md", "LICENSES", ".gitignore", "test-vectors.json"] + [f"spec/{d}" for d, _, _ in __import__("generate_specifications").DOCS]:

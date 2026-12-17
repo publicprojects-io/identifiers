@@ -29,9 +29,9 @@ issued or belongs to a particular person.
 
 ## Specification
 
-- [Language-neutral specification](../specifications/qatar-al-raqm-al-shakhsi-with-specifications/spec/index.md)
-- [Algorithm (pseudocode)](../specifications/qatar-al-raqm-al-shakhsi-with-specifications/spec/algorithm.md)
-- [Test vectors (JSON)](../specifications/qatar-al-raqm-al-shakhsi-with-specifications/test-vectors.json)
+- [Language-neutral specification](specifications/spec/index.md)
+- [Algorithm (pseudocode)](specifications/spec/algorithm.md)
+- [Test vectors (JSON)](specifications/test-vectors.json)
 - [National identification number](https://en.wikipedia.org/wiki/National_identification_number)
 
 ## Implementations
@@ -41,21 +41,30 @@ crate on every input:
 
 | Language | Package | Documentation | Package spec |
 |---|---|---|---|
-| C | [`qatar-al-raqm-al-shakhsi-c`](qatar-al-raqm-al-shakhsi-c/) | [README](qatar-al-raqm-al-shakhsi-c/README.md) | [spec](qatar-al-raqm-al-shakhsi-c/spec/index.md) |
-| C++ | [`qatar-al-raqm-al-shakhsi-cpp`](qatar-al-raqm-al-shakhsi-cpp/) | [README](qatar-al-raqm-al-shakhsi-cpp/README.md) | [spec](qatar-al-raqm-al-shakhsi-cpp/spec/index.md) |
-| C# | [`qatar-al-raqm-al-shakhsi-csharp`](qatar-al-raqm-al-shakhsi-csharp/) | [README](qatar-al-raqm-al-shakhsi-csharp/README.md) | [spec](qatar-al-raqm-al-shakhsi-csharp/spec/index.md) |
-| Elixir | [`qatar-al-raqm-al-shakhsi-elixir`](qatar-al-raqm-al-shakhsi-elixir/) | [README](qatar-al-raqm-al-shakhsi-elixir/README.md) | [spec](qatar-al-raqm-al-shakhsi-elixir/spec/index.md) |
-| Go | [`qatar-al-raqm-al-shakhsi-go`](qatar-al-raqm-al-shakhsi-go/) | [README](qatar-al-raqm-al-shakhsi-go/README.md) | [spec](qatar-al-raqm-al-shakhsi-go/spec/index.md) |
-| Java | [`qatar-al-raqm-al-shakhsi-java`](qatar-al-raqm-al-shakhsi-java/) | [README](qatar-al-raqm-al-shakhsi-java/README.md) | [spec](qatar-al-raqm-al-shakhsi-java/spec/index.md) |
-| JavaScript | [`qatar-al-raqm-al-shakhsi-javascript`](qatar-al-raqm-al-shakhsi-javascript/) | [README](qatar-al-raqm-al-shakhsi-javascript/README.md) | [spec](qatar-al-raqm-al-shakhsi-javascript/spec/index.md) |
-| Kotlin | [`qatar-al-raqm-al-shakhsi-kotlin`](qatar-al-raqm-al-shakhsi-kotlin/) | [README](qatar-al-raqm-al-shakhsi-kotlin/README.md) | [spec](qatar-al-raqm-al-shakhsi-kotlin/spec/index.md) |
-| PHP | [`qatar-al-raqm-al-shakhsi-php`](qatar-al-raqm-al-shakhsi-php/) | [README](qatar-al-raqm-al-shakhsi-php/README.md) | [spec](qatar-al-raqm-al-shakhsi-php/spec/index.md) |
-| Python | [`qatar-al-raqm-al-shakhsi-python`](qatar-al-raqm-al-shakhsi-python/) | [README](qatar-al-raqm-al-shakhsi-python/README.md) | [spec](qatar-al-raqm-al-shakhsi-python/spec/index.md) |
-| Ruby | [`qatar-al-raqm-al-shakhsi-ruby`](qatar-al-raqm-al-shakhsi-ruby/) | [README](qatar-al-raqm-al-shakhsi-ruby/README.md) | [spec](qatar-al-raqm-al-shakhsi-ruby/spec/index.md) |
-| Rust | [`qatar-al-raqm-al-shakhsi-rust`](qatar-al-raqm-al-shakhsi-rust/) | [README](qatar-al-raqm-al-shakhsi-rust/README.md) | [spec](qatar-al-raqm-al-shakhsi-rust/spec/index.md) |
-| Swift | [`qatar-al-raqm-al-shakhsi-swift`](qatar-al-raqm-al-shakhsi-swift/) | [README](qatar-al-raqm-al-shakhsi-swift/README.md) | [spec](qatar-al-raqm-al-shakhsi-swift/spec/index.md) |
-| TypeScript | [`qatar-al-raqm-al-shakhsi-typescript`](qatar-al-raqm-al-shakhsi-typescript/) | [README](qatar-al-raqm-al-shakhsi-typescript/README.md) | [spec](qatar-al-raqm-al-shakhsi-typescript/spec/index.md) |
-| Zig | [`qatar-al-raqm-al-shakhsi-zig`](qatar-al-raqm-al-shakhsi-zig/) | [README](qatar-al-raqm-al-shakhsi-zig/README.md) | [spec](qatar-al-raqm-al-shakhsi-zig/spec/index.md) |
+| C | [`implementations/c/`](implementations/c/) | [README](implementations/c/README.md) | [spec](implementations/c/spec/index.md) |
+| C++ | [`implementations/cpp/`](implementations/cpp/) | [README](implementations/cpp/README.md) | [spec](implementations/cpp/spec/index.md) |
+| C# | [`implementations/csharp/`](implementations/csharp/) | [README](implementations/csharp/README.md) | [spec](implementations/csharp/spec/index.md) |
+| Elixir | [`implementations/elixir/`](implementations/elixir/) | [README](implementations/elixir/README.md) | [spec](implementations/elixir/spec/index.md) |
+| Go | [`implementations/go/`](implementations/go/) | [README](implementations/go/README.md) | [spec](implementations/go/spec/index.md) |
+| Java | [`implementations/java/`](implementations/java/) | [README](implementations/java/README.md) | [spec](implementations/java/spec/index.md) |
+| JavaScript | [`implementations/javascript/`](implementations/javascript/) | [README](implementations/javascript/README.md) | [spec](implementations/javascript/spec/index.md) |
+| Kotlin | [`implementations/kotlin/`](implementations/kotlin/) | [README](implementations/kotlin/README.md) | [spec](implementations/kotlin/spec/index.md) |
+| PHP | [`implementations/php/`](implementations/php/) | [README](implementations/php/README.md) | [spec](implementations/php/spec/index.md) |
+| Python | [`implementations/python/`](implementations/python/) | [README](implementations/python/README.md) | [spec](implementations/python/spec/index.md) |
+| Ruby | [`implementations/ruby/`](implementations/ruby/) | [README](implementations/ruby/README.md) | [spec](implementations/ruby/spec/index.md) |
+| Rust | [`implementations/rust/`](implementations/rust/) | [README](implementations/rust/README.md) | [spec](implementations/rust/spec/index.md) |
+| Swift | [`implementations/swift/`](implementations/swift/) | [README](implementations/swift/README.md) | [spec](implementations/swift/spec/index.md) |
+| TypeScript | [`implementations/typescript/`](implementations/typescript/) | [README](implementations/typescript/README.md) | [spec](implementations/typescript/spec/index.md) |
+| Zig | [`implementations/zig/`](implementations/zig/) | [README](implementations/zig/README.md) | [spec](implementations/zig/spec/index.md) |
+
+## Repository and ownership
+
+This is the repository [`publicprojects-io/qatar-al-raqm-al-shakhsi`](https://github.com/publicprojects-io/qatar-al-raqm-al-shakhsi),
+administered by the `publicprojects-io/qatar-al-raqm-al-shakhsi-maintainers` team. Its hand-written inputs are `identifier.toml` (names,
+description, references and worked vectors) and `defs/` (the validator in each language and the
+specification's algorithm fragment); everything else is generated from them by the shared
+generator in [`publicprojects-io/identifiers`](https://github.com/publicprojects-io/identifiers).
+Change the inputs, regenerate, and every package and the specification change together.
 
 ## Privacy and security
 
@@ -65,4 +74,4 @@ store, or transmit input, and their errors carry no part of the rejected value.
 
 ## License
 
-MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](../LICENSE.md).
+MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](LICENSE.md).

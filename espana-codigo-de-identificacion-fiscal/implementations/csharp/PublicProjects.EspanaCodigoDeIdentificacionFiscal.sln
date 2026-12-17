@@ -1,0 +1,31 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PublicProjects.EspanaCodigoDeIdentificacionFiscal", "src\PublicProjects.EspanaCodigoDeIdentificacionFiscal\PublicProjects.EspanaCodigoDeIdentificacionFiscal.csproj", "{86E2FD87-A543-5C2B-85FC-A0B814693DC7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PublicProjects.EspanaCodigoDeIdentificacionFiscal.Tests", "tests\PublicProjects.EspanaCodigoDeIdentificacionFiscal.Tests\PublicProjects.EspanaCodigoDeIdentificacionFiscal.Tests.csproj", "{8E30EEF8-E535-52B0-B806-618F870E7656}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{86E2FD87-A543-5C2B-85FC-A0B814693DC7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{86E2FD87-A543-5C2B-85FC-A0B814693DC7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{86E2FD87-A543-5C2B-85FC-A0B814693DC7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{86E2FD87-A543-5C2B-85FC-A0B814693DC7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8E30EEF8-E535-52B0-B806-618F870E7656}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8E30EEF8-E535-52B0-B806-618F870E7656}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8E30EEF8-E535-52B0-B806-618F870E7656}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8E30EEF8-E535-52B0-B806-618F870E7656}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6F3163F3-4898-57BA-B08F-B69E735DB687}
+	EndGlobalSection
+EndGlobal

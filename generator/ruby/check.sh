@@ -18,10 +18,10 @@ if [ "${1:-}" = "--one" ]; then
         && gem build --quiet ./*.gemspec >>"$log" 2>&1 \
         && ! grep -q 'WARNING' "$log"); then
         status=0
-        printf 'OK %s\n' "$(basename "$pkg")"
+        printf 'OK %s\n' "$pkg"
     else
         status=1
-        printf 'FAIL %s\n%s\n' "$(basename "$pkg")" "$(grep -v '^Syntax OK$' "$log" | head -40)"
+        printf 'FAIL %s\n%s\n' "$pkg" "$(grep -v '^Syntax OK$' "$log" | head -40)"
     fi
     rm -f "$log" "$pkg"/*.gem
     rm -rf "$pkg/pkg" "$pkg/.yardoc" "$pkg/doc"

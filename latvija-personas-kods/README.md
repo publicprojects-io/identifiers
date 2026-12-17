@@ -29,9 +29,9 @@ issued or belongs to a particular person.
 
 ## Specification
 
-- [Language-neutral specification](../specifications/latvija-personas-kods-with-specifications/spec/index.md)
-- [Algorithm (pseudocode)](../specifications/latvija-personas-kods-with-specifications/spec/algorithm.md)
-- [Test vectors (JSON)](../specifications/latvija-personas-kods-with-specifications/test-vectors.json)
+- [Language-neutral specification](specifications/spec/index.md)
+- [Algorithm (pseudocode)](specifications/spec/algorithm.md)
+- [Test vectors (JSON)](specifications/test-vectors.json)
 - [National identification number — Latvia](https://en.wikipedia.org/wiki/National_identification_number#Latvia)
 
 ## Implementations
@@ -41,21 +41,30 @@ crate on every input:
 
 | Language | Package | Documentation | Package spec |
 |---|---|---|---|
-| C | [`latvija-personas-kods-c`](latvija-personas-kods-c/) | [README](latvija-personas-kods-c/README.md) | [spec](latvija-personas-kods-c/spec/index.md) |
-| C++ | [`latvija-personas-kods-cpp`](latvija-personas-kods-cpp/) | [README](latvija-personas-kods-cpp/README.md) | [spec](latvija-personas-kods-cpp/spec/index.md) |
-| C# | [`latvija-personas-kods-csharp`](latvija-personas-kods-csharp/) | [README](latvija-personas-kods-csharp/README.md) | [spec](latvija-personas-kods-csharp/spec/index.md) |
-| Elixir | [`latvija-personas-kods-elixir`](latvija-personas-kods-elixir/) | [README](latvija-personas-kods-elixir/README.md) | [spec](latvija-personas-kods-elixir/spec/index.md) |
-| Go | [`latvija-personas-kods-go`](latvija-personas-kods-go/) | [README](latvija-personas-kods-go/README.md) | [spec](latvija-personas-kods-go/spec/index.md) |
-| Java | [`latvija-personas-kods-java`](latvija-personas-kods-java/) | [README](latvija-personas-kods-java/README.md) | [spec](latvija-personas-kods-java/spec/index.md) |
-| JavaScript | [`latvija-personas-kods-javascript`](latvija-personas-kods-javascript/) | [README](latvija-personas-kods-javascript/README.md) | [spec](latvija-personas-kods-javascript/spec/index.md) |
-| Kotlin | [`latvija-personas-kods-kotlin`](latvija-personas-kods-kotlin/) | [README](latvija-personas-kods-kotlin/README.md) | [spec](latvija-personas-kods-kotlin/spec/index.md) |
-| PHP | [`latvija-personas-kods-php`](latvija-personas-kods-php/) | [README](latvija-personas-kods-php/README.md) | [spec](latvija-personas-kods-php/spec/index.md) |
-| Python | [`latvija-personas-kods-python`](latvija-personas-kods-python/) | [README](latvija-personas-kods-python/README.md) | [spec](latvija-personas-kods-python/spec/index.md) |
-| Ruby | [`latvija-personas-kods-ruby`](latvija-personas-kods-ruby/) | [README](latvija-personas-kods-ruby/README.md) | [spec](latvija-personas-kods-ruby/spec/index.md) |
-| Rust | [`latvija-personas-kods-rust`](latvija-personas-kods-rust/) | [README](latvija-personas-kods-rust/README.md) | [spec](latvija-personas-kods-rust/spec/index.md) |
-| Swift | [`latvija-personas-kods-swift`](latvija-personas-kods-swift/) | [README](latvija-personas-kods-swift/README.md) | [spec](latvija-personas-kods-swift/spec/index.md) |
-| TypeScript | [`latvija-personas-kods-typescript`](latvija-personas-kods-typescript/) | [README](latvija-personas-kods-typescript/README.md) | [spec](latvija-personas-kods-typescript/spec/index.md) |
-| Zig | [`latvija-personas-kods-zig`](latvija-personas-kods-zig/) | [README](latvija-personas-kods-zig/README.md) | [spec](latvija-personas-kods-zig/spec/index.md) |
+| C | [`implementations/c/`](implementations/c/) | [README](implementations/c/README.md) | [spec](implementations/c/spec/index.md) |
+| C++ | [`implementations/cpp/`](implementations/cpp/) | [README](implementations/cpp/README.md) | [spec](implementations/cpp/spec/index.md) |
+| C# | [`implementations/csharp/`](implementations/csharp/) | [README](implementations/csharp/README.md) | [spec](implementations/csharp/spec/index.md) |
+| Elixir | [`implementations/elixir/`](implementations/elixir/) | [README](implementations/elixir/README.md) | [spec](implementations/elixir/spec/index.md) |
+| Go | [`implementations/go/`](implementations/go/) | [README](implementations/go/README.md) | [spec](implementations/go/spec/index.md) |
+| Java | [`implementations/java/`](implementations/java/) | [README](implementations/java/README.md) | [spec](implementations/java/spec/index.md) |
+| JavaScript | [`implementations/javascript/`](implementations/javascript/) | [README](implementations/javascript/README.md) | [spec](implementations/javascript/spec/index.md) |
+| Kotlin | [`implementations/kotlin/`](implementations/kotlin/) | [README](implementations/kotlin/README.md) | [spec](implementations/kotlin/spec/index.md) |
+| PHP | [`implementations/php/`](implementations/php/) | [README](implementations/php/README.md) | [spec](implementations/php/spec/index.md) |
+| Python | [`implementations/python/`](implementations/python/) | [README](implementations/python/README.md) | [spec](implementations/python/spec/index.md) |
+| Ruby | [`implementations/ruby/`](implementations/ruby/) | [README](implementations/ruby/README.md) | [spec](implementations/ruby/spec/index.md) |
+| Rust | [`implementations/rust/`](implementations/rust/) | [README](implementations/rust/README.md) | [spec](implementations/rust/spec/index.md) |
+| Swift | [`implementations/swift/`](implementations/swift/) | [README](implementations/swift/README.md) | [spec](implementations/swift/spec/index.md) |
+| TypeScript | [`implementations/typescript/`](implementations/typescript/) | [README](implementations/typescript/README.md) | [spec](implementations/typescript/spec/index.md) |
+| Zig | [`implementations/zig/`](implementations/zig/) | [README](implementations/zig/README.md) | [spec](implementations/zig/spec/index.md) |
+
+## Repository and ownership
+
+This is the repository [`publicprojects-io/latvija-personas-kods`](https://github.com/publicprojects-io/latvija-personas-kods),
+administered by the `publicprojects-io/latvija-personas-kods-maintainers` team. Its hand-written inputs are `identifier.toml` (names,
+description, references and worked vectors) and `defs/` (the validator in each language and the
+specification's algorithm fragment); everything else is generated from them by the shared
+generator in [`publicprojects-io/identifiers`](https://github.com/publicprojects-io/identifiers).
+Change the inputs, regenerate, and every package and the specification change together.
 
 ## Privacy and security
 
@@ -65,4 +74,4 @@ store, or transmit input, and their errors carry no part of the rejected value.
 
 ## License
 
-MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](../LICENSE.md).
+MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](LICENSE.md).

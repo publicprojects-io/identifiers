@@ -1,7 +1,7 @@
 # JavaScript validator definitions
 
-`generator/javascript/defs/*.js` are the vanilla JavaScript twins of `generator/defs/*.rs` (and
-of `generator/ts/defs/*.ts`, from which they were first derived by stripping the types): one
+`<crate>/defs/javascript.js` are the vanilla JavaScript twins of `<crate>/defs/rust.rs` (and
+of `<crate>/defs/typescript.ts`, from which they were first derived by stripping the types): one
 section per Rust section, same order, same `// ==== name` header.
 `generate_javascript.py` takes each package's names, documentation, example, compaction note and
 worked examples from the **Rust** def, so the languages cannot drift; from the JavaScript def it
@@ -71,9 +71,9 @@ test("rejects a wrong check digit", () => {
 ## Workflow
 
 ```sh
-python3 -I generator/javascript/generate_javascript.py <def-name>...   # writes <crate>/<crate>-javascript/
+python3 -I generator/javascript/generate_javascript.py <slug-or-crate>...  # writes <crate>/implementations/javascript/
 generator/javascript/check.sh $(python3 -I generator/lang_common.py javascript 1-europe.rs)
-python3 -I generator/difftest_langs.py --lang javascript --work javascript-1 <def-name>...
+python3 -I generator/difftest_langs.py --lang javascript --work javascript-1 <slug-or-crate>...
 ```
 
 `check.sh` uses TypeScript and `@types/node` from `$JS_TOOLS/node_modules` when set, otherwise it

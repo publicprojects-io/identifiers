@@ -1,0 +1,99 @@
+{
+  "identifier": "malaysia-kad-pengenalan",
+  "crate": "malaysia-kad-pengenalan",
+  "version": "0.1.0",
+  "kinds": {
+    "Characters": "characters that cannot appear in this identifier",
+    "Length": "the wrong number of characters",
+    "Checksum": "the check digit or check letter does not match",
+    "Date": "an embedded date that is not a real calendar date",
+    "Structure": "a structural rule of the scheme is broken"
+  },
+  "vectors": [
+    {
+      "id": "TV-1",
+      "input": "800101-14-5678",
+      "expected": "Ok",
+      "compact": "800101145678"
+    },
+    {
+      "id": "TV-2",
+      "input": "801301-14-5678",
+      "expected": "Date",
+      "compact": "801301145678"
+    },
+    {
+      "id": "TV-3",
+      "input": "800431-14-5678",
+      "expected": "Date",
+      "compact": "800431145678"
+    },
+    {
+      "id": "TV-4",
+      "input": "800101-14-567",
+      "expected": "Length",
+      "compact": "80010114567"
+    },
+    {
+      "id": "TV-5",
+      "input": "800101-14-567x",
+      "expected": "Characters",
+      "compact": "80010114567x"
+    },
+    {
+      "id": "TV-6",
+      "input": "990229-14-5678",
+      "expected": "Ok",
+      "compact": "990229145678"
+    },
+    {
+      "id": "TV-7",
+      "input": "800230-14-5678",
+      "expected": "Date",
+      "compact": "800230145678"
+    },
+    {
+      "id": "TV-8",
+      "input": "§00101-14-5678",
+      "expected": "Characters",
+      "compact": "§00101145678"
+    }
+  ],
+  "compact_vectors": [
+    {
+      "id": "CV-1",
+      "input": "800101-14-5678",
+      "compact": "800101145678"
+    },
+    {
+      "id": "CV-2",
+      "input": "801301-14-5678",
+      "compact": "801301145678"
+    },
+    {
+      "id": "CV-3",
+      "input": "800431-14-5678",
+      "compact": "800431145678"
+    },
+    {
+      "id": "CV-4",
+      "input": "800101-14-567",
+      "compact": "80010114567"
+    },
+    {
+      "id": "CV-5",
+      "input": "800101-14-567x",
+      "compact": "80010114567x"
+    },
+    {
+      "id": "CV-6",
+      "input": "990229-14-5678",
+      "compact": "990229145678"
+    },
+    {
+      "id": "CV-7",
+      "input": "800230-14-5678",
+      "compact": "800230145678"
+    }
+  ]
+}

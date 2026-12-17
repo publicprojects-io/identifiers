@@ -1,0 +1,29 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "mexico-clave-unica-de-registro-de-poblacion"
+crate = "mexico-clave-unica-de-registro-de-poblacion"
+owner_team = "publicprojects-io/mexico-clave-unica-de-registro-de-poblacion-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+    ["HEGG560427MVZRRL04", "ok"],
+]
+
+[country]
+name = "México"
+name_en = "Mexico"
+iso = "MX"
+
+[identifier]
+name = "Clave Única de Registro de Población (CURP)"
+name_en = "Unique Population Registry Code (CURP)"
+reference_title = "Unique Population Registry Code"
+reference_url = "https://en.wikipedia.org/wiki/Unique_Population_Registry_Code"
+description = "Eighteen-character alphanumeric code built from name, date of birth, sex, and state of birth: first letter of the first surname plus its first internal vowel; first letter of the second surname (or X if none); first letter of the given name; six-digit date of birth (YYMMDD); H or M for sex (X for non-binary); a two-letter state code (NE for those born abroad); a consonant from each of the first surname, second surname, and given name; then a disambiguating character and a trailing check digit. Required to register with IMSS, ISSSTE, and other public health institutions."
+where_found = "Printed on the CURP certificate issued by RENAPO, and on Mexican identity documents including the INE voter card and (for minors) birth certificates."
+format = "Eighteen-character alphanumeric code built from name, date of birth, sex, and state of birth: first letter of the first surname plus its first internal vowel; first letter of the second surname (or X if none); first letter of the given name; six-digit date of birth (YYMMDD); H or M for sex (X for non-binary); a two-letter state code (NE for those born abroad); a consonant from each surname and the given name; then a disambiguating character and a trailing check digit."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "validated"
+detail = "validateMexicoClaveUnicaDeRegistroDePoblacion"

@@ -1,0 +1,28 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "qatar-al-raqm-al-shakhsi"
+crate = "qatar-al-raqm-al-shakhsi"
+owner_team = "publicprojects-io/qatar-al-raqm-al-shakhsi-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+]
+
+[country]
+name = "قطر (Qaṭar)"
+name_en = "Qatar"
+iso = "QA"
+
+[identifier]
+name = "الرقم الشخصي (al-Raqm al-Shakhṣī)"
+name_en = "Qatar ID Number (QID)"
+reference_title = "National identification number"
+reference_url = "https://en.wikipedia.org/wiki/National_identification_number"
+description = "Eleven digits issued by the Ministry of Interior: a century digit (2 for the 1900s, 3 for the 2000s), two digits of the year of birth, a three-digit nationality code and a five-digit serial. No check digit is published."
+where_found = "Printed on the Qatar ID card for citizens and residents, and shown in the Metrash app."
+format = "Eleven digits issued by the Ministry of Interior: a century digit (2 for the 1900s, 3 for the 2000s), two digits of the year of birth, a three-digit nationality code and a five-digit serial. No check digit is published."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "open"
+detail = "no validator yet (research-candidate-identifiers.md)"

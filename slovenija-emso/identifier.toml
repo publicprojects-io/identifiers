@@ -1,0 +1,33 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "slovenija-emso"
+crate = "slovenija-emso"
+owner_team = "publicprojects-io/slovenija-emso-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+    ["0101006500006", "ok"],
+    ["0101006500007", "checksum"],
+    ["3102006500006", "date"],
+    ["010100650000", "length"],
+    ["010100650000x", "characters"],
+]
+
+[country]
+name = "Slovenija"
+name_en = "Slovenia"
+iso = "SI"
+
+[identifier]
+name = "Enotna Matična Številka Občana (EMŠO)"
+name_en = "Unique Master Citizen Number (EMŠO)"
+reference_title = "Unique Master Citizen Number"
+reference_url = "https://en.wikipedia.org/wiki/Unique_Master_Citizen_Number"
+description = "Thirteen digits in the form DDMMYYY-RR-GGGC: seven-digit date of birth (last three digits of the year), a two-digit registry/republic code (50/59 for Slovenia after 18 February 1999, with 10–19 Bosnia and Herzegovina, 20–29 Montenegro, 30–39 Croatia, 40–49 Macedonia, 70–79 Serbia, 80–89 Autonomous Province of Vojvodina, 90–99 Kosovo for pre-1999 issuance), three digits combining sex and serial number (000–499 male, 500–999 female), and a weighted Modulus-11 check digit defined in Article 4 of the Regulation on the way of assigning the personal identification number."
+where_found = "Slovenian Personal Identity Card (Osebna izkaznica), passport, birth certificate, and tax records."
+format = "13 digits: the first 7 are the date of birth (DDMMYYY), digits 8-9 the register, 10-12 a sex-and-serial component (000-499 male, 500-999 female), 13 a check digit."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "validated"
+detail = "validateSlovenijaEmso"

@@ -1,0 +1,32 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "magyarorszag-taj-szam"
+crate = "magyarorszag-taj-szam"
+owner_team = "publicprojects-io/magyarorszag-taj-szam-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+    ["123 456 788", "ok"],
+    ["123 456 789", "checksum"],
+    ["123 456 78", "length"],
+    ["123 456 78x", "characters"],
+]
+
+[country]
+name = "Magyarország"
+name_en = "Hungary"
+iso = "HU"
+
+[identifier]
+name = "Társadalombiztosítási Azonosító Jel (TAJ)"
+name_en = "Social Security Identification Sign (TAJ)"
+reference_title = "Társadalombiztosítási azonosító jel"
+reference_url = "https://hu.wikipedia.org/wiki/T%C3%A1rsadalombiztos%C3%ADt%C3%A1si_azonos%C3%ADt%C3%B3_jel"
+description = "Nine digits, displayed as SSS SSS SSK. The first eight digits are a simple issued-in-order serial number; the ninth is a check digit computed by multiplying the first eight digits by alternating weights 3 and 7, summing the products, and taking the result Modulus 10 — an algorithm unique to Hungary, distinct from Luhn."
+where_found = "Printed on the TAJ card and required at every doctor visit, pharmacy, and hospital admission under Hungary's National Health Insurance Fund (NEAK)."
+format = "Nine digits, displayed as SSS SSS SSK. The first eight digits are a simple issued-in-order serial number; the ninth is a check digit computed by multiplying the first eight digits by alternating weights 3 and 7, summing the products, and taking the result Modulus 10 — an algorithm unique to Hungary, distinct from Luhn."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "validated"
+detail = "validateMagyarorszagTajSzam"

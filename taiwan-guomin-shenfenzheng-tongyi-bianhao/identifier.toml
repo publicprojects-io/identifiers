@@ -1,0 +1,30 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "taiwan-guomin-shenfenzheng-tongyi-bianhao"
+crate = "taiwan-guomin-shenfenzheng-tongyi-bianhao"
+owner_team = "publicprojects-io/taiwan-guomin-shenfenzheng-tongyi-bianhao-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+    ["A123456789", "ok"],
+    ["A12345678", "length"],
+]
+
+[country]
+name = "臺灣 (Táiwān)"
+name_en = "Taiwan"
+iso = "TW"
+
+[identifier]
+name = "國民身分證統一編號 (Guómín Shēnfènzhèng Tǒngyī Biānhào)"
+name_en = "National Identification Card Number"
+reference_title = "National identification card (Taiwan)"
+reference_url = "https://en.wikipedia.org/wiki/National_identification_card_(Taiwan)"
+description = "One uppercase letter for the household-registration office, then nine digits. The first digit is 1 for a male and 2 for a female citizen (8 or 9 for a foreign resident), and the last digit is a check digit. The letter is converted to a two-digit number (A=10, B=11 and so on in the official order A-H, J-N, P-V, X, Y, W, Z, I, O), the eleven resulting digits are multiplied by the weights 1,9,8,7,6,5,4,3,2,1,1, and the sum must be a multiple of 10."
+where_found = "Printed on the National Identification Card (國民身分證) and used for National Health Insurance, banking, tax filing and household registration."
+format = "One uppercase letter for the household-registration office, then nine digits. The first digit is 1 for a male and 2 for a female citizen (8 or 9 for a foreign resident), and the last digit is a check digit. The letter is converted to a two-digit number (A=10, B=11 and so on in the official order A-H, J-N, P-V, X, Y, W, Z, I, O), the eleven resulting digits are multiplied by the weights 1,9,8,7,6,5,4,3,2,1,1, and the sum must be a multiple of 10."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "validated"
+detail = "validateTaiwanGuominShenfenzhengTongyiBianhao"

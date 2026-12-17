@@ -29,9 +29,9 @@ issued or belongs to a particular person.
 
 ## Specification
 
-- [Language-neutral specification](../specifications/portugal-numero-de-identificacao-fiscal-with-specifications/spec/index.md)
-- [Algorithm (pseudocode)](../specifications/portugal-numero-de-identificacao-fiscal-with-specifications/spec/algorithm.md)
-- [Test vectors (JSON)](../specifications/portugal-numero-de-identificacao-fiscal-with-specifications/test-vectors.json)
+- [Language-neutral specification](specifications/spec/index.md)
+- [Algorithm (pseudocode)](specifications/spec/algorithm.md)
+- [Test vectors (JSON)](specifications/test-vectors.json)
 - [Personal identification number (Portugal)](https://en.wikipedia.org/wiki/Personal_identification_number_(Portugal))
 
 ## Implementations
@@ -41,21 +41,30 @@ crate on every input:
 
 | Language | Package | Documentation | Package spec |
 |---|---|---|---|
-| C | [`portugal-numero-de-identificacao-fiscal-c`](portugal-numero-de-identificacao-fiscal-c/) | [README](portugal-numero-de-identificacao-fiscal-c/README.md) | [spec](portugal-numero-de-identificacao-fiscal-c/spec/index.md) |
-| C++ | [`portugal-numero-de-identificacao-fiscal-cpp`](portugal-numero-de-identificacao-fiscal-cpp/) | [README](portugal-numero-de-identificacao-fiscal-cpp/README.md) | [spec](portugal-numero-de-identificacao-fiscal-cpp/spec/index.md) |
-| C# | [`portugal-numero-de-identificacao-fiscal-csharp`](portugal-numero-de-identificacao-fiscal-csharp/) | [README](portugal-numero-de-identificacao-fiscal-csharp/README.md) | [spec](portugal-numero-de-identificacao-fiscal-csharp/spec/index.md) |
-| Elixir | [`portugal-numero-de-identificacao-fiscal-elixir`](portugal-numero-de-identificacao-fiscal-elixir/) | [README](portugal-numero-de-identificacao-fiscal-elixir/README.md) | [spec](portugal-numero-de-identificacao-fiscal-elixir/spec/index.md) |
-| Go | [`portugal-numero-de-identificacao-fiscal-go`](portugal-numero-de-identificacao-fiscal-go/) | [README](portugal-numero-de-identificacao-fiscal-go/README.md) | [spec](portugal-numero-de-identificacao-fiscal-go/spec/index.md) |
-| Java | [`portugal-numero-de-identificacao-fiscal-java`](portugal-numero-de-identificacao-fiscal-java/) | [README](portugal-numero-de-identificacao-fiscal-java/README.md) | [spec](portugal-numero-de-identificacao-fiscal-java/spec/index.md) |
-| JavaScript | [`portugal-numero-de-identificacao-fiscal-javascript`](portugal-numero-de-identificacao-fiscal-javascript/) | [README](portugal-numero-de-identificacao-fiscal-javascript/README.md) | [spec](portugal-numero-de-identificacao-fiscal-javascript/spec/index.md) |
-| Kotlin | [`portugal-numero-de-identificacao-fiscal-kotlin`](portugal-numero-de-identificacao-fiscal-kotlin/) | [README](portugal-numero-de-identificacao-fiscal-kotlin/README.md) | [spec](portugal-numero-de-identificacao-fiscal-kotlin/spec/index.md) |
-| PHP | [`portugal-numero-de-identificacao-fiscal-php`](portugal-numero-de-identificacao-fiscal-php/) | [README](portugal-numero-de-identificacao-fiscal-php/README.md) | [spec](portugal-numero-de-identificacao-fiscal-php/spec/index.md) |
-| Python | [`portugal-numero-de-identificacao-fiscal-python`](portugal-numero-de-identificacao-fiscal-python/) | [README](portugal-numero-de-identificacao-fiscal-python/README.md) | [spec](portugal-numero-de-identificacao-fiscal-python/spec/index.md) |
-| Ruby | [`portugal-numero-de-identificacao-fiscal-ruby`](portugal-numero-de-identificacao-fiscal-ruby/) | [README](portugal-numero-de-identificacao-fiscal-ruby/README.md) | [spec](portugal-numero-de-identificacao-fiscal-ruby/spec/index.md) |
-| Rust | [`portugal-numero-de-identificacao-fiscal-rust`](portugal-numero-de-identificacao-fiscal-rust/) | [README](portugal-numero-de-identificacao-fiscal-rust/README.md) | [spec](portugal-numero-de-identificacao-fiscal-rust/spec/index.md) |
-| Swift | [`portugal-numero-de-identificacao-fiscal-swift`](portugal-numero-de-identificacao-fiscal-swift/) | [README](portugal-numero-de-identificacao-fiscal-swift/README.md) | [spec](portugal-numero-de-identificacao-fiscal-swift/spec/index.md) |
-| TypeScript | [`portugal-numero-de-identificacao-fiscal-typescript`](portugal-numero-de-identificacao-fiscal-typescript/) | [README](portugal-numero-de-identificacao-fiscal-typescript/README.md) | [spec](portugal-numero-de-identificacao-fiscal-typescript/spec/index.md) |
-| Zig | [`portugal-numero-de-identificacao-fiscal-zig`](portugal-numero-de-identificacao-fiscal-zig/) | [README](portugal-numero-de-identificacao-fiscal-zig/README.md) | [spec](portugal-numero-de-identificacao-fiscal-zig/spec/index.md) |
+| C | [`implementations/c/`](implementations/c/) | [README](implementations/c/README.md) | [spec](implementations/c/spec/index.md) |
+| C++ | [`implementations/cpp/`](implementations/cpp/) | [README](implementations/cpp/README.md) | [spec](implementations/cpp/spec/index.md) |
+| C# | [`implementations/csharp/`](implementations/csharp/) | [README](implementations/csharp/README.md) | [spec](implementations/csharp/spec/index.md) |
+| Elixir | [`implementations/elixir/`](implementations/elixir/) | [README](implementations/elixir/README.md) | [spec](implementations/elixir/spec/index.md) |
+| Go | [`implementations/go/`](implementations/go/) | [README](implementations/go/README.md) | [spec](implementations/go/spec/index.md) |
+| Java | [`implementations/java/`](implementations/java/) | [README](implementations/java/README.md) | [spec](implementations/java/spec/index.md) |
+| JavaScript | [`implementations/javascript/`](implementations/javascript/) | [README](implementations/javascript/README.md) | [spec](implementations/javascript/spec/index.md) |
+| Kotlin | [`implementations/kotlin/`](implementations/kotlin/) | [README](implementations/kotlin/README.md) | [spec](implementations/kotlin/spec/index.md) |
+| PHP | [`implementations/php/`](implementations/php/) | [README](implementations/php/README.md) | [spec](implementations/php/spec/index.md) |
+| Python | [`implementations/python/`](implementations/python/) | [README](implementations/python/README.md) | [spec](implementations/python/spec/index.md) |
+| Ruby | [`implementations/ruby/`](implementations/ruby/) | [README](implementations/ruby/README.md) | [spec](implementations/ruby/spec/index.md) |
+| Rust | [`implementations/rust/`](implementations/rust/) | [README](implementations/rust/README.md) | [spec](implementations/rust/spec/index.md) |
+| Swift | [`implementations/swift/`](implementations/swift/) | [README](implementations/swift/README.md) | [spec](implementations/swift/spec/index.md) |
+| TypeScript | [`implementations/typescript/`](implementations/typescript/) | [README](implementations/typescript/README.md) | [spec](implementations/typescript/spec/index.md) |
+| Zig | [`implementations/zig/`](implementations/zig/) | [README](implementations/zig/README.md) | [spec](implementations/zig/spec/index.md) |
+
+## Repository and ownership
+
+This is the repository [`publicprojects-io/portugal-numero-de-identificacao-fiscal`](https://github.com/publicprojects-io/portugal-numero-de-identificacao-fiscal),
+administered by the `publicprojects-io/portugal-numero-de-identificacao-fiscal-maintainers` team. Its hand-written inputs are `identifier.toml` (names,
+description, references and worked vectors) and `defs/` (the validator in each language and the
+specification's algorithm fragment); everything else is generated from them by the shared
+generator in [`publicprojects-io/identifiers`](https://github.com/publicprojects-io/identifiers).
+Change the inputs, regenerate, and every package and the specification change together.
 
 ## Privacy and security
 
@@ -65,4 +74,4 @@ store, or transmit input, and their errors carry no part of the rejected value.
 
 ## License
 
-MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](../LICENSE.md).
+MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](LICENSE.md).

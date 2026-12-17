@@ -29,9 +29,9 @@ issued or belongs to a particular person.
 
 ## Specification
 
-- [Language-neutral specification](../specifications/tuaisceart-eireann-health-and-care-number-with-specifications/spec/index.md)
-- [Algorithm (pseudocode)](../specifications/tuaisceart-eireann-health-and-care-number-with-specifications/spec/algorithm.md)
-- [Test vectors (JSON)](../specifications/tuaisceart-eireann-health-and-care-number-with-specifications/test-vectors.json)
+- [Language-neutral specification](specifications/spec/index.md)
+- [Algorithm (pseudocode)](specifications/spec/algorithm.md)
+- [Test vectors (JSON)](specifications/test-vectors.json)
 - [Health and Social Care (Tuaisceart Eireann)](https://en.wikipedia.org/wiki/Health_and_Social_Care_(Northern_Ireland))
 
 ## Implementations
@@ -41,21 +41,30 @@ crate on every input:
 
 | Language | Package | Documentation | Package spec |
 |---|---|---|---|
-| C | [`tuaisceart-eireann-health-and-care-number-c`](tuaisceart-eireann-health-and-care-number-c/) | [README](tuaisceart-eireann-health-and-care-number-c/README.md) | [spec](tuaisceart-eireann-health-and-care-number-c/spec/index.md) |
-| C++ | [`tuaisceart-eireann-health-and-care-number-cpp`](tuaisceart-eireann-health-and-care-number-cpp/) | [README](tuaisceart-eireann-health-and-care-number-cpp/README.md) | [spec](tuaisceart-eireann-health-and-care-number-cpp/spec/index.md) |
-| C# | [`tuaisceart-eireann-health-and-care-number-csharp`](tuaisceart-eireann-health-and-care-number-csharp/) | [README](tuaisceart-eireann-health-and-care-number-csharp/README.md) | [spec](tuaisceart-eireann-health-and-care-number-csharp/spec/index.md) |
-| Elixir | [`tuaisceart-eireann-health-and-care-number-elixir`](tuaisceart-eireann-health-and-care-number-elixir/) | [README](tuaisceart-eireann-health-and-care-number-elixir/README.md) | [spec](tuaisceart-eireann-health-and-care-number-elixir/spec/index.md) |
-| Go | [`tuaisceart-eireann-health-and-care-number-go`](tuaisceart-eireann-health-and-care-number-go/) | [README](tuaisceart-eireann-health-and-care-number-go/README.md) | [spec](tuaisceart-eireann-health-and-care-number-go/spec/index.md) |
-| Java | [`tuaisceart-eireann-health-and-care-number-java`](tuaisceart-eireann-health-and-care-number-java/) | [README](tuaisceart-eireann-health-and-care-number-java/README.md) | [spec](tuaisceart-eireann-health-and-care-number-java/spec/index.md) |
-| JavaScript | [`tuaisceart-eireann-health-and-care-number-javascript`](tuaisceart-eireann-health-and-care-number-javascript/) | [README](tuaisceart-eireann-health-and-care-number-javascript/README.md) | [spec](tuaisceart-eireann-health-and-care-number-javascript/spec/index.md) |
-| Kotlin | [`tuaisceart-eireann-health-and-care-number-kotlin`](tuaisceart-eireann-health-and-care-number-kotlin/) | [README](tuaisceart-eireann-health-and-care-number-kotlin/README.md) | [spec](tuaisceart-eireann-health-and-care-number-kotlin/spec/index.md) |
-| PHP | [`tuaisceart-eireann-health-and-care-number-php`](tuaisceart-eireann-health-and-care-number-php/) | [README](tuaisceart-eireann-health-and-care-number-php/README.md) | [spec](tuaisceart-eireann-health-and-care-number-php/spec/index.md) |
-| Python | [`tuaisceart-eireann-health-and-care-number-python`](tuaisceart-eireann-health-and-care-number-python/) | [README](tuaisceart-eireann-health-and-care-number-python/README.md) | [spec](tuaisceart-eireann-health-and-care-number-python/spec/index.md) |
-| Ruby | [`tuaisceart-eireann-health-and-care-number-ruby`](tuaisceart-eireann-health-and-care-number-ruby/) | [README](tuaisceart-eireann-health-and-care-number-ruby/README.md) | [spec](tuaisceart-eireann-health-and-care-number-ruby/spec/index.md) |
-| Rust | [`tuaisceart-eireann-health-and-care-number-rust`](tuaisceart-eireann-health-and-care-number-rust/) | [README](tuaisceart-eireann-health-and-care-number-rust/README.md) | [spec](tuaisceart-eireann-health-and-care-number-rust/spec/index.md) |
-| Swift | [`tuaisceart-eireann-health-and-care-number-swift`](tuaisceart-eireann-health-and-care-number-swift/) | [README](tuaisceart-eireann-health-and-care-number-swift/README.md) | [spec](tuaisceart-eireann-health-and-care-number-swift/spec/index.md) |
-| TypeScript | [`tuaisceart-eireann-health-and-care-number-typescript`](tuaisceart-eireann-health-and-care-number-typescript/) | [README](tuaisceart-eireann-health-and-care-number-typescript/README.md) | [spec](tuaisceart-eireann-health-and-care-number-typescript/spec/index.md) |
-| Zig | [`tuaisceart-eireann-health-and-care-number-zig`](tuaisceart-eireann-health-and-care-number-zig/) | [README](tuaisceart-eireann-health-and-care-number-zig/README.md) | [spec](tuaisceart-eireann-health-and-care-number-zig/spec/index.md) |
+| C | [`implementations/c/`](implementations/c/) | [README](implementations/c/README.md) | [spec](implementations/c/spec/index.md) |
+| C++ | [`implementations/cpp/`](implementations/cpp/) | [README](implementations/cpp/README.md) | [spec](implementations/cpp/spec/index.md) |
+| C# | [`implementations/csharp/`](implementations/csharp/) | [README](implementations/csharp/README.md) | [spec](implementations/csharp/spec/index.md) |
+| Elixir | [`implementations/elixir/`](implementations/elixir/) | [README](implementations/elixir/README.md) | [spec](implementations/elixir/spec/index.md) |
+| Go | [`implementations/go/`](implementations/go/) | [README](implementations/go/README.md) | [spec](implementations/go/spec/index.md) |
+| Java | [`implementations/java/`](implementations/java/) | [README](implementations/java/README.md) | [spec](implementations/java/spec/index.md) |
+| JavaScript | [`implementations/javascript/`](implementations/javascript/) | [README](implementations/javascript/README.md) | [spec](implementations/javascript/spec/index.md) |
+| Kotlin | [`implementations/kotlin/`](implementations/kotlin/) | [README](implementations/kotlin/README.md) | [spec](implementations/kotlin/spec/index.md) |
+| PHP | [`implementations/php/`](implementations/php/) | [README](implementations/php/README.md) | [spec](implementations/php/spec/index.md) |
+| Python | [`implementations/python/`](implementations/python/) | [README](implementations/python/README.md) | [spec](implementations/python/spec/index.md) |
+| Ruby | [`implementations/ruby/`](implementations/ruby/) | [README](implementations/ruby/README.md) | [spec](implementations/ruby/spec/index.md) |
+| Rust | [`implementations/rust/`](implementations/rust/) | [README](implementations/rust/README.md) | [spec](implementations/rust/spec/index.md) |
+| Swift | [`implementations/swift/`](implementations/swift/) | [README](implementations/swift/README.md) | [spec](implementations/swift/spec/index.md) |
+| TypeScript | [`implementations/typescript/`](implementations/typescript/) | [README](implementations/typescript/README.md) | [spec](implementations/typescript/spec/index.md) |
+| Zig | [`implementations/zig/`](implementations/zig/) | [README](implementations/zig/README.md) | [spec](implementations/zig/spec/index.md) |
+
+## Repository and ownership
+
+This is the repository [`publicprojects-io/tuaisceart-eireann-health-and-care-number`](https://github.com/publicprojects-io/tuaisceart-eireann-health-and-care-number),
+administered by the `publicprojects-io/tuaisceart-eireann-health-and-care-number-maintainers` team. Its hand-written inputs are `identifier.toml` (names,
+description, references and worked vectors) and `defs/` (the validator in each language and the
+specification's algorithm fragment); everything else is generated from them by the shared
+generator in [`publicprojects-io/identifiers`](https://github.com/publicprojects-io/identifiers).
+Change the inputs, regenerate, and every package and the specification change together.
 
 ## Privacy and security
 
@@ -65,4 +74,4 @@ store, or transmit input, and their errors carry no part of the rejected value.
 
 ## License
 
-MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](../LICENSE.md).
+MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](LICENSE.md).

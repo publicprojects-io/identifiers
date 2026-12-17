@@ -1,0 +1,28 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "romania-pasaport"
+crate = "romania-pasaport"
+owner_team = "publicprojects-io/romania-pasaport-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+]
+
+[country]
+name = "România"
+name_en = "Romania"
+iso = "RO"
+
+[identifier]
+name = "Paşaport"
+name_en = "National Passport Number"
+reference_title = "Romanian passport"
+reference_url = "https://en.wikipedia.org/wiki/Romanian_passport"
+description = "Eight characters: positions 1 and 2 are letters [A-Z] and positions 3–8 are digits [0-9]."
+where_found = "Romanian passport (Paşaport), printed on the data page."
+format = "8 characters: positions 1-2 [A-Z] and positions 3-8 [0-9]."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "open"
+detail = "no validator yet (tasks.md P43-T3)"

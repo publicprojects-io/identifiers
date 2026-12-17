@@ -1,0 +1,30 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "bharat-aadhaar"
+crate = "bharat-aadhaar"
+owner_team = "publicprojects-io/bharat-aadhaar-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+    ["2345678901", "length"],
+    ["23456789012x", "characters"],
+]
+
+[country]
+name = "भारत (Bhārat)"
+name_en = "India"
+iso = "IN"
+
+[identifier]
+name = "आधार (Aadhaar)"
+name_en = "Aadhaar"
+reference_title = "Aadhaar"
+reference_url = "https://en.wikipedia.org/wiki/Aadhaar"
+description = "Twelve digits, the first of which is never 0 or 1. The twelfth digit is a check digit computed with the Verhoeff algorithm, a checksum that (unlike a simple weighted sum) detects every single-digit error and every adjacent-digit transposition. Issued by the Unique Identification Authority of India (UIDAI); increasingly required to enrol in government health schemes such as Ayushman Bharat."
+where_found = "Printed on the Aadhaar letter/card issued by UIDAI, and retrievable through the mAadhaar app and UIDAI's online portal."
+format = "Twelve digits, the first of which is never 0 or 1. The twelfth digit is a check digit computed with the Verhoeff algorithm, a checksum that detects every single-digit error and every adjacent-digit transposition. Issued by the Unique Identification Authority of India (UIDAI)."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "validated"
+detail = "validateBharatAadhaar"

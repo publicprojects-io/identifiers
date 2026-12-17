@@ -56,7 +56,7 @@ def run(crates, work, root):
     work.mkdir(parents=True, exist_ok=True)
     present, rows = [], []
     for c in crates:
-        pkg = Path(root) / c / f"{c}-ruby"
+        pkg = Path(root) / c / "implementations" / "ruby"
         libs = sorted((pkg / "lib" / "publicprojects").glob("*.rb")) if pkg.exists() else []
         if not libs:
             continue

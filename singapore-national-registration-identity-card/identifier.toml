@@ -1,0 +1,32 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "singapore-national-registration-identity-card"
+crate = "singapore-national-registration-identity-card"
+owner_team = "publicprojects-io/singapore-national-registration-identity-card-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+    ["S1234567D", "ok"],
+    ["T1234567J", "ok"],
+    ["F1234567N", "ok"],
+    ["G1234567X", "ok"],
+]
+
+[country]
+name = "Singapore"
+name_en = "Singapore"
+iso = "SG"
+
+[identifier]
+name = "National Registration Identity Card Number (NRIC) / Foreign Identification Number (FIN)"
+name_en = "National Registration Identity Card Number (NRIC) / Foreign Identification Number (FIN)"
+reference_title = "National Registration Identity Card"
+reference_url = "https://en.wikipedia.org/wiki/National_Registration_Identity_Card"
+description = "One letter (S or T for citizens/permanent residents born before/after 2000; F or G for long-term foreign residents; M for newer FIN series), seven digits, and a trailing check letter. The check letter is computed by multiplying the seven digits by fixed weights (2,7,6,5,4,3,2), summing the products (adding 4 for a G/T prefix or 3 for an M prefix), taking the sum Modulus 11, and mapping (10 - remainder) through a lookup table to a letter."
+where_found = "Printed on the pink (citizen), blue (permanent resident), or FIN-series NRIC/employment/work-pass card, and required to enrol in Singapore's MediSave/MediShield Life national health schemes."
+format = "One letter (S or T for citizens/permanent residents; F or G for long-term foreign residents; M for newer FIN series), seven digits, and a trailing check letter. The check letter is computed by multiplying the seven digits by fixed weights (2,7,6,5,4,3,2), summing the products (adding 4 for a G/T prefix or 3 for an M prefix), taking the sum Modulus 11, and mapping (10 - remainder) through a lookup table to a letter."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "validated"
+detail = "validateSingaporeNationalRegistrationIdentityCard"

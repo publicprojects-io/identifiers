@@ -29,9 +29,9 @@ issued or belongs to a particular person.
 
 ## Specification
 
-- [Language-neutral specification](../specifications/osterreich-sozialversicherungsnummer-with-specifications/spec/index.md)
-- [Algorithm (pseudocode)](../specifications/osterreich-sozialversicherungsnummer-with-specifications/spec/algorithm.md)
-- [Test vectors (JSON)](../specifications/osterreich-sozialversicherungsnummer-with-specifications/test-vectors.json)
+- [Language-neutral specification](specifications/spec/index.md)
+- [Algorithm (pseudocode)](specifications/spec/algorithm.md)
+- [Test vectors (JSON)](specifications/test-vectors.json)
 - [Sozialversicherungsnummer](https://de.wikipedia.org/wiki/Sozialversicherungsnummer)
 
 ## Implementations
@@ -41,21 +41,30 @@ crate on every input:
 
 | Language | Package | Documentation | Package spec |
 |---|---|---|---|
-| C | [`osterreich-sozialversicherungsnummer-c`](osterreich-sozialversicherungsnummer-c/) | [README](osterreich-sozialversicherungsnummer-c/README.md) | [spec](osterreich-sozialversicherungsnummer-c/spec/index.md) |
-| C++ | [`osterreich-sozialversicherungsnummer-cpp`](osterreich-sozialversicherungsnummer-cpp/) | [README](osterreich-sozialversicherungsnummer-cpp/README.md) | [spec](osterreich-sozialversicherungsnummer-cpp/spec/index.md) |
-| C# | [`osterreich-sozialversicherungsnummer-csharp`](osterreich-sozialversicherungsnummer-csharp/) | [README](osterreich-sozialversicherungsnummer-csharp/README.md) | [spec](osterreich-sozialversicherungsnummer-csharp/spec/index.md) |
-| Elixir | [`osterreich-sozialversicherungsnummer-elixir`](osterreich-sozialversicherungsnummer-elixir/) | [README](osterreich-sozialversicherungsnummer-elixir/README.md) | [spec](osterreich-sozialversicherungsnummer-elixir/spec/index.md) |
-| Go | [`osterreich-sozialversicherungsnummer-go`](osterreich-sozialversicherungsnummer-go/) | [README](osterreich-sozialversicherungsnummer-go/README.md) | [spec](osterreich-sozialversicherungsnummer-go/spec/index.md) |
-| Java | [`osterreich-sozialversicherungsnummer-java`](osterreich-sozialversicherungsnummer-java/) | [README](osterreich-sozialversicherungsnummer-java/README.md) | [spec](osterreich-sozialversicherungsnummer-java/spec/index.md) |
-| JavaScript | [`osterreich-sozialversicherungsnummer-javascript`](osterreich-sozialversicherungsnummer-javascript/) | [README](osterreich-sozialversicherungsnummer-javascript/README.md) | [spec](osterreich-sozialversicherungsnummer-javascript/spec/index.md) |
-| Kotlin | [`osterreich-sozialversicherungsnummer-kotlin`](osterreich-sozialversicherungsnummer-kotlin/) | [README](osterreich-sozialversicherungsnummer-kotlin/README.md) | [spec](osterreich-sozialversicherungsnummer-kotlin/spec/index.md) |
-| PHP | [`osterreich-sozialversicherungsnummer-php`](osterreich-sozialversicherungsnummer-php/) | [README](osterreich-sozialversicherungsnummer-php/README.md) | [spec](osterreich-sozialversicherungsnummer-php/spec/index.md) |
-| Python | [`osterreich-sozialversicherungsnummer-python`](osterreich-sozialversicherungsnummer-python/) | [README](osterreich-sozialversicherungsnummer-python/README.md) | [spec](osterreich-sozialversicherungsnummer-python/spec/index.md) |
-| Ruby | [`osterreich-sozialversicherungsnummer-ruby`](osterreich-sozialversicherungsnummer-ruby/) | [README](osterreich-sozialversicherungsnummer-ruby/README.md) | [spec](osterreich-sozialversicherungsnummer-ruby/spec/index.md) |
-| Rust | [`osterreich-sozialversicherungsnummer-rust`](osterreich-sozialversicherungsnummer-rust/) | [README](osterreich-sozialversicherungsnummer-rust/README.md) | [spec](osterreich-sozialversicherungsnummer-rust/spec/index.md) |
-| Swift | [`osterreich-sozialversicherungsnummer-swift`](osterreich-sozialversicherungsnummer-swift/) | [README](osterreich-sozialversicherungsnummer-swift/README.md) | [spec](osterreich-sozialversicherungsnummer-swift/spec/index.md) |
-| TypeScript | [`osterreich-sozialversicherungsnummer-typescript`](osterreich-sozialversicherungsnummer-typescript/) | [README](osterreich-sozialversicherungsnummer-typescript/README.md) | [spec](osterreich-sozialversicherungsnummer-typescript/spec/index.md) |
-| Zig | [`osterreich-sozialversicherungsnummer-zig`](osterreich-sozialversicherungsnummer-zig/) | [README](osterreich-sozialversicherungsnummer-zig/README.md) | [spec](osterreich-sozialversicherungsnummer-zig/spec/index.md) |
+| C | [`implementations/c/`](implementations/c/) | [README](implementations/c/README.md) | [spec](implementations/c/spec/index.md) |
+| C++ | [`implementations/cpp/`](implementations/cpp/) | [README](implementations/cpp/README.md) | [spec](implementations/cpp/spec/index.md) |
+| C# | [`implementations/csharp/`](implementations/csharp/) | [README](implementations/csharp/README.md) | [spec](implementations/csharp/spec/index.md) |
+| Elixir | [`implementations/elixir/`](implementations/elixir/) | [README](implementations/elixir/README.md) | [spec](implementations/elixir/spec/index.md) |
+| Go | [`implementations/go/`](implementations/go/) | [README](implementations/go/README.md) | [spec](implementations/go/spec/index.md) |
+| Java | [`implementations/java/`](implementations/java/) | [README](implementations/java/README.md) | [spec](implementations/java/spec/index.md) |
+| JavaScript | [`implementations/javascript/`](implementations/javascript/) | [README](implementations/javascript/README.md) | [spec](implementations/javascript/spec/index.md) |
+| Kotlin | [`implementations/kotlin/`](implementations/kotlin/) | [README](implementations/kotlin/README.md) | [spec](implementations/kotlin/spec/index.md) |
+| PHP | [`implementations/php/`](implementations/php/) | [README](implementations/php/README.md) | [spec](implementations/php/spec/index.md) |
+| Python | [`implementations/python/`](implementations/python/) | [README](implementations/python/README.md) | [spec](implementations/python/spec/index.md) |
+| Ruby | [`implementations/ruby/`](implementations/ruby/) | [README](implementations/ruby/README.md) | [spec](implementations/ruby/spec/index.md) |
+| Rust | [`implementations/rust/`](implementations/rust/) | [README](implementations/rust/README.md) | [spec](implementations/rust/spec/index.md) |
+| Swift | [`implementations/swift/`](implementations/swift/) | [README](implementations/swift/README.md) | [spec](implementations/swift/spec/index.md) |
+| TypeScript | [`implementations/typescript/`](implementations/typescript/) | [README](implementations/typescript/README.md) | [spec](implementations/typescript/spec/index.md) |
+| Zig | [`implementations/zig/`](implementations/zig/) | [README](implementations/zig/README.md) | [spec](implementations/zig/spec/index.md) |
+
+## Repository and ownership
+
+This is the repository [`publicprojects-io/osterreich-sozialversicherungsnummer`](https://github.com/publicprojects-io/osterreich-sozialversicherungsnummer),
+administered by the `publicprojects-io/osterreich-sozialversicherungsnummer-maintainers` team. Its hand-written inputs are `identifier.toml` (names,
+description, references and worked vectors) and `defs/` (the validator in each language and the
+specification's algorithm fragment); everything else is generated from them by the shared
+generator in [`publicprojects-io/identifiers`](https://github.com/publicprojects-io/identifiers).
+Change the inputs, regenerate, and every package and the specification change together.
 
 ## Privacy and security
 
@@ -65,4 +74,4 @@ store, or transmit input, and their errors carry no part of the rejected value.
 
 ## License
 
-MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](../LICENSE.md).
+MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](LICENSE.md).

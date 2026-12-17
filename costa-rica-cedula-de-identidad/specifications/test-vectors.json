@@ -1,0 +1,62 @@
+{
+  "identifier": "costa-rica-cedula-de-identidad",
+  "crate": "costa-rica-cedula-de-identidad",
+  "version": "0.1.0",
+  "kinds": {
+    "Characters": "characters that cannot appear in this identifier",
+    "Length": "the wrong number of characters",
+    "Checksum": "the check digit or check letter does not match",
+    "Date": "an embedded date that is not a real calendar date",
+    "Structure": "a structural rule of the scheme is broken"
+  },
+  "vectors": [
+    {
+      "id": "TV-1",
+      "input": "1-0613-0584",
+      "expected": "Ok",
+      "compact": "106130584"
+    },
+    {
+      "id": "TV-2",
+      "input": "1-613-584",
+      "expected": "Ok",
+      "compact": "106130584"
+    },
+    {
+      "id": "TV-3",
+      "input": "0106130584",
+      "expected": "Ok",
+      "compact": "0106130584"
+    },
+    {
+      "id": "TV-4",
+      "input": "0006130584",
+      "expected": "Structure",
+      "compact": "0006130584"
+    },
+    {
+      "id": "TV-5",
+      "input": "10613058",
+      "expected": "Length",
+      "compact": "10613058"
+    },
+    {
+      "id": "TV-6",
+      "input": "§-0613-0584",
+      "expected": "Characters",
+      "compact": "§06130584"
+    }
+  ],
+  "compact_vectors": [
+    {
+      "id": "CV-1",
+      "input": "1-0613-0584",
+      "compact": "106130584"
+    },
+    {
+      "id": "CV-2",
+      "input": "1-613-584",
+      "compact": "106130584"
+    }
+  ]
+}

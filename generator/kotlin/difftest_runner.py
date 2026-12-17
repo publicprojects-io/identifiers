@@ -128,7 +128,7 @@ def pascal(crate):
 def run(crates, work, root):
     work = Path(work)
     (work / "src").mkdir(parents=True, exist_ok=True)
-    present = [c for c in crates if (root / c / f"{c}-kotlin").exists()]
+    present = [c for c in crates if (root / c / "implementations" / "kotlin").exists()]
     arms = []
     for c in present:
         q = f"io.publicprojects.{c.replace('-', '_')}.{pascal(c)}"
@@ -148,7 +148,7 @@ def run(crates, work, root):
     if kotlinc_bin and os.environ.get("KOTLIN_USE_MAVEN") != "1":
         sources = [str(work / "src" / "Runner.kt")]
         for c in present:
-            sources.extend(sorted(str(p) for p in (root / c / f"{c}-kotlin" / "src" / "main" / "kotlin").rglob("*.kt")))
+            sources.extend(sorted(str(p) for p in (root / c / "implementations" / "kotlin" / "src" / "main" / "kotlin").rglob("*.kt")))
         sources_file = work / "sources.txt"
         sources_file.write_text("\n".join(sources) + "\n", encoding="utf-8")
         jar_path = work / "runner.jar"
@@ -159,7 +159,7 @@ def run(crates, work, root):
             env=env,
         )
         return present, [java_cmd, "-jar", str(jar_path)]
-    dirs = [str(work / "src")] + [str(root / c / f"{c}-kotlin" / "src" / "main" / "kotlin") for c in present]
+    dirs = [str(work / "src")] + [str(root / c / "implementations" / "kotlin" / "src" / "main" / "kotlin") for c in present]
     (work / "pom.xml").write_text(
         POM.replace("__KOTLIN__", KOTLIN).replace("__DIRS__", "\n".join(f"            <dir>{d}</dir>" for d in dirs)),
         encoding="utf-8")

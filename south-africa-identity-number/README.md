@@ -29,9 +29,9 @@ issued or belongs to a particular person.
 
 ## Specification
 
-- [Language-neutral specification](../specifications/south-africa-identity-number-with-specifications/spec/index.md)
-- [Algorithm (pseudocode)](../specifications/south-africa-identity-number-with-specifications/spec/algorithm.md)
-- [Test vectors (JSON)](../specifications/south-africa-identity-number-with-specifications/test-vectors.json)
+- [Language-neutral specification](specifications/spec/index.md)
+- [Algorithm (pseudocode)](specifications/spec/algorithm.md)
+- [Test vectors (JSON)](specifications/test-vectors.json)
 - [South African identity card](https://en.wikipedia.org/wiki/South_African_identity_card)
 
 ## Implementations
@@ -41,21 +41,30 @@ crate on every input:
 
 | Language | Package | Documentation | Package spec |
 |---|---|---|---|
-| C | [`south-africa-identity-number-c`](south-africa-identity-number-c/) | [README](south-africa-identity-number-c/README.md) | [spec](south-africa-identity-number-c/spec/index.md) |
-| C++ | [`south-africa-identity-number-cpp`](south-africa-identity-number-cpp/) | [README](south-africa-identity-number-cpp/README.md) | [spec](south-africa-identity-number-cpp/spec/index.md) |
-| C# | [`south-africa-identity-number-csharp`](south-africa-identity-number-csharp/) | [README](south-africa-identity-number-csharp/README.md) | [spec](south-africa-identity-number-csharp/spec/index.md) |
-| Elixir | [`south-africa-identity-number-elixir`](south-africa-identity-number-elixir/) | [README](south-africa-identity-number-elixir/README.md) | [spec](south-africa-identity-number-elixir/spec/index.md) |
-| Go | [`south-africa-identity-number-go`](south-africa-identity-number-go/) | [README](south-africa-identity-number-go/README.md) | [spec](south-africa-identity-number-go/spec/index.md) |
-| Java | [`south-africa-identity-number-java`](south-africa-identity-number-java/) | [README](south-africa-identity-number-java/README.md) | [spec](south-africa-identity-number-java/spec/index.md) |
-| JavaScript | [`south-africa-identity-number-javascript`](south-africa-identity-number-javascript/) | [README](south-africa-identity-number-javascript/README.md) | [spec](south-africa-identity-number-javascript/spec/index.md) |
-| Kotlin | [`south-africa-identity-number-kotlin`](south-africa-identity-number-kotlin/) | [README](south-africa-identity-number-kotlin/README.md) | [spec](south-africa-identity-number-kotlin/spec/index.md) |
-| PHP | [`south-africa-identity-number-php`](south-africa-identity-number-php/) | [README](south-africa-identity-number-php/README.md) | [spec](south-africa-identity-number-php/spec/index.md) |
-| Python | [`south-africa-identity-number-python`](south-africa-identity-number-python/) | [README](south-africa-identity-number-python/README.md) | [spec](south-africa-identity-number-python/spec/index.md) |
-| Ruby | [`south-africa-identity-number-ruby`](south-africa-identity-number-ruby/) | [README](south-africa-identity-number-ruby/README.md) | [spec](south-africa-identity-number-ruby/spec/index.md) |
-| Rust | [`south-africa-identity-number-rust`](south-africa-identity-number-rust/) | [README](south-africa-identity-number-rust/README.md) | [spec](south-africa-identity-number-rust/spec/index.md) |
-| Swift | [`south-africa-identity-number-swift`](south-africa-identity-number-swift/) | [README](south-africa-identity-number-swift/README.md) | [spec](south-africa-identity-number-swift/spec/index.md) |
-| TypeScript | [`south-africa-identity-number-typescript`](south-africa-identity-number-typescript/) | [README](south-africa-identity-number-typescript/README.md) | [spec](south-africa-identity-number-typescript/spec/index.md) |
-| Zig | [`south-africa-identity-number-zig`](south-africa-identity-number-zig/) | [README](south-africa-identity-number-zig/README.md) | [spec](south-africa-identity-number-zig/spec/index.md) |
+| C | [`implementations/c/`](implementations/c/) | [README](implementations/c/README.md) | [spec](implementations/c/spec/index.md) |
+| C++ | [`implementations/cpp/`](implementations/cpp/) | [README](implementations/cpp/README.md) | [spec](implementations/cpp/spec/index.md) |
+| C# | [`implementations/csharp/`](implementations/csharp/) | [README](implementations/csharp/README.md) | [spec](implementations/csharp/spec/index.md) |
+| Elixir | [`implementations/elixir/`](implementations/elixir/) | [README](implementations/elixir/README.md) | [spec](implementations/elixir/spec/index.md) |
+| Go | [`implementations/go/`](implementations/go/) | [README](implementations/go/README.md) | [spec](implementations/go/spec/index.md) |
+| Java | [`implementations/java/`](implementations/java/) | [README](implementations/java/README.md) | [spec](implementations/java/spec/index.md) |
+| JavaScript | [`implementations/javascript/`](implementations/javascript/) | [README](implementations/javascript/README.md) | [spec](implementations/javascript/spec/index.md) |
+| Kotlin | [`implementations/kotlin/`](implementations/kotlin/) | [README](implementations/kotlin/README.md) | [spec](implementations/kotlin/spec/index.md) |
+| PHP | [`implementations/php/`](implementations/php/) | [README](implementations/php/README.md) | [spec](implementations/php/spec/index.md) |
+| Python | [`implementations/python/`](implementations/python/) | [README](implementations/python/README.md) | [spec](implementations/python/spec/index.md) |
+| Ruby | [`implementations/ruby/`](implementations/ruby/) | [README](implementations/ruby/README.md) | [spec](implementations/ruby/spec/index.md) |
+| Rust | [`implementations/rust/`](implementations/rust/) | [README](implementations/rust/README.md) | [spec](implementations/rust/spec/index.md) |
+| Swift | [`implementations/swift/`](implementations/swift/) | [README](implementations/swift/README.md) | [spec](implementations/swift/spec/index.md) |
+| TypeScript | [`implementations/typescript/`](implementations/typescript/) | [README](implementations/typescript/README.md) | [spec](implementations/typescript/spec/index.md) |
+| Zig | [`implementations/zig/`](implementations/zig/) | [README](implementations/zig/README.md) | [spec](implementations/zig/spec/index.md) |
+
+## Repository and ownership
+
+This is the repository [`publicprojects-io/south-africa-identity-number`](https://github.com/publicprojects-io/south-africa-identity-number),
+administered by the `publicprojects-io/south-africa-identity-number-maintainers` team. Its hand-written inputs are `identifier.toml` (names,
+description, references and worked vectors) and `defs/` (the validator in each language and the
+specification's algorithm fragment); everything else is generated from them by the shared
+generator in [`publicprojects-io/identifiers`](https://github.com/publicprojects-io/identifiers).
+Change the inputs, regenerate, and every package and the specification change together.
 
 ## Privacy and security
 
@@ -65,4 +74,4 @@ store, or transmit input, and their errors carry no part of the rejected value.
 
 ## License
 
-MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](../LICENSE.md).
+MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](LICENSE.md).

@@ -1,7 +1,7 @@
 # Kotlin validator definitions
 
-`generator/kotlin/defs/*.kt` are the Kotlin twins of `generator/defs/*.rs` (and of
-`generator/java/defs/*.java`): one section per Rust section, same order, same `// ==== name`
+`<crate>/defs/kotlin.kt` are the Kotlin twins of `<crate>/defs/rust.rs` (and of
+`<crate>/defs/java.java`): one section per Rust section, same order, same `// ==== name`
 header. `generate_kotlin.py` takes each package's names, documentation, example, compaction note
 and worked examples from the **Rust** def, so the languages cannot drift; from the Kotlin def it
 takes only the code and the extra tests. The section's code is pasted inside the identifier
@@ -54,7 +54,7 @@ fun rejectsAWrongCheckDigit() {
   isDigits, isUpper, isUpperAlnum, checkDigits (vararg lengths, returns ErrorKind?), digitsOf
   (IntArray), number (Long, saturating), field (Int), weightedSum (IntArray, IntArray), modulo
   (String, Int), luhnValid, verhoeffValid, isCalendarDate, isMonthDay`.
-- Kotlin strings are UTF-16 like Java's: the Java port (`generator/java/defs/*.java`, verified
+- Kotlin strings are UTF-16 like Java's: the Java port (`<crate>/defs/java.java`, verified
   identical to Rust) is the easiest source; port it line for line. Java `s.charAt(i)` is `s[i]`
   (a `Char`); `s[i] - '0'` is an `Int`; `s.length()` is `s.length`; `substring` is the same and
   fine after a length check; Java `s.codePointCount(0, s.length())` is
@@ -87,7 +87,7 @@ fun rejectsAWrongCheckDigit() {
 
 ```sh
 export JAVA_HOME=$HOME/.sdkman/candidates/java/current
-python3 -I generator/kotlin/generate_kotlin.py <def-name>...       # writes <crate>/<crate>-kotlin/
+python3 -I generator/kotlin/generate_kotlin.py <slug-or-crate>...      # writes <crate>/implementations/kotlin/
 generator/kotlin/check.sh $(python3 -I generator/lang_common.py kotlin 1-europe.rs)
-python3 -I generator/difftest_langs.py --lang kotlin --work kotlin-1 <def-name>...
+python3 -I generator/difftest_langs.py --lang kotlin --work kotlin-1 <slug-or-crate>...
 ```

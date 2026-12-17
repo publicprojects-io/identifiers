@@ -29,9 +29,9 @@ issued or belongs to a particular person.
 
 ## Specification
 
-- [Language-neutral specification](../specifications/ecuador-cedula-de-identidad-with-specifications/spec/index.md)
-- [Algorithm (pseudocode)](../specifications/ecuador-cedula-de-identidad-with-specifications/spec/algorithm.md)
-- [Test vectors (JSON)](../specifications/ecuador-cedula-de-identidad-with-specifications/test-vectors.json)
+- [Language-neutral specification](specifications/spec/index.md)
+- [Algorithm (pseudocode)](specifications/spec/algorithm.md)
+- [Test vectors (JSON)](specifications/test-vectors.json)
 - [Cédula de identidad](https://en.wikipedia.org/wiki/C%C3%A9dula_de_identidad)
 
 ## Implementations
@@ -41,21 +41,30 @@ crate on every input:
 
 | Language | Package | Documentation | Package spec |
 |---|---|---|---|
-| C | [`ecuador-cedula-de-identidad-c`](ecuador-cedula-de-identidad-c/) | [README](ecuador-cedula-de-identidad-c/README.md) | [spec](ecuador-cedula-de-identidad-c/spec/index.md) |
-| C++ | [`ecuador-cedula-de-identidad-cpp`](ecuador-cedula-de-identidad-cpp/) | [README](ecuador-cedula-de-identidad-cpp/README.md) | [spec](ecuador-cedula-de-identidad-cpp/spec/index.md) |
-| C# | [`ecuador-cedula-de-identidad-csharp`](ecuador-cedula-de-identidad-csharp/) | [README](ecuador-cedula-de-identidad-csharp/README.md) | [spec](ecuador-cedula-de-identidad-csharp/spec/index.md) |
-| Elixir | [`ecuador-cedula-de-identidad-elixir`](ecuador-cedula-de-identidad-elixir/) | [README](ecuador-cedula-de-identidad-elixir/README.md) | [spec](ecuador-cedula-de-identidad-elixir/spec/index.md) |
-| Go | [`ecuador-cedula-de-identidad-go`](ecuador-cedula-de-identidad-go/) | [README](ecuador-cedula-de-identidad-go/README.md) | [spec](ecuador-cedula-de-identidad-go/spec/index.md) |
-| Java | [`ecuador-cedula-de-identidad-java`](ecuador-cedula-de-identidad-java/) | [README](ecuador-cedula-de-identidad-java/README.md) | [spec](ecuador-cedula-de-identidad-java/spec/index.md) |
-| JavaScript | [`ecuador-cedula-de-identidad-javascript`](ecuador-cedula-de-identidad-javascript/) | [README](ecuador-cedula-de-identidad-javascript/README.md) | [spec](ecuador-cedula-de-identidad-javascript/spec/index.md) |
-| Kotlin | [`ecuador-cedula-de-identidad-kotlin`](ecuador-cedula-de-identidad-kotlin/) | [README](ecuador-cedula-de-identidad-kotlin/README.md) | [spec](ecuador-cedula-de-identidad-kotlin/spec/index.md) |
-| PHP | [`ecuador-cedula-de-identidad-php`](ecuador-cedula-de-identidad-php/) | [README](ecuador-cedula-de-identidad-php/README.md) | [spec](ecuador-cedula-de-identidad-php/spec/index.md) |
-| Python | [`ecuador-cedula-de-identidad-python`](ecuador-cedula-de-identidad-python/) | [README](ecuador-cedula-de-identidad-python/README.md) | [spec](ecuador-cedula-de-identidad-python/spec/index.md) |
-| Ruby | [`ecuador-cedula-de-identidad-ruby`](ecuador-cedula-de-identidad-ruby/) | [README](ecuador-cedula-de-identidad-ruby/README.md) | [spec](ecuador-cedula-de-identidad-ruby/spec/index.md) |
-| Rust | [`ecuador-cedula-de-identidad-rust`](ecuador-cedula-de-identidad-rust/) | [README](ecuador-cedula-de-identidad-rust/README.md) | [spec](ecuador-cedula-de-identidad-rust/spec/index.md) |
-| Swift | [`ecuador-cedula-de-identidad-swift`](ecuador-cedula-de-identidad-swift/) | [README](ecuador-cedula-de-identidad-swift/README.md) | [spec](ecuador-cedula-de-identidad-swift/spec/index.md) |
-| TypeScript | [`ecuador-cedula-de-identidad-typescript`](ecuador-cedula-de-identidad-typescript/) | [README](ecuador-cedula-de-identidad-typescript/README.md) | [spec](ecuador-cedula-de-identidad-typescript/spec/index.md) |
-| Zig | [`ecuador-cedula-de-identidad-zig`](ecuador-cedula-de-identidad-zig/) | [README](ecuador-cedula-de-identidad-zig/README.md) | [spec](ecuador-cedula-de-identidad-zig/spec/index.md) |
+| C | [`implementations/c/`](implementations/c/) | [README](implementations/c/README.md) | [spec](implementations/c/spec/index.md) |
+| C++ | [`implementations/cpp/`](implementations/cpp/) | [README](implementations/cpp/README.md) | [spec](implementations/cpp/spec/index.md) |
+| C# | [`implementations/csharp/`](implementations/csharp/) | [README](implementations/csharp/README.md) | [spec](implementations/csharp/spec/index.md) |
+| Elixir | [`implementations/elixir/`](implementations/elixir/) | [README](implementations/elixir/README.md) | [spec](implementations/elixir/spec/index.md) |
+| Go | [`implementations/go/`](implementations/go/) | [README](implementations/go/README.md) | [spec](implementations/go/spec/index.md) |
+| Java | [`implementations/java/`](implementations/java/) | [README](implementations/java/README.md) | [spec](implementations/java/spec/index.md) |
+| JavaScript | [`implementations/javascript/`](implementations/javascript/) | [README](implementations/javascript/README.md) | [spec](implementations/javascript/spec/index.md) |
+| Kotlin | [`implementations/kotlin/`](implementations/kotlin/) | [README](implementations/kotlin/README.md) | [spec](implementations/kotlin/spec/index.md) |
+| PHP | [`implementations/php/`](implementations/php/) | [README](implementations/php/README.md) | [spec](implementations/php/spec/index.md) |
+| Python | [`implementations/python/`](implementations/python/) | [README](implementations/python/README.md) | [spec](implementations/python/spec/index.md) |
+| Ruby | [`implementations/ruby/`](implementations/ruby/) | [README](implementations/ruby/README.md) | [spec](implementations/ruby/spec/index.md) |
+| Rust | [`implementations/rust/`](implementations/rust/) | [README](implementations/rust/README.md) | [spec](implementations/rust/spec/index.md) |
+| Swift | [`implementations/swift/`](implementations/swift/) | [README](implementations/swift/README.md) | [spec](implementations/swift/spec/index.md) |
+| TypeScript | [`implementations/typescript/`](implementations/typescript/) | [README](implementations/typescript/README.md) | [spec](implementations/typescript/spec/index.md) |
+| Zig | [`implementations/zig/`](implementations/zig/) | [README](implementations/zig/README.md) | [spec](implementations/zig/spec/index.md) |
+
+## Repository and ownership
+
+This is the repository [`publicprojects-io/ecuador-cedula-de-identidad`](https://github.com/publicprojects-io/ecuador-cedula-de-identidad),
+administered by the `publicprojects-io/ecuador-cedula-de-identidad-maintainers` team. Its hand-written inputs are `identifier.toml` (names,
+description, references and worked vectors) and `defs/` (the validator in each language and the
+specification's algorithm fragment); everything else is generated from them by the shared
+generator in [`publicprojects-io/identifiers`](https://github.com/publicprojects-io/identifiers).
+Change the inputs, regenerate, and every package and the specification change together.
 
 ## Privacy and security
 
@@ -65,4 +74,4 @@ store, or transmit input, and their errors carry no part of the rejected value.
 
 ## License
 
-MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](../LICENSE.md).
+MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](LICENSE.md).
