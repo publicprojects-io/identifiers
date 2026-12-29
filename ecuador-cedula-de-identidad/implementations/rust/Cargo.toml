@@ -2,7 +2,7 @@
 name = "ecuador-cedula-de-identidad"
 version = "0.1.1"
 edition = "2024"
-rust-version = "1.100"
+rust-version = "1.99"
 authors = ["Joel Parker Henderson <joel@joelparkerhenderson.com>"]
 description = "Validate the Identity Card Number of Ecuador: format, embedded date and check digit where published."
 readme = "README.md"

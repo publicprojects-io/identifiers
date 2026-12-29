@@ -38,7 +38,7 @@ REPOSITORY = "https://github.com/publicprojects-io/{crate}"
 def tree_url(crate, path):
     """Web link to a directory of an identifier's repository."""
     return f"{REPOSITORY.format(crate=crate)}/tree/main/{path}"
-RUST_VERSION = "1.100"
+RUST_VERSION = "1.101"
 AUTHORS = '["Joel Parker Henderson <joel@joelparkerhenderson.com>"]'
 LICENSE = "MIT OR Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-3.0-only OR OGL-UK-3.0 OR CC-BY-SA-4.0"
 

@@ -2,7 +2,7 @@
 name = "bharat-ayushman-bharat-health-account-number"
 version = "0.1.1"
 edition = "2024"
-rust-version = "1.100"
+rust-version = "1.99"
 authors = ["Joel Parker Henderson <joel@joelparkerhenderson.com>"]
 description = "Validate the Ayushman Bharat Health Account (ABHA) Number of India: format, embedded date and check digit where published."
 readme = "README.md"

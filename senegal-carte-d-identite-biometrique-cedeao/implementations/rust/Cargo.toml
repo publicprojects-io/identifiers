@@ -2,7 +2,7 @@
 name = "senegal-carte-d-identite-biometrique-cedeao"
 version = "0.1.1"
 edition = "2024"
-rust-version = "1.100"
+rust-version = "1.99"
 authors = ["Joel Parker Henderson <joel@joelparkerhenderson.com>"]
 description = "Validate the ECOWAS Biometric Identity Card Number of Senegal: format, embedded date and check digit where published."
 readme = "README.md"
